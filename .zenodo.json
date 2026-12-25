@@ -1,0 +1,43 @@
+{
+  "title": "Radar illumination direction predicts relief inversion in Sentinel-1 height estimates across map grids (code and results)",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Tarif, Mehran",
+      "affiliation": "Department of Computer Science, University of Verona, Verona, Italy",
+      "orcid": "0009-0003-0951-1800"
+    },
+    {
+      "name": "Moradi, Fatemeh",
+      "affiliation": "Department of Computer Science, University of Verona, Verona, Italy",
+      "orcid": "0009-0001-6077-7503"
+    },
+    {
+      "name": "Homaei, Mohammadhossein",
+      "affiliation": "Department of Computer Systems and Telematics Engineering, University of Extremadura, Cáceres, Spain",
+      "orcid": "0000-0002-6108-6632"
+    },
+    {
+      "name": "Quaglia, Davide",
+      "affiliation": "Department of Computer Science, University of Verona, Verona, Italy",
+      "orcid": "0000-0002-0775-939X"
+    }
+  ],
+  "keywords": [
+    "Sentinel-1",
+    "synthetic aperture radar",
+    "digital elevation model",
+    "foundation models",
+    "shape from shading",
+    "map projection"
+  ],
+  "description": "Code, results and an account of all tests (rules, changes, outcomes) for the paper on relief inversion in heights generated from single Sentinel-1 images. Includes the tests with TerraMind on mirrored and turned images and on two map grids, the repair by a mirror, the way back to a north-up grid, networks trained with and without mirrors, turns and the direction of the radar, the geometry of where the inversion can occur, and all tests that failed or gave no verdict. No satellite images and no model weights are included. Code: MIT. Results: CC BY 4.0.",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/mehran-tarif/radar-relief-inversion",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}

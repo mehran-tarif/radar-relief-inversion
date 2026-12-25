@@ -1,0 +1,1281 @@
+{
+ "log": {
+  "YUKON": {
+   "usable": 244,
+   "test": 48,
+   "tune": 12
+  },
+  "ICELAND": {
+   "usable": 77,
+   "test": 48,
+   "tune": 12
+  },
+  "KAMCHATKA": {
+   "usable": 415,
+   "test": 48,
+   "tune": 12
+  }
+ },
+ "places": [
+  {
+   "region": "YUKON",
+   "lat": 65.125,
+   "lon": -139.35,
+   "block": "YUKON_7_3",
+   "split": "test"
+  },
+  {
+   "region": "YUKON",
+   "lat": 64.775,
+   "lon": -138.65,
+   "block": "YUKON_3_6",
+   "split": "test"
+  },
+  {
+   "region": "YUKON",
+   "lat": 64.725,
+   "lon": -138.15,
+   "block": "YUKON_3_9",
+   "split": "test"
+  },
+  {
+   "region": "YUKON",
+   "lat": 64.775,
+   "lon": -139.15,
+   "block": "YUKON_3_4",
+   "split": "test"
+  },
+  {
+   "region": "YUKON",
+   "lat": 64.875,
+   "lon": -139.35,
+   "block": "YUKON_4_3",
+   "split": "test"
+  },
+  {
+   "region": "YUKON",
+   "lat": 64.975,
+   "lon": -138.25,
+   "block": "YUKON_5_8",
+   "split": "test"
+  },
+  {
+   "region": "YUKON",
+   "lat": 64.875,
+   "lon": -139.85,
+   "block": "YUKON_4_0",
+   "split": "test"
+  },
+  {
+   "region": "YUKON",
+   "lat": 64.425,
+   "lon": -139.15,
+   "block": "YUKON_0_4",
+   "split": "test"
+  },
+  {
+   "region": "YUKON",
+   "lat": 65.025,
+   "lon": -138.45,
+   "block": "YUKON_6_7",
+   "split": "test"
+  },
+  {
+   "region": "YUKON",
+   "lat": 64.475,
+   "lon": -138.45,
+   "block": "YUKON_0_7",
+   "split": "test"
+  },
+  {
+   "region": "YUKON",
+   "lat": 64.875,
+   "lon": -139.55,
+   "block": "YUKON_4_2",
+   "split": "test"
+  },
+  {
+   "region": "YUKON",
+   "lat": 65.025,
+   "lon": -139.65,
+   "block": "YUKON_6_1",
+   "split": "test"
+  },
+  {
+   "region": "YUKON",
+   "lat": 64.825,
+   "lon": -139.55,
+   "block": "YUKON_4_2",
+   "split": "test"
+  },
+  {
+   "region": "YUKON",
+   "lat": 64.875,
+   "lon": -139.95,
+   "block": "YUKON_4_0",
+   "split": "test"
+  },
+  {
+   "region": "YUKON",
+   "lat": 64.925,
+   "lon": -138.85,
+   "block": "YUKON_5_5",
+   "split": "test"
+  },
+  {
+   "region": "YUKON",
+   "lat": 65.025,
+   "lon": -139.85,
+   "block": "YUKON_6_0",
+   "split": "test"
+  },
+  {
+   "region": "YUKON",
+   "lat": 64.625,
+   "lon": -139.85,
+   "block": "YUKON_2_0",
+   "split": "test"
+  },
+  {
+   "region": "YUKON",
+   "lat": 64.825,
+   "lon": -138.25,
+   "block": "YUKON_4_8",
+   "split": "test"
+  },
+  {
+   "region": "YUKON",
+   "lat": 64.775,
+   "lon": -139.55,
+   "block": "YUKON_3_2",
+   "split": "test"
+  },
+  {
+   "region": "YUKON",
+   "lat": 65.125,
+   "lon": -138.15,
+   "block": "YUKON_7_9",
+   "split": "test"
+  },
+  {
+   "region": "YUKON",
+   "lat": 65.175,
+   "lon": -138.35,
+   "block": "YUKON_7_8",
+   "split": "test"
+  },
+  {
+   "region": "YUKON",
+   "lat": 64.625,
+   "lon": -138.15,
+   "block": "YUKON_2_9",
+   "split": "test"
+  },
+  {
+   "region": "YUKON",
+   "lat": 64.925,
+   "lon": -138.15,
+   "block": "YUKON_5_9",
+   "split": "test"
+  },
+  {
+   "region": "YUKON",
+   "lat": 64.575,
+   "lon": -138.55,
+   "block": "YUKON_1_7",
+   "split": "test"
+  },
+  {
+   "region": "YUKON",
+   "lat": 64.625,
+   "lon": -139.45,
+   "block": "YUKON_2_2",
+   "split": "test"
+  },
+  {
+   "region": "YUKON",
+   "lat": 64.825,
+   "lon": -139.75,
+   "block": "YUKON_4_1",
+   "split": "test"
+  },
+  {
+   "region": "YUKON",
+   "lat": 64.525,
+   "lon": -138.45,
+   "block": "YUKON_1_7",
+   "split": "test"
+  },
+  {
+   "region": "YUKON",
+   "lat": 64.625,
+   "lon": -139.95,
+   "block": "YUKON_2_0",
+   "split": "test"
+  },
+  {
+   "region": "YUKON",
+   "lat": 64.575,
+   "lon": -138.85,
+   "block": "YUKON_1_5",
+   "split": "test"
+  },
+  {
+   "region": "YUKON",
+   "lat": 64.575,
+   "lon": -138.65,
+   "block": "YUKON_1_6",
+   "split": "test"
+  },
+  {
+   "region": "YUKON",
+   "lat": 64.475,
+   "lon": -139.25,
+   "block": "YUKON_0_3",
+   "split": "test"
+  },
+  {
+   "region": "YUKON",
+   "lat": 64.475,
+   "lon": -139.85,
+   "block": "YUKON_0_0",
+   "split": "test"
+  },
+  {
+   "region": "YUKON",
+   "lat": 64.925,
+   "lon": -138.75,
+   "block": "YUKON_5_6",
+   "split": "test"
+  },
+  {
+   "region": "YUKON",
+   "lat": 64.675,
+   "lon": -139.65,
+   "block": "YUKON_2_1",
+   "split": "test"
+  },
+  {
+   "region": "YUKON",
+   "lat": 64.725,
+   "lon": -139.25,
+   "block": "YUKON_3_3",
+   "split": "test"
+  },
+  {
+   "region": "YUKON",
+   "lat": 64.925,
+   "lon": -138.05,
+   "block": "YUKON_5_9",
+   "split": "test"
+  },
+  {
+   "region": "YUKON",
+   "lat": 64.925,
+   "lon": -139.05,
+   "block": "YUKON_5_4",
+   "split": "test"
+  },
+  {
+   "region": "YUKON",
+   "lat": 65.075,
+   "lon": -138.25,
+   "block": "YUKON_6_8",
+   "split": "test"
+  },
+  {
+   "region": "YUKON",
+   "lat": 64.625,
+   "lon": -138.25,
+   "block": "YUKON_2_8",
+   "split": "test"
+  },
+  {
+   "region": "YUKON",
+   "lat": 64.425,
+   "lon": -138.05,
+   "block": "YUKON_0_9",
+   "split": "test"
+  },
+  {
+   "region": "YUKON",
+   "lat": 64.875,
+   "lon": -139.45,
+   "block": "YUKON_4_2",
+   "split": "test"
+  },
+  {
+   "region": "YUKON",
+   "lat": 65.175,
+   "lon": -138.95,
+   "block": "YUKON_7_5",
+   "split": "test"
+  },
+  {
+   "region": "YUKON",
+   "lat": 64.775,
+   "lon": -139.35,
+   "block": "YUKON_3_3",
+   "split": "test"
+  },
+  {
+   "region": "YUKON",
+   "lat": 64.775,
+   "lon": -138.25,
+   "block": "YUKON_3_8",
+   "split": "test"
+  },
+  {
+   "region": "YUKON",
+   "lat": 64.975,
+   "lon": -138.35,
+   "block": "YUKON_5_8",
+   "split": "test"
+  },
+  {
+   "region": "YUKON",
+   "lat": 64.525,
+   "lon": -139.45,
+   "block": "YUKON_1_2",
+   "split": "test"
+  },
+  {
+   "region": "YUKON",
+   "lat": 64.875,
+   "lon": -139.05,
+   "block": "YUKON_4_4",
+   "split": "test"
+  },
+  {
+   "region": "YUKON",
+   "lat": 64.625,
+   "lon": -139.75,
+   "block": "YUKON_2_1",
+   "split": "test"
+  },
+  {
+   "region": "YUKON",
+   "lat": 64.525,
+   "lon": -138.65,
+   "block": "YUKON_1_6",
+   "split": "tune"
+  },
+  {
+   "region": "YUKON",
+   "lat": 64.475,
+   "lon": -138.25,
+   "block": "YUKON_0_8",
+   "split": "tune"
+  },
+  {
+   "region": "YUKON",
+   "lat": 65.175,
+   "lon": -138.65,
+   "block": "YUKON_7_6",
+   "split": "tune"
+  },
+  {
+   "region": "YUKON",
+   "lat": 65.175,
+   "lon": -138.55,
+   "block": "YUKON_7_7",
+   "split": "tune"
+  },
+  {
+   "region": "YUKON",
+   "lat": 64.875,
+   "lon": -138.85,
+   "block": "YUKON_4_5",
+   "split": "tune"
+  },
+  {
+   "region": "YUKON",
+   "lat": 64.675,
+   "lon": -138.15,
+   "block": "YUKON_2_9",
+   "split": "tune"
+  },
+  {
+   "region": "YUKON",
+   "lat": 65.025,
+   "lon": -139.75,
+   "block": "YUKON_6_1",
+   "split": "tune"
+  },
+  {
+   "region": "YUKON",
+   "lat": 64.725,
+   "lon": -139.05,
+   "block": "YUKON_3_4",
+   "split": "tune"
+  },
+  {
+   "region": "YUKON",
+   "lat": 64.525,
+   "lon": -138.55,
+   "block": "YUKON_1_7",
+   "split": "tune"
+  },
+  {
+   "region": "YUKON",
+   "lat": 65.125,
+   "lon": -138.05,
+   "block": "YUKON_7_9",
+   "split": "tune"
+  },
+  {
+   "region": "YUKON",
+   "lat": 64.575,
+   "lon": -138.95,
+   "block": "YUKON_1_5",
+   "split": "tune"
+  },
+  {
+   "region": "YUKON",
+   "lat": 64.675,
+   "lon": -139.75,
+   "block": "YUKON_2_1",
+   "split": "tune"
+  },
+  {
+   "region": "ICELAND",
+   "lat": 65.675,
+   "lon": -18.55,
+   "block": "ICELAND_1_5",
+   "split": "test"
+  },
+  {
+   "region": "ICELAND",
+   "lat": 65.875,
+   "lon": -19.05,
+   "block": "ICELAND_3_2",
+   "split": "test"
+  },
+  {
+   "region": "ICELAND",
+   "lat": 65.625,
+   "lon": -18.45,
+   "block": "ICELAND_1_5",
+   "split": "test"
+  },
+  {
+   "region": "ICELAND",
+   "lat": 65.575,
+   "lon": -19.25,
+   "block": "ICELAND_0_1",
+   "split": "test"
+  },
+  {
+   "region": "ICELAND",
+   "lat": 65.525,
+   "lon": -18.95,
+   "block": "ICELAND_0_3",
+   "split": "test"
+  },
+  {
+   "region": "ICELAND",
+   "lat": 65.825,
+   "lon": -18.25,
+   "block": "ICELAND_3_6",
+   "split": "test"
+  },
+  {
+   "region": "ICELAND",
+   "lat": 65.675,
+   "lon": -18.25,
+   "block": "ICELAND_1_6",
+   "split": "test"
+  },
+  {
+   "region": "ICELAND",
+   "lat": 65.675,
+   "lon": -18.65,
+   "block": "ICELAND_1_4",
+   "split": "test"
+  },
+  {
+   "region": "ICELAND",
+   "lat": 65.675,
+   "lon": -18.35,
+   "block": "ICELAND_1_6",
+   "split": "test"
+  },
+  {
+   "region": "ICELAND",
+   "lat": 65.625,
+   "lon": -18.25,
+   "block": "ICELAND_1_6",
+   "split": "test"
+  },
+  {
+   "region": "ICELAND",
+   "lat": 65.875,
+   "lon": -18.75,
+   "block": "ICELAND_3_4",
+   "split": "test"
+  },
+  {
+   "region": "ICELAND",
+   "lat": 65.775,
+   "lon": -19.05,
+   "block": "ICELAND_2_2",
+   "split": "test"
+  },
+  {
+   "region": "ICELAND",
+   "lat": 65.925,
+   "lon": -19.05,
+   "block": "ICELAND_4_2",
+   "split": "test"
+  },
+  {
+   "region": "ICELAND",
+   "lat": 65.925,
+   "lon": -19.15,
+   "block": "ICELAND_4_2",
+   "split": "test"
+  },
+  {
+   "region": "ICELAND",
+   "lat": 65.575,
+   "lon": -18.45,
+   "block": "ICELAND_0_5",
+   "split": "test"
+  },
+  {
+   "region": "ICELAND",
+   "lat": 65.525,
+   "lon": -18.55,
+   "block": "ICELAND_0_5",
+   "split": "test"
+  },
+  {
+   "region": "ICELAND",
+   "lat": 65.925,
+   "lon": -18.45,
+   "block": "ICELAND_4_5",
+   "split": "test"
+  },
+  {
+   "region": "ICELAND",
+   "lat": 65.725,
+   "lon": -19.25,
+   "block": "ICELAND_2_1",
+   "split": "test"
+  },
+  {
+   "region": "ICELAND",
+   "lat": 65.675,
+   "lon": -18.75,
+   "block": "ICELAND_1_4",
+   "split": "test"
+  },
+  {
+   "region": "ICELAND",
+   "lat": 65.925,
+   "lon": -18.95,
+   "block": "ICELAND_4_3",
+   "split": "test"
+  },
+  {
+   "region": "ICELAND",
+   "lat": 65.975,
+   "lon": -19.15,
+   "block": "ICELAND_4_2",
+   "split": "test"
+  },
+  {
+   "region": "ICELAND",
+   "lat": 65.875,
+   "lon": -18.35,
+   "block": "ICELAND_3_6",
+   "split": "test"
+  },
+  {
+   "region": "ICELAND",
+   "lat": 65.875,
+   "lon": -19.15,
+   "block": "ICELAND_3_2",
+   "split": "test"
+  },
+  {
+   "region": "ICELAND",
+   "lat": 65.925,
+   "lon": -18.65,
+   "block": "ICELAND_4_4",
+   "split": "test"
+  },
+  {
+   "region": "ICELAND",
+   "lat": 65.825,
+   "lon": -19.15,
+   "block": "ICELAND_3_2",
+   "split": "test"
+  },
+  {
+   "region": "ICELAND",
+   "lat": 65.975,
+   "lon": -19.35,
+   "block": "ICELAND_4_1",
+   "split": "test"
+  },
+  {
+   "region": "ICELAND",
+   "lat": 65.825,
+   "lon": -18.85,
+   "block": "ICELAND_3_3",
+   "split": "test"
+  },
+  {
+   "region": "ICELAND",
+   "lat": 65.725,
+   "lon": -19.15,
+   "block": "ICELAND_2_2",
+   "split": "test"
+  },
+  {
+   "region": "ICELAND",
+   "lat": 65.625,
+   "lon": -18.95,
+   "block": "ICELAND_1_3",
+   "split": "test"
+  },
+  {
+   "region": "ICELAND",
+   "lat": 65.625,
+   "lon": -18.35,
+   "block": "ICELAND_1_6",
+   "split": "test"
+  },
+  {
+   "region": "ICELAND",
+   "lat": 65.525,
+   "lon": -18.75,
+   "block": "ICELAND_0_4",
+   "split": "test"
+  },
+  {
+   "region": "ICELAND",
+   "lat": 65.975,
+   "lon": -19.25,
+   "block": "ICELAND_4_1",
+   "split": "test"
+  },
+  {
+   "region": "ICELAND",
+   "lat": 65.525,
+   "lon": -19.05,
+   "block": "ICELAND_0_2",
+   "split": "test"
+  },
+  {
+   "region": "ICELAND",
+   "lat": 65.625,
+   "lon": -19.15,
+   "block": "ICELAND_1_2",
+   "split": "test"
+  },
+  {
+   "region": "ICELAND",
+   "lat": 65.675,
+   "lon": -19.05,
+   "block": "ICELAND_1_2",
+   "split": "test"
+  },
+  {
+   "region": "ICELAND",
+   "lat": 65.775,
+   "lon": -18.35,
+   "block": "ICELAND_2_6",
+   "split": "test"
+  },
+  {
+   "region": "ICELAND",
+   "lat": 65.725,
+   "lon": -18.85,
+   "block": "ICELAND_2_3",
+   "split": "test"
+  },
+  {
+   "region": "ICELAND",
+   "lat": 65.875,
+   "lon": -18.65,
+   "block": "ICELAND_3_4",
+   "split": "test"
+  },
+  {
+   "region": "ICELAND",
+   "lat": 65.925,
+   "lon": -18.85,
+   "block": "ICELAND_4_3",
+   "split": "test"
+  },
+  {
+   "region": "ICELAND",
+   "lat": 65.725,
+   "lon": -18.45,
+   "block": "ICELAND_2_5",
+   "split": "test"
+  },
+  {
+   "region": "ICELAND",
+   "lat": 65.675,
+   "lon": -19.25,
+   "block": "ICELAND_1_1",
+   "split": "test"
+  },
+  {
+   "region": "ICELAND",
+   "lat": 65.775,
+   "lon": -19.15,
+   "block": "ICELAND_2_2",
+   "split": "test"
+  },
+  {
+   "region": "ICELAND",
+   "lat": 65.825,
+   "lon": -19.25,
+   "block": "ICELAND_3_1",
+   "split": "test"
+  },
+  {
+   "region": "ICELAND",
+   "lat": 65.575,
+   "lon": -19.15,
+   "block": "ICELAND_0_2",
+   "split": "test"
+  },
+  {
+   "region": "ICELAND",
+   "lat": 65.525,
+   "lon": -19.15,
+   "block": "ICELAND_0_2",
+   "split": "test"
+  },
+  {
+   "region": "ICELAND",
+   "lat": 65.725,
+   "lon": -19.05,
+   "block": "ICELAND_2_2",
+   "split": "test"
+  },
+  {
+   "region": "ICELAND",
+   "lat": 65.525,
+   "lon": -18.05,
+   "block": "ICELAND_0_7",
+   "split": "test"
+  },
+  {
+   "region": "ICELAND",
+   "lat": 65.975,
+   "lon": -18.15,
+   "block": "ICELAND_4_7",
+   "split": "test"
+  },
+  {
+   "region": "ICELAND",
+   "lat": 65.525,
+   "lon": -19.25,
+   "block": "ICELAND_0_1",
+   "split": "tune"
+  },
+  {
+   "region": "ICELAND",
+   "lat": 65.625,
+   "lon": -18.75,
+   "block": "ICELAND_1_4",
+   "split": "tune"
+  },
+  {
+   "region": "ICELAND",
+   "lat": 65.775,
+   "lon": -18.65,
+   "block": "ICELAND_2_4",
+   "split": "tune"
+  },
+  {
+   "region": "ICELAND",
+   "lat": 65.675,
+   "lon": -18.45,
+   "block": "ICELAND_1_5",
+   "split": "tune"
+  },
+  {
+   "region": "ICELAND",
+   "lat": 65.975,
+   "lon": -19.05,
+   "block": "ICELAND_4_2",
+   "split": "tune"
+  },
+  {
+   "region": "ICELAND",
+   "lat": 65.575,
+   "lon": -18.55,
+   "block": "ICELAND_0_5",
+   "split": "tune"
+  },
+  {
+   "region": "ICELAND",
+   "lat": 65.975,
+   "lon": -18.55,
+   "block": "ICELAND_4_5",
+   "split": "tune"
+  },
+  {
+   "region": "ICELAND",
+   "lat": 65.675,
+   "lon": -19.15,
+   "block": "ICELAND_1_2",
+   "split": "tune"
+  },
+  {
+   "region": "ICELAND",
+   "lat": 65.575,
+   "lon": -18.95,
+   "block": "ICELAND_0_3",
+   "split": "tune"
+  },
+  {
+   "region": "ICELAND",
+   "lat": 65.925,
+   "lon": -19.25,
+   "block": "ICELAND_4_1",
+   "split": "tune"
+  },
+  {
+   "region": "ICELAND",
+   "lat": 65.625,
+   "lon": -19.05,
+   "block": "ICELAND_1_2",
+   "split": "tune"
+  },
+  {
+   "region": "ICELAND",
+   "lat": 65.625,
+   "lon": -18.55,
+   "block": "ICELAND_1_5",
+   "split": "tune"
+  },
+  {
+   "region": "KAMCHATKA",
+   "lat": 54.525,
+   "lon": 157.65,
+   "block": "KAMCHATKA_0_3",
+   "split": "test"
+  },
+  {
+   "region": "KAMCHATKA",
+   "lat": 55.175,
+   "lon": 157.95,
+   "block": "KAMCHATKA_6_4",
+   "split": "test"
+  },
+  {
+   "region": "KAMCHATKA",
+   "lat": 54.925,
+   "lon": 157.15,
+   "block": "KAMCHATKA_4_0",
+   "split": "test"
+  },
+  {
+   "region": "KAMCHATKA",
+   "lat": 55.725,
+   "lon": 158.45,
+   "block": "KAMCHATKA_12_7",
+   "split": "test"
+  },
+  {
+   "region": "KAMCHATKA",
+   "lat": 55.175,
+   "lon": 157.25,
+   "block": "KAMCHATKA_6_1",
+   "split": "test"
+  },
+  {
+   "region": "KAMCHATKA",
+   "lat": 55.775,
+   "lon": 158.65,
+   "block": "KAMCHATKA_12_8",
+   "split": "test"
+  },
+  {
+   "region": "KAMCHATKA",
+   "lat": 55.575,
+   "lon": 157.25,
+   "block": "KAMCHATKA_10_1",
+   "split": "test"
+  },
+  {
+   "region": "KAMCHATKA",
+   "lat": 54.925,
+   "lon": 157.45,
+   "block": "KAMCHATKA_4_2",
+   "split": "test"
+  },
+  {
+   "region": "KAMCHATKA",
+   "lat": 55.725,
+   "lon": 158.15,
+   "block": "KAMCHATKA_12_5",
+   "split": "test"
+  },
+  {
+   "region": "KAMCHATKA",
+   "lat": 55.125,
+   "lon": 157.25,
+   "block": "KAMCHATKA_6_1",
+   "split": "test"
+  },
+  {
+   "region": "KAMCHATKA",
+   "lat": 55.875,
+   "lon": 158.95,
+   "block": "KAMCHATKA_13_9",
+   "split": "test"
+  },
+  {
+   "region": "KAMCHATKA",
+   "lat": 55.375,
+   "lon": 157.35,
+   "block": "KAMCHATKA_8_1",
+   "split": "test"
+  },
+  {
+   "region": "KAMCHATKA",
+   "lat": 55.225,
+   "lon": 158.15,
+   "block": "KAMCHATKA_7_5",
+   "split": "test"
+  },
+  {
+   "region": "KAMCHATKA",
+   "lat": 55.275,
+   "lon": 157.55,
+   "block": "KAMCHATKA_7_2",
+   "split": "test"
+  },
+  {
+   "region": "KAMCHATKA",
+   "lat": 55.125,
+   "lon": 158.45,
+   "block": "KAMCHATKA_6_7",
+   "split": "test"
+  },
+  {
+   "region": "KAMCHATKA",
+   "lat": 54.875,
+   "lon": 157.65,
+   "block": "KAMCHATKA_3_3",
+   "split": "test"
+  },
+  {
+   "region": "KAMCHATKA",
+   "lat": 54.575,
+   "lon": 158.05,
+   "block": "KAMCHATKA_0_5",
+   "split": "test"
+  },
+  {
+   "region": "KAMCHATKA",
+   "lat": 55.275,
+   "lon": 157.95,
+   "block": "KAMCHATKA_7_4",
+   "split": "test"
+  },
+  {
+   "region": "KAMCHATKA",
+   "lat": 55.475,
+   "lon": 157.25,
+   "block": "KAMCHATKA_9_1",
+   "split": "test"
+  },
+  {
+   "region": "KAMCHATKA",
+   "lat": 54.575,
+   "lon": 158.85,
+   "block": "KAMCHATKA_0_9",
+   "split": "test"
+  },
+  {
+   "region": "KAMCHATKA",
+   "lat": 55.725,
+   "lon": 158.55,
+   "block": "KAMCHATKA_12_7",
+   "split": "test"
+  },
+  {
+   "region": "KAMCHATKA",
+   "lat": 54.625,
+   "lon": 157.95,
+   "block": "KAMCHATKA_1_4",
+   "split": "test"
+  },
+  {
+   "region": "KAMCHATKA",
+   "lat": 55.225,
+   "lon": 157.55,
+   "block": "KAMCHATKA_7_2",
+   "split": "test"
+  },
+  {
+   "region": "KAMCHATKA",
+   "lat": 55.075,
+   "lon": 157.45,
+   "block": "KAMCHATKA_5_2",
+   "split": "test"
+  },
+  {
+   "region": "KAMCHATKA",
+   "lat": 55.825,
+   "lon": 157.55,
+   "block": "KAMCHATKA_13_2",
+   "split": "test"
+  },
+  {
+   "region": "KAMCHATKA",
+   "lat": 55.675,
+   "lon": 158.85,
+   "block": "KAMCHATKA_11_9",
+   "split": "test"
+  },
+  {
+   "region": "KAMCHATKA",
+   "lat": 55.025,
+   "lon": 157.65,
+   "block": "KAMCHATKA_5_3",
+   "split": "test"
+  },
+  {
+   "region": "KAMCHATKA",
+   "lat": 55.675,
+   "lon": 157.85,
+   "block": "KAMCHATKA_11_4",
+   "split": "test"
+  },
+  {
+   "region": "KAMCHATKA",
+   "lat": 54.975,
+   "lon": 158.15,
+   "block": "KAMCHATKA_4_5",
+   "split": "test"
+  },
+  {
+   "region": "KAMCHATKA",
+   "lat": 55.875,
+   "lon": 158.85,
+   "block": "KAMCHATKA_13_9",
+   "split": "test"
+  },
+  {
+   "region": "KAMCHATKA",
+   "lat": 55.375,
+   "lon": 158.65,
+   "block": "KAMCHATKA_8_8",
+   "split": "test"
+  },
+  {
+   "region": "KAMCHATKA",
+   "lat": 54.975,
+   "lon": 157.75,
+   "block": "KAMCHATKA_4_3",
+   "split": "test"
+  },
+  {
+   "region": "KAMCHATKA",
+   "lat": 55.825,
+   "lon": 158.65,
+   "block": "KAMCHATKA_13_8",
+   "split": "test"
+  },
+  {
+   "region": "KAMCHATKA",
+   "lat": 55.075,
+   "lon": 158.05,
+   "block": "KAMCHATKA_5_5",
+   "split": "test"
+  },
+  {
+   "region": "KAMCHATKA",
+   "lat": 54.775,
+   "lon": 157.25,
+   "block": "KAMCHATKA_2_1",
+   "split": "test"
+  },
+  {
+   "region": "KAMCHATKA",
+   "lat": 54.925,
+   "lon": 157.65,
+   "block": "KAMCHATKA_4_3",
+   "split": "test"
+  },
+  {
+   "region": "KAMCHATKA",
+   "lat": 55.325,
+   "lon": 157.65,
+   "block": "KAMCHATKA_8_3",
+   "split": "test"
+  },
+  {
+   "region": "KAMCHATKA",
+   "lat": 55.925,
+   "lon": 157.65,
+   "block": "KAMCHATKA_14_3",
+   "split": "test"
+  },
+  {
+   "region": "KAMCHATKA",
+   "lat": 54.775,
+   "lon": 157.45,
+   "block": "KAMCHATKA_2_2",
+   "split": "test"
+  },
+  {
+   "region": "KAMCHATKA",
+   "lat": 55.675,
+   "lon": 158.65,
+   "block": "KAMCHATKA_11_8",
+   "split": "test"
+  },
+  {
+   "region": "KAMCHATKA",
+   "lat": 54.875,
+   "lon": 157.55,
+   "block": "KAMCHATKA_3_2",
+   "split": "test"
+  },
+  {
+   "region": "KAMCHATKA",
+   "lat": 55.875,
+   "lon": 158.25,
+   "block": "KAMCHATKA_13_6",
+   "split": "test"
+  },
+  {
+   "region": "KAMCHATKA",
+   "lat": 55.925,
+   "lon": 157.35,
+   "block": "KAMCHATKA_14_1",
+   "split": "test"
+  },
+  {
+   "region": "KAMCHATKA",
+   "lat": 55.725,
+   "lon": 157.25,
+   "block": "KAMCHATKA_12_1",
+   "split": "test"
+  },
+  {
+   "region": "KAMCHATKA",
+   "lat": 55.125,
+   "lon": 157.65,
+   "block": "KAMCHATKA_6_3",
+   "split": "test"
+  },
+  {
+   "region": "KAMCHATKA",
+   "lat": 55.825,
+   "lon": 158.35,
+   "block": "KAMCHATKA_13_6",
+   "split": "test"
+  },
+  {
+   "region": "KAMCHATKA",
+   "lat": 55.375,
+   "lon": 158.15,
+   "block": "KAMCHATKA_8_5",
+   "split": "test"
+  },
+  {
+   "region": "KAMCHATKA",
+   "lat": 54.975,
+   "lon": 157.15,
+   "block": "KAMCHATKA_4_0",
+   "split": "test"
+  },
+  {
+   "region": "KAMCHATKA",
+   "lat": 54.525,
+   "lon": 157.35,
+   "block": "KAMCHATKA_0_1",
+   "split": "tune"
+  },
+  {
+   "region": "KAMCHATKA",
+   "lat": 54.875,
+   "lon": 157.85,
+   "block": "KAMCHATKA_3_4",
+   "split": "tune"
+  },
+  {
+   "region": "KAMCHATKA",
+   "lat": 55.725,
+   "lon": 157.85,
+   "block": "KAMCHATKA_12_4",
+   "split": "tune"
+  },
+  {
+   "region": "KAMCHATKA",
+   "lat": 55.325,
+   "lon": 158.65,
+   "block": "KAMCHATKA_8_8",
+   "split": "tune"
+  },
+  {
+   "region": "KAMCHATKA",
+   "lat": 55.575,
+   "lon": 157.75,
+   "block": "KAMCHATKA_10_3",
+   "split": "tune"
+  },
+  {
+   "region": "KAMCHATKA",
+   "lat": 55.275,
+   "lon": 157.45,
+   "block": "KAMCHATKA_7_2",
+   "split": "tune"
+  },
+  {
+   "region": "KAMCHATKA",
+   "lat": 55.425,
+   "lon": 157.75,
+   "block": "KAMCHATKA_9_3",
+   "split": "tune"
+  },
+  {
+   "region": "KAMCHATKA",
+   "lat": 54.625,
+   "lon": 158.95,
+   "block": "KAMCHATKA_1_9",
+   "split": "tune"
+  },
+  {
+   "region": "KAMCHATKA",
+   "lat": 54.575,
+   "lon": 157.35,
+   "block": "KAMCHATKA_0_1",
+   "split": "tune"
+  },
+  {
+   "region": "KAMCHATKA",
+   "lat": 55.625,
+   "lon": 158.75,
+   "block": "KAMCHATKA_11_8",
+   "split": "tune"
+  },
+  {
+   "region": "KAMCHATKA",
+   "lat": 55.825,
+   "lon": 157.75,
+   "block": "KAMCHATKA_13_3",
+   "split": "tune"
+  },
+  {
+   "region": "KAMCHATKA",
+   "lat": 54.825,
+   "lon": 157.75,
+   "block": "KAMCHATKA_3_3",
+   "split": "tune"
+  }
+ ]
+}

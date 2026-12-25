@@ -1,0 +1,53 @@
+{
+ "verdict": "REPAIR WORKS",
+ "cells": {
+  "YUKON asc equi7": {
+   "share_right": 1.0,
+   "ci": [
+    1.0,
+    1.0
+   ],
+   "median_r": 0.97929099292688,
+   "gap": 0.7770213943454247,
+   "label": "right",
+   "places": 48,
+   "T0": 1.0,
+   "error_m": 23.518526460063587,
+   "share_right_before": 0.0,
+   "error_m_before": 141.55230226949723,
+   "error_m_utm": 43.83058222967966
+  },
+  "ICELAND asc equi7": {
+   "share_right": 1.0,
+   "ci": [
+    1.0,
+    1.0
+   ],
+   "median_r": 0.9716807785787678,
+   "gap": 0.7587892671159407,
+   "label": "right",
+   "places": 48,
+   "T0": 1.0,
+   "error_m": 25.789354936248227,
+   "share_right_before": 0.0,
+   "error_m_before": 126.65559611586696,
+   "error_m_utm": 56.946639342651835
+  },
+  "KAMCHATKA desc equi7": {
+   "share_right": 1.0,
+   "ci": [
+    1.0,
+    1.0
+   ],
+   "median_r": 0.9670977569565713,
+   "gap": 0.7772810230416318,
+   "label": "right",
+   "places": 48,
+   "T0": 1.0,
+   "error_m": 25.334066973948588,
+   "share_right_before": 0.0,
+   "error_m_before": 118.76932206703236,
+   "error_m_utm": 24.985666597080467
+  }
+ }
+}

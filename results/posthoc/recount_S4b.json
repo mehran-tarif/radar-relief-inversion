@@ -1,0 +1,272 @@
+{
+ "asis ALASKA asc": {
+  "places": 48,
+  "right": 0.20833333333333334,
+  "with_sign": -0.21513010440054062
+ },
+ "light ALASKA asc": {
+  "places": 48,
+  "right": 0.9791666666666666,
+  "with_sign": 0.44757542758814584
+ },
+ "light_wrong ALASKA asc": {
+  "places": 48,
+  "right": 0.0,
+  "with_sign": -0.4164712686214722
+ },
+ "asis ALASKA asc_utm": {
+  "places": 48,
+  "right": 0.8125,
+  "with_sign": 0.25876282351807095
+ },
+ "light ALASKA asc_utm": {
+  "places": 48,
+  "right": 0.9583333333333334,
+  "with_sign": 0.4980283051390331
+ },
+ "light_wrong ALASKA asc_utm": {
+  "places": 48,
+  "right": 0.020833333333333332,
+  "with_sign": -0.46847672718638766
+ },
+ "asis ALASKA desc": {
+  "places": 45,
+  "right": 0.6222222222222222,
+  "with_sign": 0.10359442558723343
+ },
+ "light ALASKA desc": {
+  "places": 45,
+  "right": 0.9111111111111111,
+  "with_sign": 0.33193700958770006
+ },
+ "light_wrong ALASKA desc": {
+  "places": 45,
+  "right": 0.044444444444444446,
+  "with_sign": -0.40760860979998365
+ },
+ "asis ALASKA desc_utm": {
+  "places": 45,
+  "right": 0.6666666666666666,
+  "with_sign": 0.09897043315491239
+ },
+ "light ALASKA desc_utm": {
+  "places": 45,
+  "right": 0.9555555555555556,
+  "with_sign": 0.4518260141647681
+ },
+ "light_wrong ALASKA desc_utm": {
+  "places": 45,
+  "right": 0.022222222222222223,
+  "with_sign": -0.5070388955354878
+ },
+ "asis JAPAN desc": {
+  "places": 48,
+  "right": 0.020833333333333332,
+  "with_sign": -0.5917578361781912
+ },
+ "light JAPAN desc": {
+  "places": 48,
+  "right": 1.0,
+  "with_sign": 0.6456697112261719
+ },
+ "light_wrong JAPAN desc": {
+  "places": 48,
+  "right": 0.0,
+  "with_sign": -0.6727060625959554
+ },
+ "asis JAPAN desc_utm": {
+  "places": 48,
+  "right": 0.8958333333333334,
+  "with_sign": 0.37889191026346963
+ },
+ "light JAPAN desc_utm": {
+  "places": 48,
+  "right": 1.0,
+  "with_sign": 0.7264171568704816
+ },
+ "light_wrong JAPAN desc_utm": {
+  "places": 48,
+  "right": 0.0,
+  "with_sign": -0.7294252748923432
+ },
+ "asis JOTUNHEIMEN asc": {
+  "places": 48,
+  "right": 0.6041666666666666,
+  "with_sign": 0.05123139835896786
+ },
+ "light JOTUNHEIMEN asc": {
+  "places": 48,
+  "right": 1.0,
+  "with_sign": 0.6068648138806377
+ },
+ "light_wrong JOTUNHEIMEN asc": {
+  "places": 48,
+  "right": 0.0,
+  "with_sign": -0.5881579109851617
+ },
+ "asis JOTUNHEIMEN asc_utm": {
+  "places": 48,
+  "right": 0.75,
+  "with_sign": 0.21826698777109418
+ },
+ "light JOTUNHEIMEN asc_utm": {
+  "places": 48,
+  "right": 1.0,
+  "with_sign": 0.56010854314164
+ },
+ "light_wrong JOTUNHEIMEN asc_utm": {
+  "places": 48,
+  "right": 0.041666666666666664,
+  "with_sign": -0.5493224966205772
+ },
+ "asis JOTUNHEIMEN desc": {
+  "places": 48,
+  "right": 0.9166666666666666,
+  "with_sign": 0.30878541423022715
+ },
+ "light JOTUNHEIMEN desc": {
+  "places": 48,
+  "right": 1.0,
+  "with_sign": 0.48914118289137565
+ },
+ "light_wrong JOTUNHEIMEN desc": {
+  "places": 48,
+  "right": 0.020833333333333332,
+  "with_sign": -0.5058706737969564
+ },
+ "asis JOTUNHEIMEN desc_utm": {
+  "places": 48,
+  "right": 0.7083333333333334,
+  "with_sign": 0.20631563592842692
+ },
+ "light JOTUNHEIMEN desc_utm": {
+  "places": 48,
+  "right": 0.9583333333333334,
+  "with_sign": 0.49884801963967823
+ },
+ "light_wrong JOTUNHEIMEN desc_utm": {
+  "places": 48,
+  "right": 0.041666666666666664,
+  "with_sign": -0.5173843347003105
+ },
+ "asis KORYAK asc": {
+  "places": 48,
+  "right": 0.9583333333333334,
+  "with_sign": 0.24975822783131277
+ },
+ "light KORYAK asc": {
+  "places": 48,
+  "right": 1.0,
+  "with_sign": 0.4963978229313168
+ },
+ "light_wrong KORYAK asc": {
+  "places": 48,
+  "right": 0.0,
+  "with_sign": -0.487334976258905
+ },
+ "asis KORYAK asc_utm": {
+  "places": 48,
+  "right": 1.0,
+  "with_sign": 0.49480629699860557
+ },
+ "light KORYAK asc_utm": {
+  "places": 48,
+  "right": 1.0,
+  "with_sign": 0.5110122495729832
+ },
+ "light_wrong KORYAK asc_utm": {
+  "places": 48,
+  "right": 0.0,
+  "with_sign": -0.47256749107430457
+ },
+ "asis KORYAK desc": {
+  "places": 48,
+  "right": 0.08333333333333333,
+  "with_sign": -0.32243405642861883
+ },
+ "light KORYAK desc": {
+  "places": 48,
+  "right": 1.0,
+  "with_sign": 0.40348695749456104
+ },
+ "light_wrong KORYAK desc": {
+  "places": 48,
+  "right": 0.0,
+  "with_sign": -0.35402634354791523
+ },
+ "asis KORYAK desc_utm": {
+  "places": 48,
+  "right": 0.8541666666666666,
+  "with_sign": 0.26350679958551587
+ },
+ "light KORYAK desc_utm": {
+  "places": 48,
+  "right": 1.0,
+  "with_sign": 0.5293953259839512
+ },
+ "light_wrong KORYAK desc_utm": {
+  "places": 48,
+  "right": 0.0,
+  "with_sign": -0.4956079434364353
+ },
+ "asis OTZTAL asc": {
+  "places": 23,
+  "right": 0.6086956521739131,
+  "with_sign": 0.1280608015961419
+ },
+ "light OTZTAL asc": {
+  "places": 23,
+  "right": 1.0,
+  "with_sign": 0.8540560746398027
+ },
+ "light_wrong OTZTAL asc": {
+  "places": 23,
+  "right": 0.0,
+  "with_sign": -0.801584130618145
+ },
+ "asis OTZTAL asc_utm": {
+  "places": 23,
+  "right": 1.0,
+  "with_sign": 0.4583838883897787
+ },
+ "light OTZTAL asc_utm": {
+  "places": 23,
+  "right": 1.0,
+  "with_sign": 0.8035327101591772
+ },
+ "light_wrong OTZTAL asc_utm": {
+  "places": 23,
+  "right": 0.0,
+  "with_sign": -0.7535288093817482
+ },
+ "asis OTZTAL desc": {
+  "places": 25,
+  "right": 0.92,
+  "with_sign": 0.5238622360545596
+ },
+ "light OTZTAL desc": {
+  "places": 25,
+  "right": 1.0,
+  "with_sign": 0.7749882707498026
+ },
+ "light_wrong OTZTAL desc": {
+  "places": 25,
+  "right": 0.0,
+  "with_sign": -0.7625723560681211
+ },
+ "asis OTZTAL desc_utm": {
+  "places": 25,
+  "right": 0.76,
+  "with_sign": 0.2570858200799104
+ },
+ "light OTZTAL desc_utm": {
+  "places": 25,
+  "right": 1.0,
+  "with_sign": 0.7645160515604641
+ },
+ "light_wrong OTZTAL desc_utm": {
+  "places": 25,
+  "right": 0.0,
+  "with_sign": -0.7601937357569412
+ }
+}

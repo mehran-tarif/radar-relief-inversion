@@ -1,0 +1,3742 @@
+{
+ "sets": {
+  "second turned test, set D": {
+   "images": 199,
+   "in_S1_test": 195,
+   "in_S1_at_all": 195
+  },
+  "second turned test, set F": {
+   "images": 140,
+   "in_S1_test": 0,
+   "in_S1_at_all": 0
+  },
+  "test images of the networks": {
+   "images": 448,
+   "read_in_S1": 320,
+   "read_in_S1_or_turned": 340,
+   "read_in_any_test": 340,
+   "read_in_any_test_or_as_tuning_images": 349,
+   "groups": 55,
+   "cells": 79
+  },
+  "second turned test, sets F and D": {
+   "first_turned_run": 0
+  }
+ },
+ "every": {
+  "U-Net as": {
+   "asc": {
+    "O": [
+     0.9877049180327869,
+     "right",
+     0.9479154036041129,
+     0.8956624224148189
+    ],
+    "E": [
+     0.9836065573770492,
+     "right",
+     0.9490414484313261,
+     0.8907607648850456
+    ],
+    "N": [
+     0.1290983606557377,
+     "inverted",
+     -0.9103034574098918,
+     0.8162978308578782
+    ],
+    "R": [
+     0.08196721311475409,
+     "inverted",
+     -0.9199115601256399,
+     0.8277153669894465
+    ]
+   },
+   "desc": {
+    "O": [
+     1.0,
+     "right",
+     0.9540511449669737,
+     0.8949668119334662
+    ],
+    "E": [
+     0.9910714285714286,
+     "right",
+     0.9532138652906115,
+     0.8940544924449472
+    ],
+    "N": [
+     0.04017857142857143,
+     "inverted",
+     -0.9349563887148138,
+     0.8497420819915382
+    ],
+    "R": [
+     0.08035714285714286,
+     "inverted",
+     -0.9296105339742211,
+     0.8416338654263746
+    ]
+   }
+  },
+  "U-Net as 4x": {
+   "asc": {
+    "O": [
+     0.9897540983606558,
+     "right",
+     0.9576143776704733,
+     0.86817017833513
+    ],
+    "E": [
+     0.9918032786885246,
+     "right",
+     0.9631340741582931,
+     0.8762037143603829
+    ],
+    "N": [
+     0.22950819672131148,
+     "inverted",
+     -0.9196703503920277,
+     0.7400992627953431
+    ],
+    "R": [
+     0.19467213114754098,
+     "inverted",
+     -0.9158671711169583,
+     0.7410165303398881
+    ]
+   },
+   "desc": {
+    "O": [
+     0.9933035714285714,
+     "right",
+     0.9664252497211154,
+     0.8934895966294154
+    ],
+    "E": [
+     0.9866071428571429,
+     "right",
+     0.9655564486793077,
+     0.8765353344478656
+    ],
+    "N": [
+     0.16517857142857142,
+     "inverted",
+     -0.9416151748598378,
+     0.788130942033637
+    ],
+    "R": [
+     0.16964285714285715,
+     "inverted",
+     -0.9424733898049682,
+     0.7935160778219316
+    ]
+   }
+  },
+  "U-Net ew": {
+   "asc": {
+    "O": [
+     0.9979508196721312,
+     "right",
+     0.9465611661394582,
+     0.9129815371305048
+    ],
+    "E": [
+     0.9938524590163934,
+     "right",
+     0.9483073413462546,
+     0.9104226854886188
+    ],
+    "N": [
+     0.06762295081967214,
+     "inverted",
+     -0.9035630291517718,
+     0.8407797350998875
+    ],
+    "R": [
+     0.07172131147540983,
+     "inverted",
+     -0.9038429518530314,
+     0.8377927410273753
+    ]
+   },
+   "desc": {
+    "O": [
+     1.0,
+     "right",
+     0.9538771162450652,
+     0.9132114830810678
+    ],
+    "E": [
+     1.0,
+     "right",
+     0.9536449216480483,
+     0.9116589278047013
+    ],
+    "N": [
+     0.05133928571428571,
+     "inverted",
+     -0.9165375958518941,
+     0.8721835778988684
+    ],
+    "R": [
+     0.046875,
+     "inverted",
+     -0.923337317663752,
+     0.8729685588703764
+    ]
+   }
+  },
+  "U-Net ns": {
+   "asc": {
+    "O": [
+     0.16188524590163936,
+     "inverted",
+     -0.9126913906680776,
+     0.8122980051769799
+    ],
+    "E": [
+     0.0942622950819672,
+     "inverted",
+     -0.9237664057226342,
+     0.832779881886458
+    ],
+    "N": [
+     0.9877049180327869,
+     "right",
+     0.949587783456247,
+     0.891088969439576
+    ],
+    "R": [
+     0.9774590163934426,
+     "right",
+     0.9479561891309267,
+     0.88872781733712
+    ]
+   },
+   "desc": {
+    "O": [
+     0.060267857142857144,
+     "inverted",
+     -0.9385617499204866,
+     0.8525538271476913
+    ],
+    "E": [
+     0.08482142857142858,
+     "inverted",
+     -0.928098586062569,
+     0.8426530277068464
+    ],
+    "N": [
+     1.0,
+     "right",
+     0.9565938267524143,
+     0.8998332039442825
+    ],
+    "R": [
+     0.9910714285714286,
+     "right",
+     0.9547976437924067,
+     0.9040534983016465
+    ]
+   }
+  },
+  "U-Net half8": {
+   "asc": {
+    "O": [
+     0.9959016393442623,
+     "right",
+     0.944485386864971,
+     0.9045584680910999
+    ],
+    "E": [
+     0.9959016393442623,
+     "right",
+     0.9426285333678562,
+     0.9063379708889343
+    ],
+    "N": [
+     0.022540983606557378,
+     "inverted",
+     -0.9116046747444233,
+     0.8653325248361421
+    ],
+    "R": [
+     0.01639344262295082,
+     "inverted",
+     -0.9196627269281901,
+     0.8630212705275538
+    ]
+   },
+   "desc": {
+    "O": [
+     1.0,
+     "right",
+     0.9517734242823793,
+     0.9150950428070852
+    ],
+    "E": [
+     1.0,
+     "right",
+     0.9509933303161711,
+     0.9178565898458046
+    ],
+    "N": [
+     0.024553571428571428,
+     "inverted",
+     -0.9328256273063882,
+     0.8870786451797903
+    ],
+    "R": [
+     0.013392857142857142,
+     "inverted",
+     -0.9274225363287985,
+     0.8861574436692841
+    ]
+   }
+  },
+  "U-Net as direction": {
+   "asc": {
+    "O": [
+     1.0,
+     "right",
+     0.967680466104164,
+     0.9391756045205275
+    ],
+    "E": [
+     1.0,
+     "right",
+     0.9662319548490941,
+     0.9426052323701435
+    ],
+    "N": [
+     0.9979508196721312,
+     "right",
+     0.939445645682756,
+     0.8881121594552941
+    ],
+    "R": [
+     0.9979508196721312,
+     "right",
+     0.9424228681084557,
+     0.8820830371070085
+    ]
+   },
+   "desc": {
+    "O": [
+     1.0,
+     "right",
+     0.9715327380698546,
+     0.9425002423020278
+    ],
+    "E": [
+     1.0,
+     "right",
+     0.971105374307879,
+     0.9358133119108616
+    ],
+    "N": [
+     1.0,
+     "right",
+     0.9494712671908045,
+     0.901532444519964
+    ],
+    "R": [
+     1.0,
+     "right",
+     0.9459480903236066,
+     0.9105950442681356
+    ]
+   }
+  },
+  "U-Net all8": {
+   "asc": {
+    "O": [
+     0.7397540983606558,
+     "right",
+     0.2658899182504947,
+     0.2981382518064058
+    ],
+    "E": [
+     0.7459016393442623,
+     "right",
+     0.26397460754660423,
+     0.2996753102687767
+    ],
+    "N": [
+     0.7377049180327869,
+     "right",
+     0.2906815618659702,
+     0.2991529745132932
+    ],
+    "R": [
+     0.7377049180327869,
+     "right",
+     0.26549455671440847,
+     0.294456526296496
+    ]
+   },
+   "desc": {
+    "O": [
+     0.7611607142857143,
+     "right",
+     0.28725486380784226,
+     0.2896777564726212
+    ],
+    "E": [
+     0.7745535714285714,
+     "right",
+     0.30911335026043385,
+     0.28965420502559286
+    ],
+    "N": [
+     0.7566964285714286,
+     "right",
+     0.28805584741947754,
+     0.28994477203590313
+    ],
+    "R": [
+     0.7723214285714286,
+     "right",
+     0.3104461752245322,
+     0.2914415432732911
+    ]
+   }
+  },
+  "U-Net all8 4x": {
+   "asc": {
+    "O": [
+     0.8872950819672131,
+     "right",
+     0.8193104400795488,
+     0.7475245864951351
+    ],
+    "E": [
+     0.8975409836065574,
+     "right",
+     0.8215693100758578,
+     0.7394742836081627
+    ],
+    "N": [
+     0.889344262295082,
+     "right",
+     0.8333777056358647,
+     0.7261940190569433
+    ],
+    "R": [
+     0.8995901639344263,
+     "right",
+     0.8192192903912716,
+     0.7505048090095015
+    ]
+   },
+   "desc": {
+    "O": [
+     0.9419642857142857,
+     "right",
+     0.8328849874224021,
+     0.7430590926048626
+    ],
+    "E": [
+     0.9352678571428571,
+     "right",
+     0.8327826435901217,
+     0.7335845989018215
+    ],
+    "N": [
+     0.9375,
+     "right",
+     0.8309004781625856,
+     0.7383335175248317
+    ],
+    "R": [
+     0.9375,
+     "right",
+     0.8404724604148792,
+     0.7428027837227592
+    ]
+   }
+  },
+  "U-Net all8 direction": {
+   "asc": {
+    "O": [
+     0.9979508196721312,
+     "right",
+     0.9663455447764921,
+     0.9384514763887277
+    ],
+    "E": [
+     1.0,
+     "right",
+     0.9658315016716763,
+     0.9410889406521896
+    ],
+    "N": [
+     0.9979508196721312,
+     "right",
+     0.9662930849197601,
+     0.9357991137690442
+    ],
+    "R": [
+     0.9979508196721312,
+     "right",
+     0.9668309154668657,
+     0.9433495674110978
+    ]
+   },
+   "desc": {
+    "O": [
+     1.0,
+     "right",
+     0.9716843039377157,
+     0.9443095027283175
+    ],
+    "E": [
+     1.0,
+     "right",
+     0.9729189494431347,
+     0.9392810750075259
+    ],
+    "N": [
+     1.0,
+     "right",
+     0.9722247115551135,
+     0.943929218842574
+    ],
+    "R": [
+     1.0,
+     "right",
+     0.9714572785342916,
+     0.9405764907896723
+    ]
+   }
+  },
+  "Copernicus-FM as": {
+   "asc": {
+    "O": [
+     0.9959016393442623,
+     "right",
+     0.8984385460419347,
+     0.8452273741719607
+    ],
+    "E": [
+     0.9877049180327869,
+     "right",
+     0.9026151191719909,
+     0.852328481872271
+    ],
+    "N": [
+     0.22950819672131148,
+     "inverted",
+     -0.7884583664011311,
+     0.7185467559703153
+    ],
+    "R": [
+     0.2069672131147541,
+     "inverted",
+     -0.7956475917089844,
+     0.7200933322837432
+    ]
+   },
+   "desc": {
+    "O": [
+     0.9977678571428571,
+     "right",
+     0.9075334542513334,
+     0.8794859301284722
+    ],
+    "E": [
+     0.9955357142857143,
+     "right",
+     0.9048725329279927,
+     0.8536450765211778
+    ],
+    "N": [
+     0.1875,
+     "inverted",
+     -0.8148349742188963,
+     0.7372689724676218
+    ],
+    "R": [
+     0.20089285714285715,
+     "inverted",
+     -0.8341735620455866,
+     0.7537214209109069
+    ]
+   }
+  },
+  "Copernicus-FM all8": {
+   "asc": {
+    "O": [
+     0.930327868852459,
+     "right",
+     0.7858896508138387,
+     0.6882612628425749
+    ],
+    "E": [
+     0.9282786885245902,
+     "right",
+     0.7781313882558653,
+     0.676719392403432
+    ],
+    "N": [
+     0.9159836065573771,
+     "right",
+     0.6915288449373291,
+     0.6222684607076904
+    ],
+    "R": [
+     0.9180327868852459,
+     "right",
+     0.684298153489153,
+     0.6172096267118363
+    ]
+   },
+   "desc": {
+    "O": [
+     0.9508928571428571,
+     "right",
+     0.7876165436141193,
+     0.6841227775653412
+    ],
+    "E": [
+     0.9620535714285714,
+     "right",
+     0.7850773937838602,
+     0.6952352084267499
+    ],
+    "N": [
+     0.9375,
+     "right",
+     0.7108660208195949,
+     0.6087635573683241
+    ],
+    "R": [
+     0.9375,
+     "right",
+     0.7082213901407223,
+     0.6138860114738732
+    ]
+   }
+  },
+  "Copernicus-FM all8 direction": {
+   "asc": {
+    "O": [
+     1.0,
+     "right",
+     0.9102797636199826,
+     0.8789704698654651
+    ],
+    "E": [
+     1.0,
+     "right",
+     0.9084250200319499,
+     0.8717380615972874
+    ],
+    "N": [
+     1.0,
+     "right",
+     0.9078962006687084,
+     0.864407058484008
+    ],
+    "R": [
+     1.0,
+     "right",
+     0.9040314450945419,
+     0.8608029926640717
+    ]
+   },
+   "desc": {
+    "O": [
+     1.0,
+     "right",
+     0.9146993326464521,
+     0.9019192238873501
+    ],
+    "E": [
+     1.0,
+     "right",
+     0.9130185322562601,
+     0.8981644455872054
+    ],
+    "N": [
+     1.0,
+     "right",
+     0.9072625050724094,
+     0.8796394574348827
+    ],
+    "R": [
+     1.0,
+     "right",
+     0.9091406356972296,
+     0.8880614415732684
+    ]
+   }
+  },
+  "SSL4EO-S12 as": {
+   "asc": {
+    "O": [
+     0.985655737704918,
+     "right",
+     0.913646230728272,
+     0.8560995623688161
+    ],
+    "E": [
+     0.9918032786885246,
+     "right",
+     0.9151750050046508,
+     0.8610521005815543
+    ],
+    "N": [
+     0.19057377049180327,
+     "inverted",
+     -0.8651158631226534,
+     0.7633441783478587
+    ],
+    "R": [
+     0.2459016393442623,
+     "inverted",
+     -0.8562736620527509,
+     0.7604663048724717
+    ]
+   },
+   "desc": {
+    "O": [
+     0.9955357142857143,
+     "right",
+     0.9235717393097438,
+     0.8743371068218738
+    ],
+    "E": [
+     0.9866071428571429,
+     "right",
+     0.9231053129956368,
+     0.8606078509516646
+    ],
+    "N": [
+     0.20758928571428573,
+     "inverted",
+     -0.8741605553727196,
+     0.7908346428185953
+    ],
+    "R": [
+     0.15401785714285715,
+     "inverted",
+     -0.880050988751305,
+     0.7792110307895559
+    ]
+   }
+  },
+  "SSL4EO-S12 all8": {
+   "asc": {
+    "O": [
+     0.9200819672131147,
+     "right",
+     0.7824339228007012,
+     0.6239563426559542
+    ],
+    "E": [
+     0.8934426229508197,
+     "right",
+     0.751308067843342,
+     0.6051509650673862
+    ],
+    "N": [
+     0.8688524590163934,
+     "right",
+     0.7512118400369645,
+     0.592521252783887
+    ],
+    "R": [
+     0.875,
+     "right",
+     0.735804113330355,
+     0.594546404260061
+    ]
+   },
+   "desc": {
+    "O": [
+     0.8928571428571429,
+     "right",
+     0.7644208578198064,
+     0.5914916450339853
+    ],
+    "E": [
+     0.9263392857142857,
+     "right",
+     0.7850056110529864,
+     0.6179534023426407
+    ],
+    "N": [
+     0.875,
+     "right",
+     0.7020009623087624,
+     0.5460961350105176
+    ],
+    "R": [
+     0.9017857142857143,
+     "right",
+     0.6984162730229944,
+     0.5502793790784068
+    ]
+   }
+  },
+  "images": {
+   "asc": 488,
+   "desc": 448
+  }
+ },
+ "scenes": [
+  {
+   "region": "YUKON",
+   "orbit": "asc",
+   "date": "20230624",
+   "scene": "S1A_IW_GRDH_1SDV_20230624T025632_20230624T025657_049122_05E81B_4029",
+   "places": 39,
+   "right": {
+    "TerraMind": 0,
+    "U-Net as": 0,
+    "U-Net as 4x": 0,
+    "U-Net ew": 0,
+    "U-Net ns": 39,
+    "U-Net half8": 0,
+    "U-Net as direction": 39,
+    "U-Net all8": 29,
+    "U-Net all8 4x": 34,
+    "U-Net all8 direction": 39,
+    "Copernicus-FM as": 1,
+    "Copernicus-FM all8": 34,
+    "Copernicus-FM all8 direction": 39,
+    "SSL4EO-S12 as": 0,
+    "SSL4EO-S12 all8": 26
+   }
+  },
+  {
+   "region": "YUKON",
+   "orbit": "asc",
+   "date": "20230624",
+   "scene": "S1A_IW_GRDH_1SDV_20230624T025657_20230624T025722_049122_05E81B_FEF9",
+   "places": 5,
+   "right": {
+    "TerraMind": 0,
+    "U-Net as": 0,
+    "U-Net as 4x": 0,
+    "U-Net ew": 0,
+    "U-Net ns": 5,
+    "U-Net half8": 0,
+    "U-Net as direction": 5,
+    "U-Net all8": 5,
+    "U-Net all8 4x": 5,
+    "U-Net all8 direction": 5,
+    "Copernicus-FM as": 0,
+    "Copernicus-FM all8": 4,
+    "Copernicus-FM all8 direction": 5,
+    "SSL4EO-S12 as": 0,
+    "SSL4EO-S12 all8": 3
+   }
+  },
+  {
+   "region": "YUKON",
+   "orbit": "asc",
+   "date": "20230708",
+   "scene": "S1A_IW_GRDH_1SDV_20230708T024026_20230708T024051_049326_05EE76_B1D6",
+   "places": 4,
+   "right": {
+    "TerraMind": 0,
+    "U-Net as": 0,
+    "U-Net as 4x": 0,
+    "U-Net ew": 0,
+    "U-Net ns": 4,
+    "U-Net half8": 0,
+    "U-Net as direction": 4,
+    "U-Net all8": 4,
+    "U-Net all8 4x": 4,
+    "U-Net all8 direction": 4,
+    "Copernicus-FM as": 0,
+    "Copernicus-FM all8": 3,
+    "Copernicus-FM all8 direction": 4,
+    "SSL4EO-S12 as": 0,
+    "SSL4EO-S12 all8": 3
+   }
+  },
+  {
+   "region": "YUKON",
+   "orbit": "desc",
+   "date": "20230616",
+   "scene": "S1A_IW_GRDH_1SDV_20230616T154737_20230616T154802_049013_05E4DF_2250",
+   "places": 48,
+   "right": {
+    "TerraMind": 48,
+    "U-Net as": 48,
+    "U-Net as 4x": 48,
+    "U-Net ew": 48,
+    "U-Net ns": 0,
+    "U-Net half8": 48,
+    "U-Net as direction": 48,
+    "U-Net all8": 35,
+    "U-Net all8 4x": 44,
+    "U-Net all8 direction": 48,
+    "Copernicus-FM as": 48,
+    "Copernicus-FM all8": 48,
+    "Copernicus-FM all8 direction": 48,
+    "SSL4EO-S12 as": 48,
+    "SSL4EO-S12 all8": 47
+   }
+  },
+  {
+   "region": "ICELAND",
+   "orbit": "asc",
+   "date": "20230616",
+   "scene": "S1A_IW_GRDH_1SDV_20230616T185119_20230616T185144_049015_05E4ED_7BDF",
+   "places": 40,
+   "right": {
+    "TerraMind": 0,
+    "U-Net as": 1,
+    "U-Net as 4x": 1,
+    "U-Net ew": 1,
+    "U-Net ns": 39,
+    "U-Net half8": 0,
+    "U-Net as direction": 40,
+    "U-Net all8": 20,
+    "U-Net all8 4x": 36,
+    "U-Net all8 direction": 40,
+    "Copernicus-FM as": 1,
+    "Copernicus-FM all8": 31,
+    "Copernicus-FM all8 direction": 40,
+    "SSL4EO-S12 as": 0,
+    "SSL4EO-S12 all8": 29
+   }
+  },
+  {
+   "region": "ICELAND",
+   "orbit": "asc",
+   "date": "20230616",
+   "scene": "S1A_IW_GRDH_1SDV_20230616T185144_20230616T185212_049015_05E4ED_28FA",
+   "places": 3,
+   "right": {
+    "TerraMind": 0,
+    "U-Net as": 0,
+    "U-Net as 4x": 0,
+    "U-Net ew": 0,
+    "U-Net ns": 3,
+    "U-Net half8": 0,
+    "U-Net as direction": 3,
+    "U-Net all8": 2,
+    "U-Net all8 4x": 3,
+    "U-Net all8 direction": 3,
+    "Copernicus-FM as": 0,
+    "Copernicus-FM all8": 2,
+    "Copernicus-FM all8 direction": 3,
+    "SSL4EO-S12 as": 0,
+    "SSL4EO-S12 all8": 2
+   }
+  },
+  {
+   "region": "ICELAND",
+   "orbit": "asc",
+   "date": "20230623",
+   "scene": "S1A_IW_GRDH_1SDV_20230623T184332_20230623T184409_049117_05E7FE_3B63",
+   "places": 5,
+   "right": {
+    "TerraMind": 0,
+    "U-Net as": 0,
+    "U-Net as 4x": 0,
+    "U-Net ew": 0,
+    "U-Net ns": 5,
+    "U-Net half8": 0,
+    "U-Net as direction": 5,
+    "U-Net all8": 2,
+    "U-Net all8 4x": 4,
+    "U-Net all8 direction": 5,
+    "Copernicus-FM as": 0,
+    "Copernicus-FM all8": 4,
+    "Copernicus-FM all8 direction": 5,
+    "SSL4EO-S12 as": 0,
+    "SSL4EO-S12 all8": 4
+   }
+  },
+  {
+   "region": "ICELAND",
+   "orbit": "desc",
+   "date": "20230616",
+   "scene": "S1A_IW_GRDH_1SDV_20230616T073334_20230616T073403_049008_05E4B0_F505",
+   "places": 13,
+   "right": {
+    "TerraMind": 12,
+    "U-Net as": 13,
+    "U-Net as 4x": 13,
+    "U-Net ew": 13,
+    "U-Net ns": 0,
+    "U-Net half8": 13,
+    "U-Net as direction": 13,
+    "U-Net all8": 3,
+    "U-Net all8 4x": 8,
+    "U-Net all8 direction": 13,
+    "Copernicus-FM as": 13,
+    "Copernicus-FM all8": 11,
+    "Copernicus-FM all8 direction": 13,
+    "SSL4EO-S12 as": 13,
+    "SSL4EO-S12 all8": 9
+   }
+  },
+  {
+   "region": "ICELAND",
+   "orbit": "desc",
+   "date": "20230619",
+   "scene": "S1A_IW_GRDH_1SDV_20230619T075808_20230619T075837_049052_05E60A_107D",
+   "places": 10,
+   "right": {
+    "TerraMind": 10,
+    "U-Net as": 10,
+    "U-Net as 4x": 10,
+    "U-Net ew": 10,
+    "U-Net ns": 0,
+    "U-Net half8": 10,
+    "U-Net as direction": 10,
+    "U-Net all8": 6,
+    "U-Net all8 4x": 8,
+    "U-Net all8 direction": 10,
+    "Copernicus-FM as": 10,
+    "Copernicus-FM all8": 9,
+    "Copernicus-FM all8 direction": 10,
+    "SSL4EO-S12 as": 10,
+    "SSL4EO-S12 all8": 8
+   }
+  },
+  {
+   "region": "ICELAND",
+   "orbit": "desc",
+   "date": "20230621",
+   "scene": "S1A_IW_GRDH_1SDV_20230621T074144_20230621T074213_049081_05E6EE_5B48",
+   "places": 25,
+   "right": {
+    "TerraMind": 25,
+    "U-Net as": 25,
+    "U-Net as 4x": 25,
+    "U-Net ew": 25,
+    "U-Net ns": 0,
+    "U-Net half8": 25,
+    "U-Net as direction": 25,
+    "U-Net all8": 19,
+    "U-Net all8 4x": 20,
+    "U-Net all8 direction": 25,
+    "Copernicus-FM as": 25,
+    "Copernicus-FM all8": 24,
+    "Copernicus-FM all8 direction": 25,
+    "SSL4EO-S12 as": 25,
+    "SSL4EO-S12 all8": 23
+   }
+  },
+  {
+   "region": "KAMCHATKA",
+   "orbit": "asc",
+   "date": "20230616",
+   "scene": "S1A_IW_GRDH_1SDV_20230616T071714_20230616T071739_049008_05E4AE_27D1",
+   "places": 33,
+   "right": {
+    "TerraMind": 33,
+    "U-Net as": 33,
+    "U-Net as 4x": 33,
+    "U-Net ew": 33,
+    "U-Net ns": 0,
+    "U-Net half8": 33,
+    "U-Net as direction": 33,
+    "U-Net all8": 21,
+    "U-Net all8 4x": 27,
+    "U-Net all8 direction": 33,
+    "Copernicus-FM as": 33,
+    "Copernicus-FM all8": 30,
+    "Copernicus-FM all8 direction": 33,
+    "SSL4EO-S12 as": 33,
+    "SSL4EO-S12 all8": 32
+   }
+  },
+  {
+   "region": "KAMCHATKA",
+   "orbit": "asc",
+   "date": "20230616",
+   "scene": "S1A_IW_GRDH_1SDV_20230616T071739_20230616T071750_049008_05E4AE_598D",
+   "places": 9,
+   "right": {
+    "TerraMind": 9,
+    "U-Net as": 9,
+    "U-Net as 4x": 9,
+    "U-Net ew": 9,
+    "U-Net ns": 0,
+    "U-Net half8": 9,
+    "U-Net as direction": 9,
+    "U-Net all8": 3,
+    "U-Net all8 4x": 6,
+    "U-Net all8 direction": 9,
+    "Copernicus-FM as": 9,
+    "Copernicus-FM all8": 8,
+    "Copernicus-FM all8 direction": 9,
+    "SSL4EO-S12 as": 9,
+    "SSL4EO-S12 all8": 8
+   }
+  },
+  {
+   "region": "KAMCHATKA",
+   "orbit": "asc",
+   "date": "20230618",
+   "scene": "S1A_IW_GRDH_1SDV_20230618T070117_20230618T070142_049037_05E598_106B",
+   "places": 1,
+   "right": {
+    "TerraMind": 1,
+    "U-Net as": 1,
+    "U-Net as 4x": 1,
+    "U-Net ew": 1,
+    "U-Net ns": 0,
+    "U-Net half8": 1,
+    "U-Net as direction": 1,
+    "U-Net all8": 0,
+    "U-Net all8 4x": 1,
+    "U-Net all8 direction": 1,
+    "Copernicus-FM as": 1,
+    "Copernicus-FM all8": 1,
+    "Copernicus-FM all8 direction": 1,
+    "SSL4EO-S12 as": 1,
+    "SSL4EO-S12 all8": 1
+   }
+  },
+  {
+   "region": "KAMCHATKA",
+   "orbit": "asc",
+   "date": "20230810",
+   "scene": "S1A_IW_GRDH_1SDV_20230810T070913_20230810T070941_049810_05FD75_4B38",
+   "places": 5,
+   "right": {
+    "TerraMind": 3,
+    "U-Net as": 5,
+    "U-Net as 4x": 5,
+    "U-Net ew": 5,
+    "U-Net ns": 0,
+    "U-Net half8": 5,
+    "U-Net as direction": 5,
+    "U-Net all8": 4,
+    "U-Net all8 4x": 5,
+    "U-Net all8 direction": 5,
+    "Copernicus-FM as": 5,
+    "Copernicus-FM all8": 5,
+    "Copernicus-FM all8 direction": 5,
+    "SSL4EO-S12 as": 5,
+    "SSL4EO-S12 all8": 5
+   }
+  },
+  {
+   "region": "KAMCHATKA",
+   "orbit": "desc",
+   "date": "20230617",
+   "scene": "S1A_IW_GRDH_1SDV_20230617T194848_20230617T194917_049030_05E569_E8F5",
+   "places": 44,
+   "right": {
+    "TerraMind": 0,
+    "U-Net as": 0,
+    "U-Net as 4x": 0,
+    "U-Net ew": 0,
+    "U-Net ns": 44,
+    "U-Net half8": 0,
+    "U-Net as direction": 37,
+    "U-Net all8": 26,
+    "U-Net all8 4x": 38,
+    "U-Net all8 direction": 44,
+    "Copernicus-FM as": 0,
+    "Copernicus-FM all8": 36,
+    "Copernicus-FM all8 direction": 44,
+    "SSL4EO-S12 as": 0,
+    "SSL4EO-S12 all8": 21
+   }
+  },
+  {
+   "region": "KAMCHATKA",
+   "orbit": "desc",
+   "date": "20230617",
+   "scene": "S1A_IW_GRDH_1SDV_20230617T194917_20230617T194942_049030_05E569_5FB0",
+   "places": 2,
+   "right": {
+    "TerraMind": 0,
+    "U-Net as": 0,
+    "U-Net as 4x": 0,
+    "U-Net ew": 0,
+    "U-Net ns": 2,
+    "U-Net half8": 0,
+    "U-Net as direction": 2,
+    "U-Net all8": 1,
+    "U-Net all8 4x": 1,
+    "U-Net all8 direction": 2,
+    "Copernicus-FM as": 0,
+    "Copernicus-FM all8": 2,
+    "Copernicus-FM all8 direction": 2,
+    "SSL4EO-S12 as": 0,
+    "SSL4EO-S12 all8": 0
+   }
+  },
+  {
+   "region": "KAMCHATKA",
+   "orbit": "desc",
+   "date": "20230624",
+   "scene": "S1A_IW_GRDH_1SDV_20230624T194047_20230624T194112_049132_05E87B_FBBF",
+   "places": 2,
+   "right": {
+    "TerraMind": 0,
+    "U-Net as": 0,
+    "U-Net as 4x": 0,
+    "U-Net ew": 0,
+    "U-Net ns": 2,
+    "U-Net half8": 0,
+    "U-Net as direction": 1,
+    "U-Net all8": 2,
+    "U-Net all8 4x": 2,
+    "U-Net all8 direction": 2,
+    "Copernicus-FM as": 0,
+    "Copernicus-FM all8": 2,
+    "Copernicus-FM all8 direction": 2,
+    "SSL4EO-S12 as": 0,
+    "SSL4EO-S12 all8": 2
+   }
+  }
+ ],
+ "seeds": {
+  "U-Net as": [
+   {
+    "YUKON": {
+     "asc utm": [
+      1.0,
+      "right"
+     ],
+     "asc equi7": [
+      0.0,
+      "inverted"
+     ],
+     "desc utm": [
+      1.0,
+      "right"
+     ],
+     "desc equi7": [
+      1.0,
+      "right"
+     ]
+    },
+    "ICELAND": {
+     "asc utm": [
+      0.9791666666666666,
+      "right"
+     ],
+     "asc equi7": [
+      0.020833333333333332,
+      "inverted"
+     ],
+     "desc utm": [
+      0.9791666666666666,
+      "right"
+     ],
+     "desc equi7": [
+      1.0,
+      "right"
+     ]
+    },
+    "KAMCHATKA": {
+     "asc utm": [
+      0.9791666666666666,
+      "right"
+     ],
+     "asc equi7": [
+      1.0,
+      "right"
+     ],
+     "desc utm": [
+      1.0,
+      "right"
+     ],
+     "desc equi7": [
+      0.0,
+      "inverted"
+     ]
+    }
+   },
+   {
+    "YUKON": {
+     "asc utm": [
+      1.0,
+      "right"
+     ],
+     "asc equi7": [
+      0.0,
+      "inverted"
+     ],
+     "desc utm": [
+      1.0,
+      "right"
+     ],
+     "desc equi7": [
+      1.0,
+      "right"
+     ]
+    },
+    "ICELAND": {
+     "asc utm": [
+      0.9791666666666666,
+      "right"
+     ],
+     "asc equi7": [
+      0.020833333333333332,
+      "inverted"
+     ],
+     "desc utm": [
+      0.9791666666666666,
+      "right"
+     ],
+     "desc equi7": [
+      1.0,
+      "right"
+     ]
+    },
+    "KAMCHATKA": {
+     "asc utm": [
+      1.0,
+      "right"
+     ],
+     "asc equi7": [
+      1.0,
+      "right"
+     ],
+     "desc utm": [
+      1.0,
+      "right"
+     ],
+     "desc equi7": [
+      0.0,
+      "inverted"
+     ]
+    }
+   },
+   {
+    "YUKON": {
+     "asc utm": [
+      1.0,
+      "right"
+     ],
+     "asc equi7": [
+      0.0,
+      "inverted"
+     ],
+     "desc utm": [
+      1.0,
+      "right"
+     ],
+     "desc equi7": [
+      1.0,
+      "right"
+     ]
+    },
+    "ICELAND": {
+     "asc utm": [
+      0.9791666666666666,
+      "right"
+     ],
+     "asc equi7": [
+      0.020833333333333332,
+      "inverted"
+     ],
+     "desc utm": [
+      0.9791666666666666,
+      "right"
+     ],
+     "desc equi7": [
+      1.0,
+      "right"
+     ]
+    },
+    "KAMCHATKA": {
+     "asc utm": [
+      0.9583333333333334,
+      "right"
+     ],
+     "asc equi7": [
+      1.0,
+      "right"
+     ],
+     "desc utm": [
+      1.0,
+      "right"
+     ],
+     "desc equi7": [
+      0.0,
+      "inverted"
+     ]
+    }
+   }
+  ],
+  "U-Net as 4x": [
+   {
+    "YUKON": {
+     "asc utm": [
+      1.0,
+      "right"
+     ],
+     "asc equi7": [
+      0.0,
+      "inverted"
+     ],
+     "desc utm": [
+      1.0,
+      "right"
+     ],
+     "desc equi7": [
+      1.0,
+      "right"
+     ]
+    },
+    "ICELAND": {
+     "asc utm": [
+      0.9583333333333334,
+      "right"
+     ],
+     "asc equi7": [
+      0.041666666666666664,
+      "inverted"
+     ],
+     "desc utm": [
+      0.9791666666666666,
+      "right"
+     ],
+     "desc equi7": [
+      1.0,
+      "right"
+     ]
+    },
+    "KAMCHATKA": {
+     "asc utm": [
+      0.9583333333333334,
+      "right"
+     ],
+     "asc equi7": [
+      1.0,
+      "right"
+     ],
+     "desc utm": [
+      0.9791666666666666,
+      "right"
+     ],
+     "desc equi7": [
+      0.0,
+      "inverted"
+     ]
+    }
+   },
+   {
+    "YUKON": {
+     "asc utm": [
+      1.0,
+      "right"
+     ],
+     "asc equi7": [
+      0.0,
+      "inverted"
+     ],
+     "desc utm": [
+      1.0,
+      "right"
+     ],
+     "desc equi7": [
+      1.0,
+      "right"
+     ]
+    },
+    "ICELAND": {
+     "asc utm": [
+      0.9791666666666666,
+      "right"
+     ],
+     "asc equi7": [
+      0.020833333333333332,
+      "inverted"
+     ],
+     "desc utm": [
+      0.9791666666666666,
+      "right"
+     ],
+     "desc equi7": [
+      1.0,
+      "right"
+     ]
+    },
+    "KAMCHATKA": {
+     "asc utm": [
+      0.9583333333333334,
+      "right"
+     ],
+     "asc equi7": [
+      1.0,
+      "right"
+     ],
+     "desc utm": [
+      0.9791666666666666,
+      "right"
+     ],
+     "desc equi7": [
+      0.0,
+      "inverted"
+     ]
+    }
+   },
+   {
+    "YUKON": {
+     "asc utm": [
+      1.0,
+      "right"
+     ],
+     "asc equi7": [
+      0.020833333333333332,
+      "inverted"
+     ],
+     "desc utm": [
+      1.0,
+      "right"
+     ],
+     "desc equi7": [
+      1.0,
+      "right"
+     ]
+    },
+    "ICELAND": {
+     "asc utm": [
+      0.9583333333333334,
+      "right"
+     ],
+     "asc equi7": [
+      0.020833333333333332,
+      "inverted"
+     ],
+     "desc utm": [
+      0.9791666666666666,
+      "right"
+     ],
+     "desc equi7": [
+      1.0,
+      "right"
+     ]
+    },
+    "KAMCHATKA": {
+     "asc utm": [
+      0.9583333333333334,
+      "right"
+     ],
+     "asc equi7": [
+      1.0,
+      "right"
+     ],
+     "desc utm": [
+      0.9791666666666666,
+      "right"
+     ],
+     "desc equi7": [
+      0.0,
+      "inverted"
+     ]
+    }
+   }
+  ],
+  "U-Net ew": [
+   {
+    "YUKON": {
+     "asc utm": [
+      1.0,
+      "right"
+     ],
+     "asc equi7": [
+      0.0,
+      "inverted"
+     ],
+     "desc utm": [
+      1.0,
+      "right"
+     ],
+     "desc equi7": [
+      1.0,
+      "right"
+     ]
+    },
+    "ICELAND": {
+     "asc utm": [
+      0.9791666666666666,
+      "right"
+     ],
+     "asc equi7": [
+      0.020833333333333332,
+      "inverted"
+     ],
+     "desc utm": [
+      0.9791666666666666,
+      "right"
+     ],
+     "desc equi7": [
+      1.0,
+      "right"
+     ]
+    },
+    "KAMCHATKA": {
+     "asc utm": [
+      1.0,
+      "right"
+     ],
+     "asc equi7": [
+      1.0,
+      "right"
+     ],
+     "desc utm": [
+      1.0,
+      "right"
+     ],
+     "desc equi7": [
+      0.0,
+      "inverted"
+     ]
+    }
+   },
+   {
+    "YUKON": {
+     "asc utm": [
+      1.0,
+      "right"
+     ],
+     "asc equi7": [
+      0.0,
+      "inverted"
+     ],
+     "desc utm": [
+      0.9791666666666666,
+      "right"
+     ],
+     "desc equi7": [
+      1.0,
+      "right"
+     ]
+    },
+    "ICELAND": {
+     "asc utm": [
+      0.9791666666666666,
+      "right"
+     ],
+     "asc equi7": [
+      0.020833333333333332,
+      "inverted"
+     ],
+     "desc utm": [
+      0.9375,
+      "right"
+     ],
+     "desc equi7": [
+      1.0,
+      "right"
+     ]
+    },
+    "KAMCHATKA": {
+     "asc utm": [
+      0.9791666666666666,
+      "right"
+     ],
+     "asc equi7": [
+      1.0,
+      "right"
+     ],
+     "desc utm": [
+      1.0,
+      "right"
+     ],
+     "desc equi7": [
+      0.0,
+      "inverted"
+     ]
+    }
+   },
+   {
+    "YUKON": {
+     "asc utm": [
+      1.0,
+      "right"
+     ],
+     "asc equi7": [
+      0.0,
+      "inverted"
+     ],
+     "desc utm": [
+      1.0,
+      "right"
+     ],
+     "desc equi7": [
+      1.0,
+      "right"
+     ]
+    },
+    "ICELAND": {
+     "asc utm": [
+      0.9791666666666666,
+      "right"
+     ],
+     "asc equi7": [
+      0.0,
+      "inverted"
+     ],
+     "desc utm": [
+      1.0,
+      "right"
+     ],
+     "desc equi7": [
+      1.0,
+      "right"
+     ]
+    },
+    "KAMCHATKA": {
+     "asc utm": [
+      0.9791666666666666,
+      "right"
+     ],
+     "asc equi7": [
+      1.0,
+      "right"
+     ],
+     "desc utm": [
+      1.0,
+      "right"
+     ],
+     "desc equi7": [
+      0.0,
+      "inverted"
+     ]
+    }
+   }
+  ],
+  "U-Net ns": [
+   {
+    "YUKON": {
+     "asc utm": [
+      0.10416666666666667,
+      "inverted"
+     ],
+     "asc equi7": [
+      1.0,
+      "right"
+     ],
+     "desc utm": [
+      0.0625,
+      "inverted"
+     ],
+     "desc equi7": [
+      0.0,
+      "inverted"
+     ]
+    },
+    "ICELAND": {
+     "asc utm": [
+      0.125,
+      "inverted"
+     ],
+     "asc equi7": [
+      0.9791666666666666,
+      "right"
+     ],
+     "desc utm": [
+      0.10416666666666667,
+      "inverted"
+     ],
+     "desc equi7": [
+      0.0,
+      "inverted"
+     ]
+    },
+    "KAMCHATKA": {
+     "asc utm": [
+      0.16666666666666666,
+      "inverted"
+     ],
+     "asc equi7": [
+      0.0,
+      "inverted"
+     ],
+     "desc utm": [
+      0.041666666666666664,
+      "inverted"
+     ],
+     "desc equi7": [
+      1.0,
+      "right"
+     ]
+    }
+   },
+   {
+    "YUKON": {
+     "asc utm": [
+      0.08333333333333333,
+      "inverted"
+     ],
+     "asc equi7": [
+      1.0,
+      "right"
+     ],
+     "desc utm": [
+      0.041666666666666664,
+      "inverted"
+     ],
+     "desc equi7": [
+      0.0,
+      "inverted"
+     ]
+    },
+    "ICELAND": {
+     "asc utm": [
+      0.08333333333333333,
+      "inverted"
+     ],
+     "asc equi7": [
+      0.9791666666666666,
+      "right"
+     ],
+     "desc utm": [
+      0.10416666666666667,
+      "inverted"
+     ],
+     "desc equi7": [
+      0.0,
+      "inverted"
+     ]
+    },
+    "KAMCHATKA": {
+     "asc utm": [
+      0.16666666666666666,
+      "inverted"
+     ],
+     "asc equi7": [
+      0.0,
+      "inverted"
+     ],
+     "desc utm": [
+      0.041666666666666664,
+      "inverted"
+     ],
+     "desc equi7": [
+      1.0,
+      "right"
+     ]
+    }
+   },
+   {
+    "YUKON": {
+     "asc utm": [
+      0.14583333333333334,
+      "inverted"
+     ],
+     "asc equi7": [
+      1.0,
+      "right"
+     ],
+     "desc utm": [
+      0.041666666666666664,
+      "inverted"
+     ],
+     "desc equi7": [
+      0.0,
+      "inverted"
+     ]
+    },
+    "ICELAND": {
+     "asc utm": [
+      0.10416666666666667,
+      "inverted"
+     ],
+     "asc equi7": [
+      0.9791666666666666,
+      "right"
+     ],
+     "desc utm": [
+      0.08333333333333333,
+      "inverted"
+     ],
+     "desc equi7": [
+      0.0,
+      "inverted"
+     ]
+    },
+    "KAMCHATKA": {
+     "asc utm": [
+      0.125,
+      "inverted"
+     ],
+     "asc equi7": [
+      0.0,
+      "inverted"
+     ],
+     "desc utm": [
+      0.041666666666666664,
+      "inverted"
+     ],
+     "desc equi7": [
+      1.0,
+      "right"
+     ]
+    }
+   }
+  ],
+  "U-Net half8": [
+   {
+    "YUKON": {
+     "asc utm": [
+      1.0,
+      "right"
+     ],
+     "asc equi7": [
+      0.0,
+      "inverted"
+     ],
+     "desc utm": [
+      1.0,
+      "right"
+     ],
+     "desc equi7": [
+      1.0,
+      "right"
+     ]
+    },
+    "ICELAND": {
+     "asc utm": [
+      0.9791666666666666,
+      "right"
+     ],
+     "asc equi7": [
+      0.020833333333333332,
+      "inverted"
+     ],
+     "desc utm": [
+      0.9375,
+      "right"
+     ],
+     "desc equi7": [
+      1.0,
+      "right"
+     ]
+    },
+    "KAMCHATKA": {
+     "asc utm": [
+      1.0,
+      "right"
+     ],
+     "asc equi7": [
+      1.0,
+      "right"
+     ],
+     "desc utm": [
+      1.0,
+      "right"
+     ],
+     "desc equi7": [
+      0.0,
+      "inverted"
+     ]
+    }
+   },
+   {
+    "YUKON": {
+     "asc utm": [
+      1.0,
+      "right"
+     ],
+     "asc equi7": [
+      0.0,
+      "inverted"
+     ],
+     "desc utm": [
+      1.0,
+      "right"
+     ],
+     "desc equi7": [
+      1.0,
+      "right"
+     ]
+    },
+    "ICELAND": {
+     "asc utm": [
+      0.9791666666666666,
+      "right"
+     ],
+     "asc equi7": [
+      0.0,
+      "inverted"
+     ],
+     "desc utm": [
+      0.9375,
+      "right"
+     ],
+     "desc equi7": [
+      1.0,
+      "right"
+     ]
+    },
+    "KAMCHATKA": {
+     "asc utm": [
+      1.0,
+      "right"
+     ],
+     "asc equi7": [
+      1.0,
+      "right"
+     ],
+     "desc utm": [
+      1.0,
+      "right"
+     ],
+     "desc equi7": [
+      0.0,
+      "inverted"
+     ]
+    }
+   },
+   {
+    "YUKON": {
+     "asc utm": [
+      1.0,
+      "right"
+     ],
+     "asc equi7": [
+      0.0,
+      "inverted"
+     ],
+     "desc utm": [
+      1.0,
+      "right"
+     ],
+     "desc equi7": [
+      1.0,
+      "right"
+     ]
+    },
+    "ICELAND": {
+     "asc utm": [
+      0.9791666666666666,
+      "right"
+     ],
+     "asc equi7": [
+      0.0,
+      "inverted"
+     ],
+     "desc utm": [
+      0.9791666666666666,
+      "right"
+     ],
+     "desc equi7": [
+      1.0,
+      "right"
+     ]
+    },
+    "KAMCHATKA": {
+     "asc utm": [
+      0.9791666666666666,
+      "right"
+     ],
+     "asc equi7": [
+      1.0,
+      "right"
+     ],
+     "desc utm": [
+      1.0,
+      "right"
+     ],
+     "desc equi7": [
+      0.0,
+      "inverted"
+     ]
+    }
+   }
+  ],
+  "U-Net as direction": [
+   {
+    "YUKON": {
+     "asc utm": [
+      1.0,
+      "right"
+     ],
+     "asc equi7": [
+      1.0,
+      "right"
+     ],
+     "desc utm": [
+      1.0,
+      "right"
+     ],
+     "desc equi7": [
+      1.0,
+      "right"
+     ]
+    },
+    "ICELAND": {
+     "asc utm": [
+      1.0,
+      "right"
+     ],
+     "asc equi7": [
+      1.0,
+      "right"
+     ],
+     "desc utm": [
+      1.0,
+      "right"
+     ],
+     "desc equi7": [
+      1.0,
+      "right"
+     ]
+    },
+    "KAMCHATKA": {
+     "asc utm": [
+      1.0,
+      "right"
+     ],
+     "asc equi7": [
+      0.9583333333333334,
+      "right"
+     ],
+     "desc utm": [
+      1.0,
+      "right"
+     ],
+     "desc equi7": [
+      1.0,
+      "right"
+     ]
+    }
+   },
+   {
+    "YUKON": {
+     "asc utm": [
+      1.0,
+      "right"
+     ],
+     "asc equi7": [
+      1.0,
+      "right"
+     ],
+     "desc utm": [
+      1.0,
+      "right"
+     ],
+     "desc equi7": [
+      1.0,
+      "right"
+     ]
+    },
+    "ICELAND": {
+     "asc utm": [
+      1.0,
+      "right"
+     ],
+     "asc equi7": [
+      1.0,
+      "right"
+     ],
+     "desc utm": [
+      1.0,
+      "right"
+     ],
+     "desc equi7": [
+      1.0,
+      "right"
+     ]
+    },
+    "KAMCHATKA": {
+     "asc utm": [
+      1.0,
+      "right"
+     ],
+     "asc equi7": [
+      1.0,
+      "right"
+     ],
+     "desc utm": [
+      1.0,
+      "right"
+     ],
+     "desc equi7": [
+      0.125,
+      "inverted"
+     ]
+    }
+   },
+   {
+    "YUKON": {
+     "asc utm": [
+      1.0,
+      "right"
+     ],
+     "asc equi7": [
+      1.0,
+      "right"
+     ],
+     "desc utm": [
+      1.0,
+      "right"
+     ],
+     "desc equi7": [
+      1.0,
+      "right"
+     ]
+    },
+    "ICELAND": {
+     "asc utm": [
+      1.0,
+      "right"
+     ],
+     "asc equi7": [
+      1.0,
+      "right"
+     ],
+     "desc utm": [
+      1.0,
+      "right"
+     ],
+     "desc equi7": [
+      1.0,
+      "right"
+     ]
+    },
+    "KAMCHATKA": {
+     "asc utm": [
+      1.0,
+      "right"
+     ],
+     "asc equi7": [
+      1.0,
+      "right"
+     ],
+     "desc utm": [
+      1.0,
+      "right"
+     ],
+     "desc equi7": [
+      0.9583333333333334,
+      "right"
+     ]
+    }
+   }
+  ],
+  "U-Net all8": [
+   {
+    "YUKON": {
+     "asc utm": [
+      0.875,
+      "no relief found"
+     ],
+     "asc equi7": [
+      0.75,
+      "no relief found"
+     ],
+     "desc utm": [
+      0.7083333333333334,
+      "right"
+     ],
+     "desc equi7": [
+      0.7708333333333334,
+      "right"
+     ]
+    },
+    "ICELAND": {
+     "asc utm": [
+      0.5,
+      "no relief found"
+     ],
+     "asc equi7": [
+      0.4791666666666667,
+      "no relief found"
+     ],
+     "desc utm": [
+      0.625,
+      "unclear"
+     ],
+     "desc equi7": [
+      0.625,
+      "unclear"
+     ]
+    },
+    "KAMCHATKA": {
+     "asc utm": [
+      0.5,
+      "no relief found"
+     ],
+     "asc equi7": [
+      0.6458333333333334,
+      "unclear"
+     ],
+     "desc utm": [
+      0.5208333333333334,
+      "unclear"
+     ],
+     "desc equi7": [
+      0.5833333333333334,
+      "no relief found"
+     ]
+    }
+   },
+   {
+    "YUKON": {
+     "asc utm": [
+      0.8125,
+      "no relief found"
+     ],
+     "asc equi7": [
+      0.8125,
+      "right"
+     ],
+     "desc utm": [
+      0.5833333333333334,
+      "no relief found"
+     ],
+     "desc equi7": [
+      0.6666666666666666,
+      "no relief found"
+     ]
+    },
+    "ICELAND": {
+     "asc utm": [
+      0.5416666666666666,
+      "no relief found"
+     ],
+     "asc equi7": [
+      0.625,
+      "no relief found"
+     ],
+     "desc utm": [
+      0.5416666666666666,
+      "unclear"
+     ],
+     "desc equi7": [
+      0.5208333333333334,
+      "unclear"
+     ]
+    },
+    "KAMCHATKA": {
+     "asc utm": [
+      0.5416666666666666,
+      "unclear"
+     ],
+     "asc equi7": [
+      0.6041666666666666,
+      "no relief found"
+     ],
+     "desc utm": [
+      0.5416666666666666,
+      "unclear"
+     ],
+     "desc equi7": [
+      0.5416666666666666,
+      "no relief found"
+     ]
+    }
+   },
+   {
+    "YUKON": {
+     "asc utm": [
+      0.8541666666666666,
+      "no relief found"
+     ],
+     "asc equi7": [
+      0.7708333333333334,
+      "no relief found"
+     ],
+     "desc utm": [
+      0.6875,
+      "no relief found"
+     ],
+     "desc equi7": [
+      0.7083333333333334,
+      "right"
+     ]
+    },
+    "ICELAND": {
+     "asc utm": [
+      0.5833333333333334,
+      "no relief found"
+     ],
+     "asc equi7": [
+      0.5,
+      "no relief found"
+     ],
+     "desc utm": [
+      0.5833333333333334,
+      "unclear"
+     ],
+     "desc equi7": [
+      0.6458333333333334,
+      "unclear"
+     ]
+    },
+    "KAMCHATKA": {
+     "asc utm": [
+      0.5208333333333334,
+      "unclear"
+     ],
+     "asc equi7": [
+      0.5208333333333334,
+      "no relief found"
+     ],
+     "desc utm": [
+      0.5416666666666666,
+      "unclear"
+     ],
+     "desc equi7": [
+      0.625,
+      "no relief found"
+     ]
+    }
+   }
+  ],
+  "U-Net all8 4x": [
+   {
+    "YUKON": {
+     "asc utm": [
+      0.8958333333333334,
+      "right"
+     ],
+     "asc equi7": [
+      0.8958333333333334,
+      "right"
+     ],
+     "desc utm": [
+      0.9375,
+      "right"
+     ],
+     "desc equi7": [
+      0.8958333333333334,
+      "right"
+     ]
+    },
+    "ICELAND": {
+     "asc utm": [
+      0.9166666666666666,
+      "right"
+     ],
+     "asc equi7": [
+      0.875,
+      "right"
+     ],
+     "desc utm": [
+      0.8125,
+      "right"
+     ],
+     "desc equi7": [
+      0.6666666666666666,
+      "unclear"
+     ]
+    },
+    "KAMCHATKA": {
+     "asc utm": [
+      0.7708333333333334,
+      "right"
+     ],
+     "asc equi7": [
+      0.8125,
+      "right"
+     ],
+     "desc utm": [
+      0.875,
+      "right"
+     ],
+     "desc equi7": [
+      0.7916666666666666,
+      "right"
+     ]
+    }
+   },
+   {
+    "YUKON": {
+     "asc utm": [
+      0.9791666666666666,
+      "right"
+     ],
+     "asc equi7": [
+      0.9375,
+      "right"
+     ],
+     "desc utm": [
+      0.9375,
+      "right"
+     ],
+     "desc equi7": [
+      0.8541666666666666,
+      "right"
+     ]
+    },
+    "ICELAND": {
+     "asc utm": [
+      0.8958333333333334,
+      "right"
+     ],
+     "asc equi7": [
+      0.8333333333333334,
+      "right"
+     ],
+     "desc utm": [
+      0.75,
+      "right"
+     ],
+     "desc equi7": [
+      0.7291666666666666,
+      "right"
+     ]
+    },
+    "KAMCHATKA": {
+     "asc utm": [
+      0.8125,
+      "right"
+     ],
+     "asc equi7": [
+      0.8333333333333334,
+      "right"
+     ],
+     "desc utm": [
+      0.8541666666666666,
+      "right"
+     ],
+     "desc equi7": [
+      0.8125,
+      "right"
+     ]
+    }
+   },
+   {
+    "YUKON": {
+     "asc utm": [
+      0.9375,
+      "right"
+     ],
+     "asc equi7": [
+      0.9166666666666666,
+      "right"
+     ],
+     "desc utm": [
+      0.9166666666666666,
+      "right"
+     ],
+     "desc equi7": [
+      0.875,
+      "right"
+     ]
+    },
+    "ICELAND": {
+     "asc utm": [
+      0.9166666666666666,
+      "right"
+     ],
+     "asc equi7": [
+      0.8333333333333334,
+      "right"
+     ],
+     "desc utm": [
+      0.8333333333333334,
+      "right"
+     ],
+     "desc equi7": [
+      0.7291666666666666,
+      "right"
+     ]
+    },
+    "KAMCHATKA": {
+     "asc utm": [
+      0.8958333333333334,
+      "right"
+     ],
+     "asc equi7": [
+      0.8333333333333334,
+      "right"
+     ],
+     "desc utm": [
+      0.8333333333333334,
+      "right"
+     ],
+     "desc equi7": [
+      0.8541666666666666,
+      "right"
+     ]
+    }
+   }
+  ],
+  "U-Net all8 direction": [
+   {
+    "YUKON": {
+     "asc utm": [
+      1.0,
+      "right"
+     ],
+     "asc equi7": [
+      1.0,
+      "right"
+     ],
+     "desc utm": [
+      1.0,
+      "right"
+     ],
+     "desc equi7": [
+      1.0,
+      "right"
+     ]
+    },
+    "ICELAND": {
+     "asc utm": [
+      1.0,
+      "right"
+     ],
+     "asc equi7": [
+      1.0,
+      "right"
+     ],
+     "desc utm": [
+      1.0,
+      "right"
+     ],
+     "desc equi7": [
+      1.0,
+      "right"
+     ]
+    },
+    "KAMCHATKA": {
+     "asc utm": [
+      1.0,
+      "right"
+     ],
+     "asc equi7": [
+      1.0,
+      "right"
+     ],
+     "desc utm": [
+      1.0,
+      "right"
+     ],
+     "desc equi7": [
+      1.0,
+      "right"
+     ]
+    }
+   },
+   {
+    "YUKON": {
+     "asc utm": [
+      1.0,
+      "right"
+     ],
+     "asc equi7": [
+      1.0,
+      "right"
+     ],
+     "desc utm": [
+      1.0,
+      "right"
+     ],
+     "desc equi7": [
+      1.0,
+      "right"
+     ]
+    },
+    "ICELAND": {
+     "asc utm": [
+      1.0,
+      "right"
+     ],
+     "asc equi7": [
+      1.0,
+      "right"
+     ],
+     "desc utm": [
+      1.0,
+      "right"
+     ],
+     "desc equi7": [
+      1.0,
+      "right"
+     ]
+    },
+    "KAMCHATKA": {
+     "asc utm": [
+      1.0,
+      "right"
+     ],
+     "asc equi7": [
+      1.0,
+      "right"
+     ],
+     "desc utm": [
+      1.0,
+      "right"
+     ],
+     "desc equi7": [
+      1.0,
+      "right"
+     ]
+    }
+   },
+   {
+    "YUKON": {
+     "asc utm": [
+      1.0,
+      "right"
+     ],
+     "asc equi7": [
+      1.0,
+      "right"
+     ],
+     "desc utm": [
+      1.0,
+      "right"
+     ],
+     "desc equi7": [
+      1.0,
+      "right"
+     ]
+    },
+    "ICELAND": {
+     "asc utm": [
+      1.0,
+      "right"
+     ],
+     "asc equi7": [
+      1.0,
+      "right"
+     ],
+     "desc utm": [
+      1.0,
+      "right"
+     ],
+     "desc equi7": [
+      1.0,
+      "right"
+     ]
+    },
+    "KAMCHATKA": {
+     "asc utm": [
+      1.0,
+      "right"
+     ],
+     "asc equi7": [
+      1.0,
+      "right"
+     ],
+     "desc utm": [
+      1.0,
+      "right"
+     ],
+     "desc equi7": [
+      1.0,
+      "right"
+     ]
+    }
+   }
+  ],
+  "Copernicus-FM as": [
+   {
+    "YUKON": {
+     "asc utm": [
+      1.0,
+      "right"
+     ],
+     "asc equi7": [
+      0.020833333333333332,
+      "inverted"
+     ],
+     "desc utm": [
+      1.0,
+      "right"
+     ],
+     "desc equi7": [
+      1.0,
+      "right"
+     ]
+    },
+    "ICELAND": {
+     "asc utm": [
+      1.0,
+      "right"
+     ],
+     "asc equi7": [
+      0.020833333333333332,
+      "inverted"
+     ],
+     "desc utm": [
+      0.9791666666666666,
+      "right"
+     ],
+     "desc equi7": [
+      1.0,
+      "right"
+     ]
+    },
+    "KAMCHATKA": {
+     "asc utm": [
+      0.9791666666666666,
+      "right"
+     ],
+     "asc equi7": [
+      1.0,
+      "right"
+     ],
+     "desc utm": [
+      1.0,
+      "right"
+     ],
+     "desc equi7": [
+      0.0,
+      "inverted"
+     ]
+    }
+   },
+   {
+    "YUKON": {
+     "asc utm": [
+      1.0,
+      "right"
+     ],
+     "asc equi7": [
+      0.020833333333333332,
+      "inverted"
+     ],
+     "desc utm": [
+      1.0,
+      "right"
+     ],
+     "desc equi7": [
+      1.0,
+      "right"
+     ]
+    },
+    "ICELAND": {
+     "asc utm": [
+      1.0,
+      "right"
+     ],
+     "asc equi7": [
+      0.020833333333333332,
+      "inverted"
+     ],
+     "desc utm": [
+      0.9791666666666666,
+      "right"
+     ],
+     "desc equi7": [
+      1.0,
+      "right"
+     ]
+    },
+    "KAMCHATKA": {
+     "asc utm": [
+      0.9791666666666666,
+      "right"
+     ],
+     "asc equi7": [
+      1.0,
+      "right"
+     ],
+     "desc utm": [
+      1.0,
+      "right"
+     ],
+     "desc equi7": [
+      0.0,
+      "inverted"
+     ]
+    }
+   },
+   {
+    "YUKON": {
+     "asc utm": [
+      1.0,
+      "right"
+     ],
+     "asc equi7": [
+      0.020833333333333332,
+      "inverted"
+     ],
+     "desc utm": [
+      1.0,
+      "right"
+     ],
+     "desc equi7": [
+      1.0,
+      "right"
+     ]
+    },
+    "ICELAND": {
+     "asc utm": [
+      1.0,
+      "right"
+     ],
+     "asc equi7": [
+      0.0,
+      "inverted"
+     ],
+     "desc utm": [
+      0.9791666666666666,
+      "right"
+     ],
+     "desc equi7": [
+      1.0,
+      "right"
+     ]
+    },
+    "KAMCHATKA": {
+     "asc utm": [
+      0.9791666666666666,
+      "right"
+     ],
+     "asc equi7": [
+      1.0,
+      "right"
+     ],
+     "desc utm": [
+      1.0,
+      "right"
+     ],
+     "desc equi7": [
+      0.0,
+      "inverted"
+     ]
+    }
+   }
+  ],
+  "Copernicus-FM all8": [
+   {
+    "YUKON": {
+     "asc utm": [
+      1.0,
+      "right"
+     ],
+     "asc equi7": [
+      0.8541666666666666,
+      "right"
+     ],
+     "desc utm": [
+      0.9791666666666666,
+      "right"
+     ],
+     "desc equi7": [
+      1.0,
+      "right"
+     ]
+    },
+    "ICELAND": {
+     "asc utm": [
+      0.9375,
+      "right"
+     ],
+     "asc equi7": [
+      0.7291666666666666,
+      "right"
+     ],
+     "desc utm": [
+      0.8958333333333334,
+      "right"
+     ],
+     "desc equi7": [
+      0.8958333333333334,
+      "right"
+     ]
+    },
+    "KAMCHATKA": {
+     "asc utm": [
+      0.8958333333333334,
+      "right"
+     ],
+     "asc equi7": [
+      0.9375,
+      "right"
+     ],
+     "desc utm": [
+      0.9791666666666666,
+      "right"
+     ],
+     "desc equi7": [
+      0.8541666666666666,
+      "right"
+     ]
+    }
+   },
+   {
+    "YUKON": {
+     "asc utm": [
+      1.0,
+      "right"
+     ],
+     "asc equi7": [
+      0.9375,
+      "right"
+     ],
+     "desc utm": [
+      0.9791666666666666,
+      "right"
+     ],
+     "desc equi7": [
+      1.0,
+      "right"
+     ]
+    },
+    "ICELAND": {
+     "asc utm": [
+      0.9583333333333334,
+      "right"
+     ],
+     "asc equi7": [
+      0.7916666666666666,
+      "right"
+     ],
+     "desc utm": [
+      0.8125,
+      "right"
+     ],
+     "desc equi7": [
+      0.9375,
+      "right"
+     ]
+    },
+    "KAMCHATKA": {
+     "asc utm": [
+      0.875,
+      "right"
+     ],
+     "asc equi7": [
+      0.9166666666666666,
+      "right"
+     ],
+     "desc utm": [
+      0.9791666666666666,
+      "right"
+     ],
+     "desc equi7": [
+      0.875,
+      "right"
+     ]
+    }
+   },
+   {
+    "YUKON": {
+     "asc utm": [
+      1.0,
+      "right"
+     ],
+     "asc equi7": [
+      0.8541666666666666,
+      "right"
+     ],
+     "desc utm": [
+      0.9791666666666666,
+      "right"
+     ],
+     "desc equi7": [
+      1.0,
+      "right"
+     ]
+    },
+    "ICELAND": {
+     "asc utm": [
+      0.9791666666666666,
+      "right"
+     ],
+     "asc equi7": [
+      0.7708333333333334,
+      "right"
+     ],
+     "desc utm": [
+      0.8333333333333334,
+      "right"
+     ],
+     "desc equi7": [
+      0.9166666666666666,
+      "right"
+     ]
+    },
+    "KAMCHATKA": {
+     "asc utm": [
+      0.875,
+      "right"
+     ],
+     "asc equi7": [
+      0.9166666666666666,
+      "right"
+     ],
+     "desc utm": [
+      0.9583333333333334,
+      "right"
+     ],
+     "desc equi7": [
+      0.7291666666666666,
+      "right"
+     ]
+    }
+   }
+  ],
+  "Copernicus-FM all8 direction": [
+   {
+    "YUKON": {
+     "asc utm": [
+      1.0,
+      "right"
+     ],
+     "asc equi7": [
+      1.0,
+      "right"
+     ],
+     "desc utm": [
+      1.0,
+      "right"
+     ],
+     "desc equi7": [
+      1.0,
+      "right"
+     ]
+    },
+    "ICELAND": {
+     "asc utm": [
+      1.0,
+      "right"
+     ],
+     "asc equi7": [
+      1.0,
+      "right"
+     ],
+     "desc utm": [
+      1.0,
+      "right"
+     ],
+     "desc equi7": [
+      1.0,
+      "right"
+     ]
+    },
+    "KAMCHATKA": {
+     "asc utm": [
+      1.0,
+      "right"
+     ],
+     "asc equi7": [
+      1.0,
+      "right"
+     ],
+     "desc utm": [
+      1.0,
+      "right"
+     ],
+     "desc equi7": [
+      1.0,
+      "right"
+     ]
+    }
+   },
+   {
+    "YUKON": {
+     "asc utm": [
+      1.0,
+      "right"
+     ],
+     "asc equi7": [
+      1.0,
+      "right"
+     ],
+     "desc utm": [
+      1.0,
+      "right"
+     ],
+     "desc equi7": [
+      1.0,
+      "right"
+     ]
+    },
+    "ICELAND": {
+     "asc utm": [
+      1.0,
+      "right"
+     ],
+     "asc equi7": [
+      1.0,
+      "right"
+     ],
+     "desc utm": [
+      1.0,
+      "right"
+     ],
+     "desc equi7": [
+      1.0,
+      "right"
+     ]
+    },
+    "KAMCHATKA": {
+     "asc utm": [
+      1.0,
+      "right"
+     ],
+     "asc equi7": [
+      1.0,
+      "right"
+     ],
+     "desc utm": [
+      1.0,
+      "right"
+     ],
+     "desc equi7": [
+      1.0,
+      "right"
+     ]
+    }
+   },
+   {
+    "YUKON": {
+     "asc utm": [
+      1.0,
+      "right"
+     ],
+     "asc equi7": [
+      1.0,
+      "right"
+     ],
+     "desc utm": [
+      1.0,
+      "right"
+     ],
+     "desc equi7": [
+      1.0,
+      "right"
+     ]
+    },
+    "ICELAND": {
+     "asc utm": [
+      1.0,
+      "right"
+     ],
+     "asc equi7": [
+      1.0,
+      "right"
+     ],
+     "desc utm": [
+      1.0,
+      "right"
+     ],
+     "desc equi7": [
+      1.0,
+      "right"
+     ]
+    },
+    "KAMCHATKA": {
+     "asc utm": [
+      1.0,
+      "right"
+     ],
+     "asc equi7": [
+      1.0,
+      "right"
+     ],
+     "desc utm": [
+      1.0,
+      "right"
+     ],
+     "desc equi7": [
+      1.0,
+      "right"
+     ]
+    }
+   }
+  ],
+  "SSL4EO-S12 as": [
+   {
+    "YUKON": {
+     "asc utm": [
+      1.0,
+      "right"
+     ],
+     "asc equi7": [
+      0.0,
+      "inverted"
+     ],
+     "desc utm": [
+      1.0,
+      "right"
+     ],
+     "desc equi7": [
+      1.0,
+      "right"
+     ]
+    },
+    "ICELAND": {
+     "asc utm": [
+      1.0,
+      "right"
+     ],
+     "asc equi7": [
+      0.0,
+      "inverted"
+     ],
+     "desc utm": [
+      1.0,
+      "right"
+     ],
+     "desc equi7": [
+      1.0,
+      "right"
+     ]
+    },
+    "KAMCHATKA": {
+     "asc utm": [
+      0.9791666666666666,
+      "right"
+     ],
+     "asc equi7": [
+      1.0,
+      "right"
+     ],
+     "desc utm": [
+      1.0,
+      "right"
+     ],
+     "desc equi7": [
+      0.0,
+      "inverted"
+     ]
+    }
+   },
+   {
+    "YUKON": {
+     "asc utm": [
+      1.0,
+      "right"
+     ],
+     "asc equi7": [
+      0.0,
+      "inverted"
+     ],
+     "desc utm": [
+      1.0,
+      "right"
+     ],
+     "desc equi7": [
+      1.0,
+      "right"
+     ]
+    },
+    "ICELAND": {
+     "asc utm": [
+      1.0,
+      "right"
+     ],
+     "asc equi7": [
+      0.0,
+      "inverted"
+     ],
+     "desc utm": [
+      1.0,
+      "right"
+     ],
+     "desc equi7": [
+      1.0,
+      "right"
+     ]
+    },
+    "KAMCHATKA": {
+     "asc utm": [
+      0.9791666666666666,
+      "right"
+     ],
+     "asc equi7": [
+      1.0,
+      "right"
+     ],
+     "desc utm": [
+      1.0,
+      "right"
+     ],
+     "desc equi7": [
+      0.0,
+      "inverted"
+     ]
+    }
+   },
+   {
+    "YUKON": {
+     "asc utm": [
+      1.0,
+      "right"
+     ],
+     "asc equi7": [
+      0.0,
+      "inverted"
+     ],
+     "desc utm": [
+      1.0,
+      "right"
+     ],
+     "desc equi7": [
+      1.0,
+      "right"
+     ]
+    },
+    "ICELAND": {
+     "asc utm": [
+      1.0,
+      "right"
+     ],
+     "asc equi7": [
+      0.0,
+      "inverted"
+     ],
+     "desc utm": [
+      1.0,
+      "right"
+     ],
+     "desc equi7": [
+      1.0,
+      "right"
+     ]
+    },
+    "KAMCHATKA": {
+     "asc utm": [
+      0.9791666666666666,
+      "right"
+     ],
+     "asc equi7": [
+      1.0,
+      "right"
+     ],
+     "desc utm": [
+      1.0,
+      "right"
+     ],
+     "desc equi7": [
+      0.0,
+      "inverted"
+     ]
+    }
+   }
+  ],
+  "SSL4EO-S12 all8": [
+   {
+    "YUKON": {
+     "asc utm": [
+      0.9583333333333334,
+      "right"
+     ],
+     "asc equi7": [
+      0.625,
+      "unclear"
+     ],
+     "desc utm": [
+      0.8958333333333334,
+      "right"
+     ],
+     "desc equi7": [
+      0.9791666666666666,
+      "right"
+     ]
+    },
+    "ICELAND": {
+     "asc utm": [
+      0.75,
+      "right"
+     ],
+     "asc equi7": [
+      0.7291666666666666,
+      "right"
+     ],
+     "desc utm": [
+      0.7708333333333334,
+      "right"
+     ],
+     "desc equi7": [
+      0.8541666666666666,
+      "right"
+     ]
+    },
+    "KAMCHATKA": {
+     "asc utm": [
+      0.7916666666666666,
+      "right"
+     ],
+     "asc equi7": [
+      0.9791666666666666,
+      "right"
+     ],
+     "desc utm": [
+      0.8541666666666666,
+      "right"
+     ],
+     "desc equi7": [
+      0.4791666666666667,
+      "unclear"
+     ]
+    }
+   },
+   {
+    "YUKON": {
+     "asc utm": [
+      0.9791666666666666,
+      "right"
+     ],
+     "asc equi7": [
+      0.6875,
+      "right"
+     ],
+     "desc utm": [
+      0.8541666666666666,
+      "right"
+     ],
+     "desc equi7": [
+      0.9583333333333334,
+      "right"
+     ]
+    },
+    "ICELAND": {
+     "asc utm": [
+      0.7708333333333334,
+      "right"
+     ],
+     "asc equi7": [
+      0.8125,
+      "right"
+     ],
+     "desc utm": [
+      0.6666666666666666,
+      "right"
+     ],
+     "desc equi7": [
+      0.7708333333333334,
+      "right"
+     ]
+    },
+    "KAMCHATKA": {
+     "asc utm": [
+      0.7916666666666666,
+      "right"
+     ],
+     "asc equi7": [
+      0.9375,
+      "right"
+     ],
+     "desc utm": [
+      0.8333333333333334,
+      "right"
+     ],
+     "desc equi7": [
+      0.4375,
+      "unclear"
+     ]
+    }
+   },
+   {
+    "YUKON": {
+     "asc utm": [
+      0.9583333333333334,
+      "right"
+     ],
+     "asc equi7": [
+      0.625,
+      "unclear"
+     ],
+     "desc utm": [
+      0.8958333333333334,
+      "right"
+     ],
+     "desc equi7": [
+      0.9791666666666666,
+      "right"
+     ]
+    },
+    "ICELAND": {
+     "asc utm": [
+      0.6875,
+      "right"
+     ],
+     "asc equi7": [
+      0.7291666666666666,
+      "right"
+     ],
+     "desc utm": [
+      0.7916666666666666,
+      "right"
+     ],
+     "desc equi7": [
+      0.8333333333333334,
+      "right"
+     ]
+    },
+    "KAMCHATKA": {
+     "asc utm": [
+      0.8125,
+      "right"
+     ],
+     "asc equi7": [
+      0.9583333333333334,
+      "right"
+     ],
+     "desc utm": [
+      0.8541666666666666,
+      "right"
+     ],
+     "desc equi7": [
+      0.4791666666666667,
+      "unclear"
+     ]
+    }
+   }
+  ]
+ },
+ "land": {
+  "NISAR|EPSG:3031 (south of 60)": {
+   "cells": 47314,
+   "cells_both_passes": 47314,
+   "latitudes_both_passes": [
+    -79.875,
+    -60.625
+   ],
+   "share_of_the_land_both_passes": 1.0,
+   "share_one_pass_only": 0.0,
+   "of_all_land": {
+    "a pass above": 0.9958684570157558,
+    "by 15 or more": 0.9216326179922691,
+    "by 15 to 60": 0.5065296755753789
+   },
+   "of_land_with_both": {
+    "a pass above": 0.9958684570157558,
+    "by 15 or more": 0.9216326179922691,
+    "by 15 to 60": 0.5065296755753789
+   }
+  },
+  "NISAR|EPSG:3413 (north of 60)": {
+   "cells": 67225,
+   "cells_both_passes": 59021,
+   "latitudes_both_passes": [
+    60.125,
+    75.625
+   ],
+   "share_of_the_land_both_passes": 0.9302718135840523,
+   "share_one_pass_only": 0.0,
+   "of_all_land": {
+    "a pass above": 0.6708490070507056,
+    "by 15 or more": 0.5973814912369872,
+    "by 15 to 60": 0.35236587025229693
+   },
+   "of_land_with_both": {
+    "a pass above": 0.721132251084906,
+    "by 15 or more": 0.6421580042670102,
+    "by 15 to 60": 0.3787773262684797
+   }
+  },
+  "NISAR|UTM": {
+   "cells": 200897,
+   "cells_both_passes": 200897,
+   "latitudes_both_passes": [
+    -59.375,
+    59.875
+   ],
+   "share_of_the_land_both_passes": 1.0,
+   "share_one_pass_only": 0.0,
+   "of_all_land": {
+    "a pass above": 1.0,
+    "by 15 or more": 0.5321653685839423,
+    "by 15 to 60": 0.5321653685839423
+   },
+   "of_land_with_both": {
+    "a pass above": 1.0,
+    "by 15 or more": 0.5321653685839423,
+    "by 15 to 60": 0.5321653685839423
+   }
+  },
+  "Sentinel-1|EPSG:3031 (south of 60)": {
+   "cells": 47314,
+   "cells_both_passes": 35201,
+   "latitudes_both_passes": [
+    -77.375,
+    -60.625
+   ],
+   "share_of_the_land_both_passes": 0.8137841378390321,
+   "share_one_pass_only": 0.0,
+   "of_all_land": {
+    "a pass above": 0.6285822454134583,
+    "by 15 or more": 0.5596092790961252,
+    "by 15 to 60": 0.36174682262534485
+   },
+   "of_land_with_both": {
+    "a pass above": 0.7724188961001756,
+    "by 15 or more": 0.687663046102303,
+    "by 15 to 60": 0.4445242980355301
+   }
+  },
+  "Sentinel-1|EPSG:3035 (Europe)": {
+   "cells": 21665,
+   "cells_both_passes": 21665,
+   "latitudes_both_passes": [
+    34.625,
+    71.125
+   ],
+   "share_of_the_land_both_passes": 1.0,
+   "share_one_pass_only": 0.0,
+   "of_all_land": {
+    "a pass above": 0.572538131979226,
+    "by 15 or more": 0.06894591470237195,
+    "by 15 to 60": 0.06894591470237195
+   },
+   "of_land_with_both": {
+    "a pass above": 0.572538131979226,
+    "by 15 or more": 0.06894591470237195,
+    "by 15 to 60": 0.06894591470237195
+   }
+  },
+  "Sentinel-1|EPSG:3413 (north of 60)": {
+   "cells": 67225,
+   "cells_both_passes": 67225,
+   "latitudes_both_passes": [
+    60.125,
+    79.875
+   ],
+   "share_of_the_land_both_passes": 1.0,
+   "share_one_pass_only": 0.0,
+   "of_all_land": {
+    "a pass above": 0.9080675459029545,
+    "by 15 or more": 0.8398193101917705,
+    "by 15 to 60": 0.5080160245902826
+   },
+   "of_land_with_both": {
+    "a pass above": 0.9080675459029545,
+    "by 15 or more": 0.8398193101917705,
+    "by 15 to 60": 0.5080160245902826
+   }
+  },
+  "Sentinel-1|Equi7": {
+   "cells": 315436,
+   "cells_both_passes": 303323,
+   "latitudes_both_passes": [
+    -77.375,
+    79.875
+   ],
+   "share_of_the_land_both_passes": 0.9883141438075136,
+   "share_one_pass_only": 0.0,
+   "of_all_land": {
+    "a pass above": 0.33640521323887806,
+    "by 15 or more": 0.1377184707945168,
+    "by 15 to 60": 0.12301240981215365
+   },
+   "of_land_with_both": {
+    "a pass above": 0.34038287860868366,
+    "by 15 or more": 0.1393468581396111,
+    "by 15 to 60": 0.12446691224942323
+   }
+  },
+  "Sentinel-1|UTM": {
+   "cells": 200897,
+   "cells_both_passes": 200897,
+   "latitudes_both_passes": [
+    -59.375,
+    59.875
+   ],
+   "share_of_the_land_both_passes": 1.0,
+   "share_one_pass_only": 0.0,
+   "of_all_land": {
+    "a pass above": 0.0,
+    "by 15 or more": 0.0,
+    "by 15 to 60": 0.0
+   },
+   "of_land_with_both": {
+    "a pass above": 0.0,
+    "by 15 or more": 0.0,
+    "by 15 to 60": 0.0
+   }
+  }
+ }
+}

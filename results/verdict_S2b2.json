@@ -1,0 +1,89 @@
+{
+ "verdict": "NOT TESTABLE",
+ "regions": {
+  "YUKON": {
+   "test": 0,
+   "gates": false,
+   "labels": {
+    "asc utm": "not run",
+    "desc utm": "not run"
+   }
+  },
+  "ICELAND": {
+   "test": 48,
+   "gates": true,
+   "T0": {
+    "utm": 1.0,
+    "equi7": 1.0
+   },
+   "labels": {
+    "asc utm": "right",
+    "asc equi7": "inverted",
+    "desc utm": "right",
+    "desc equi7": "right"
+   },
+   "cells": {
+    "asc utm": {
+     "share_right": 0.9791666666666666,
+     "ci": [
+      0.9285714285714286,
+      1.0
+     ],
+     "median_r": 0.8624581438430882,
+     "gap": 0.6775958641832696,
+     "label": "right",
+     "error_m": 54.85916442566364,
+     "flat_answers": 0
+    },
+    "asc equi7": {
+     "share_right": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "median_r": -0.8285366252663346,
+     "gap": 0.6363364751022584,
+     "label": "inverted",
+     "error_m": 127.20098872380858,
+     "flat_answers": 0
+    },
+    "desc utm": {
+     "share_right": 0.9791666666666666,
+     "ci": [
+      0.9285714285714286,
+      1.0
+     ],
+     "median_r": 0.7332263283957242,
+     "gap": 0.550032975926454,
+     "label": "right",
+     "error_m": 65.83679695723,
+     "flat_answers": 0
+    },
+    "desc equi7": {
+     "share_right": 0.9791666666666666,
+     "ci": [
+      0.9148936170212766,
+      1.0
+     ],
+     "median_r": 0.9171811820889697,
+     "gap": 0.7030302257843579,
+     "label": "right",
+     "error_m": 49.73363823368036,
+     "flat_answers": 0
+    }
+   },
+   "sign_differs": {
+    "asc": 0.9791666666666666,
+    "desc": 0.041666666666666664
+   }
+  },
+  "KAMCHATKA": {
+   "test": 0,
+   "gates": false,
+   "labels": {
+    "asc utm": "not run",
+    "desc utm": "not run"
+   }
+  }
+ }
+}

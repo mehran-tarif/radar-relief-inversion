@@ -1,0 +1,209 @@
+{
+ "verdict": "REAL INVERSION",
+ "regions": {
+  "YUKON": {
+   "test": 48,
+   "gates": true,
+   "T0": {
+    "utm": 1.0,
+    "equi7": 1.0
+   },
+   "labels": {
+    "asc utm": "right",
+    "asc equi7": "inverted",
+    "desc utm": "right",
+    "desc equi7": "right"
+   },
+   "cells": {
+    "asc utm": {
+     "share_right": 1.0,
+     "ci": [
+      1.0,
+      1.0
+     ],
+     "median_r": 0.9290754623020364,
+     "gap": 0.771512378800558,
+     "label": "right",
+     "error_m": 43.83058222967966,
+     "flat_answers": 0
+    },
+    "asc equi7": {
+     "share_right": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "median_r": -0.9702372967300232,
+     "gap": 0.7899869920948794,
+     "label": "inverted",
+     "error_m": 141.55230226949723,
+     "flat_answers": 0
+    },
+    "desc utm": {
+     "share_right": 1.0,
+     "ci": [
+      1.0,
+      1.0
+     ],
+     "median_r": 0.8828035490647604,
+     "gap": 0.6825245252072223,
+     "label": "right",
+     "error_m": 49.82708001929407,
+     "flat_answers": 0
+    },
+    "desc equi7": {
+     "share_right": 1.0,
+     "ci": [
+      1.0,
+      1.0
+     ],
+     "median_r": 0.9662186868622467,
+     "gap": 0.7551300179758523,
+     "label": "right",
+     "error_m": 30.500384462336083,
+     "flat_answers": 0
+    }
+   },
+   "sign_differs": {
+    "asc": 1.0,
+    "desc": 0.0
+   }
+  },
+  "ICELAND": {
+   "test": 48,
+   "gates": true,
+   "T0": {
+    "utm": 1.0,
+    "equi7": 1.0
+   },
+   "labels": {
+    "asc utm": "right",
+    "asc equi7": "inverted",
+    "desc utm": "right",
+    "desc equi7": "right"
+   },
+   "cells": {
+    "asc utm": {
+     "share_right": 0.9583333333333334,
+     "ci": [
+      0.8867924528301887,
+      1.0
+     ],
+     "median_r": 0.8427364761517495,
+     "gap": 0.6435169724115647,
+     "label": "right",
+     "error_m": 56.946639342651835,
+     "flat_answers": 1
+    },
+    "asc equi7": {
+     "share_right": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "median_r": -0.8186270364511725,
+     "gap": 0.6570927381957147,
+     "label": "inverted",
+     "error_m": 126.65559611586696,
+     "flat_answers": 0
+    },
+    "desc utm": {
+     "share_right": 0.9791666666666666,
+     "ci": [
+      0.9285714285714286,
+      1.0
+     ],
+     "median_r": 0.7271363809311333,
+     "gap": 0.5649114235828937,
+     "label": "right",
+     "error_m": 65.51516188211345,
+     "flat_answers": 0
+    },
+    "desc equi7": {
+     "share_right": 0.9791666666666666,
+     "ci": [
+      0.9148936170212766,
+      1.0
+     ],
+     "median_r": 0.9195284022247787,
+     "gap": 0.6489898256017258,
+     "label": "right",
+     "error_m": 50.08747084335552,
+     "flat_answers": 0
+    }
+   },
+   "sign_differs": {
+    "asc": 0.9583333333333334,
+    "desc": 0.041666666666666664
+   }
+  },
+  "KAMCHATKA": {
+   "test": 48,
+   "gates": true,
+   "T0": {
+    "utm": 1.0,
+    "equi7": 1.0
+   },
+   "labels": {
+    "asc utm": "right",
+    "asc equi7": "right",
+    "desc utm": "right",
+    "desc equi7": "inverted"
+   },
+   "cells": {
+    "asc utm": {
+     "share_right": 1.0,
+     "ci": [
+      1.0,
+      1.0
+     ],
+     "median_r": 0.8795497422384793,
+     "gap": 0.6873325853721244,
+     "label": "right",
+     "error_m": 38.55638546813288,
+     "flat_answers": 0
+    },
+    "asc equi7": {
+     "share_right": 0.9583333333333334,
+     "ci": [
+      0.8823529411764706,
+      1.0
+     ],
+     "median_r": 0.9272410543131472,
+     "gap": 0.7590407380392215,
+     "label": "right",
+     "error_m": 41.53348830240152,
+     "flat_answers": 0
+    },
+    "desc utm": {
+     "share_right": 1.0,
+     "ci": [
+      1.0,
+      1.0
+     ],
+     "median_r": 0.9151134174230349,
+     "gap": 0.6986221773741851,
+     "label": "right",
+     "error_m": 24.985666597080467,
+     "flat_answers": 0
+    },
+    "desc equi7": {
+     "share_right": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "median_r": -0.9639043366398319,
+     "gap": 0.8015930810438081,
+     "label": "inverted",
+     "error_m": 118.76932206703236,
+     "flat_answers": 0
+    }
+   },
+   "sign_differs": {
+    "asc": 0.041666666666666664,
+    "desc": 1.0
+   }
+  }
+ }
+}

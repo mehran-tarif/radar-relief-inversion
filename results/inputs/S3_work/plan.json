@@ -1,0 +1,140 @@
+{
+ "seconds_per_step": {
+  "asis": [
+   0.08371250033378601,
+   0.08351837396621704
+  ],
+  "ew": [
+   0.08373678922653198,
+   0.08358288407325745
+  ],
+  "all8": [
+   0.08341085314750671,
+   0.08363078236579895
+  ],
+  "light": [
+   0.08523529767990112,
+   0.08540266156196594
+  ]
+ },
+ "epochs": 40,
+ "networks": 12,
+ "hours": 1.28,
+ "memory": [
+  {
+   "regime": "asis",
+   "again": 0,
+   "step": 10,
+   "gpu_gb": 1.42,
+   "peak_ram_gb": 1.86
+  },
+  {
+   "regime": "asis",
+   "again": 0,
+   "step": 50,
+   "gpu_gb": 1.42,
+   "peak_ram_gb": 2.54
+  },
+  {
+   "regime": "ew",
+   "again": 0,
+   "step": 10,
+   "gpu_gb": 1.42,
+   "peak_ram_gb": 2.57
+  },
+  {
+   "regime": "ew",
+   "again": 0,
+   "step": 50,
+   "gpu_gb": 1.42,
+   "peak_ram_gb": 2.57
+  },
+  {
+   "regime": "all8",
+   "again": 0,
+   "step": 10,
+   "gpu_gb": 1.42,
+   "peak_ram_gb": 2.57
+  },
+  {
+   "regime": "all8",
+   "again": 0,
+   "step": 50,
+   "gpu_gb": 1.42,
+   "peak_ram_gb": 2.57
+  },
+  {
+   "regime": "light",
+   "again": 0,
+   "step": 10,
+   "gpu_gb": 1.43,
+   "peak_ram_gb": 2.57
+  },
+  {
+   "regime": "light",
+   "again": 0,
+   "step": 50,
+   "gpu_gb": 1.43,
+   "peak_ram_gb": 2.57
+  },
+  {
+   "regime": "asis",
+   "again": 1,
+   "step": 10,
+   "gpu_gb": 1.43,
+   "peak_ram_gb": 2.57
+  },
+  {
+   "regime": "asis",
+   "again": 1,
+   "step": 50,
+   "gpu_gb": 1.43,
+   "peak_ram_gb": 2.57
+  },
+  {
+   "regime": "ew",
+   "again": 1,
+   "step": 10,
+   "gpu_gb": 1.43,
+   "peak_ram_gb": 2.57
+  },
+  {
+   "regime": "ew",
+   "again": 1,
+   "step": 50,
+   "gpu_gb": 1.43,
+   "peak_ram_gb": 2.57
+  },
+  {
+   "regime": "all8",
+   "again": 1,
+   "step": 10,
+   "gpu_gb": 1.43,
+   "peak_ram_gb": 2.57
+  },
+  {
+   "regime": "all8",
+   "again": 1,
+   "step": 50,
+   "gpu_gb": 1.43,
+   "peak_ram_gb": 2.57
+  },
+  {
+   "regime": "light",
+   "again": 1,
+   "step": 10,
+   "gpu_gb": 1.43,
+   "peak_ram_gb": 2.57
+  },
+  {
+   "regime": "light",
+   "again": 1,
+   "step": 50,
+   "gpu_gb": 1.43,
+   "peak_ram_gb": 2.57
+  }
+ ],
+ "torch": "2.16.0+cu132",
+ "device": "cuda",
+ "card": "NVIDIA GeForce RTX 3060 Laptop GPU"
+}

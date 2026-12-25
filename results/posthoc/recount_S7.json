@@ -1,0 +1,394 @@
+{
+ "ns ns asc O": {
+  "count": 224,
+  "right": 0.03571428571428571,
+  "with_sign": -0.8015435309180182,
+  "median_r": -0.96349123025177
+ },
+ "ns ns desc O": {
+  "count": 224,
+  "right": 0.013392857142857142,
+  "with_sign": -0.831135112698813,
+  "median_r": -0.9661556271712521
+ },
+ "ns ns asc E": {
+  "count": 224,
+  "right": 0.013392857142857142,
+  "with_sign": -0.8551484434405777,
+  "median_r": -0.965341930340051
+ },
+ "ns ns desc E": {
+  "count": 224,
+  "right": 0.05357142857142857,
+  "with_sign": -0.7712573303194515,
+  "median_r": -0.963928871283205
+ },
+ "ns ns asc N": {
+  "count": 224,
+  "right": 0.9866071428571429,
+  "with_sign": 0.8885853261826463,
+  "median_r": 0.970948916382741
+ },
+ "ns ns desc N": {
+  "count": 224,
+  "right": 1.0,
+  "with_sign": 0.9024406822193788,
+  "median_r": 0.9740931624151805
+ },
+ "ns ns asc R": {
+  "count": 224,
+  "right": 0.96875,
+  "with_sign": 0.8646278063610552,
+  "median_r": 0.9720420219651107
+ },
+ "ns ns desc R": {
+  "count": 224,
+  "right": 1.0,
+  "with_sign": 0.9086548291337248,
+  "median_r": 0.9751609726066837
+ },
+ "ns ns YUKON asc utm": {
+  "count": 48,
+  "right": 0.08333333333333333,
+  "with_sign": -0.5966267664467494,
+  "median_r": -0.9333988304796725
+ },
+ "ns ns ICELAND asc utm": {
+  "count": 48,
+  "right": 0.08333333333333333,
+  "with_sign": -0.5775125631508686,
+  "median_r": -0.9065352030452274
+ },
+ "ns ns KAMCHATKA asc utm": {
+  "count": 48,
+  "right": 0.125,
+  "with_sign": -0.5300659632315147,
+  "median_r": -0.8804766346606236
+ },
+ "ns ns YUKON asc equi7": {
+  "count": 48,
+  "right": 1.0,
+  "with_sign": 0.9086820080874495,
+  "median_r": 0.9675043388223368
+ },
+ "ns ns ICELAND asc equi7": {
+  "count": 48,
+  "right": 0.9791666666666666,
+  "with_sign": 0.8394588831313646,
+  "median_r": 0.9593890598733588
+ },
+ "ns ns KAMCHATKA asc equi7": {
+  "count": 48,
+  "right": 0.0,
+  "with_sign": -0.71683309817815,
+  "median_r": -0.9009460885342307
+ },
+ "ns ns YUKON desc utm": {
+  "count": 48,
+  "right": 0.0625,
+  "with_sign": -0.7388794036502322,
+  "median_r": -0.9378002232895848
+ },
+ "ns ns ICELAND desc utm": {
+  "count": 48,
+  "right": 0.10416666666666667,
+  "with_sign": -0.64768407403048,
+  "median_r": -0.9246638940720209
+ },
+ "ns ns KAMCHATKA desc utm": {
+  "count": 48,
+  "right": 0.041666666666666664,
+  "with_sign": -0.7569169245729045,
+  "median_r": -0.9538198933416343
+ },
+ "ns ns YUKON desc equi7": {
+  "count": 48,
+  "right": 0.0,
+  "with_sign": -0.8193885296528903,
+  "median_r": -0.9120044381757698
+ },
+ "ns ns ICELAND desc equi7": {
+  "count": 48,
+  "right": 0.0,
+  "with_sign": -0.7026476886150145,
+  "median_r": -0.8916694708063312
+ },
+ "ns ns KAMCHATKA desc equi7": {
+  "count": 48,
+  "right": 1.0,
+  "with_sign": 0.8695659877385618,
+  "median_r": 0.9582451464789118
+ },
+ "ns training images": {
+  "asc": {
+   "count": 910,
+   "psi": [
+    251.95805839873,
+    262.3290474863812
+   ]
+  },
+  "desc": {
+   "count": 914,
+   "psi": [
+    97.42497033822929,
+    108.08645776544572
+   ]
+  }
+ },
+ "light0 light asc O": {
+  "count": 224,
+  "right": 1.0,
+  "with_sign": 0.9440158115066354,
+  "median_r": 0.9815859599314372
+ },
+ "light0 light desc O": {
+  "count": 224,
+  "right": 1.0,
+  "with_sign": 0.9444751555470754,
+  "median_r": 0.983236591498345
+ },
+ "light0 light asc E": {
+  "count": 224,
+  "right": 1.0,
+  "with_sign": 0.9455136314517318,
+  "median_r": 0.9827342477521561
+ },
+ "light0 light desc E": {
+  "count": 224,
+  "right": 1.0,
+  "with_sign": 0.9430270495772345,
+  "median_r": 0.9823338718878617
+ },
+ "light0 light asc N": {
+  "count": 224,
+  "right": 0.9955357142857143,
+  "with_sign": 0.9100682027691133,
+  "median_r": 0.9607480346131876
+ },
+ "light0 light desc N": {
+  "count": 224,
+  "right": 1.0,
+  "with_sign": 0.9088511835699578,
+  "median_r": 0.9699231064927218
+ },
+ "light0 light asc R": {
+  "count": 224,
+  "right": 0.9955357142857143,
+  "with_sign": 0.8926543458051582,
+  "median_r": 0.9704777159203011
+ },
+ "light0 light desc R": {
+  "count": 224,
+  "right": 1.0,
+  "with_sign": 0.9286837913804386,
+  "median_r": 0.9665488039057643
+ },
+ "light0 light YUKON asc utm": {
+  "count": 48,
+  "right": 1.0,
+  "with_sign": 0.9288973444232766,
+  "median_r": 0.9795166556410823
+ },
+ "light0 light ICELAND asc utm": {
+  "count": 48,
+  "right": 1.0,
+  "with_sign": 0.906445981455429,
+  "median_r": 0.9787070763368243
+ },
+ "light0 light KAMCHATKA asc utm": {
+  "count": 48,
+  "right": 1.0,
+  "with_sign": 0.9394758326905391,
+  "median_r": 0.9822122319980603
+ },
+ "light0 light YUKON asc equi7": {
+  "count": 48,
+  "right": 1.0,
+  "with_sign": 0.7667661810496483,
+  "median_r": 0.9216246929106808
+ },
+ "light0 light ICELAND asc equi7": {
+  "count": 48,
+  "right": 1.0,
+  "with_sign": 0.7326707142779498,
+  "median_r": 0.9104079692597338
+ },
+ "light0 light KAMCHATKA asc equi7": {
+  "count": 48,
+  "right": 1.0,
+  "with_sign": 0.4237288687884422,
+  "median_r": 0.7558171555871904
+ },
+ "light0 light YUKON desc utm": {
+  "count": 48,
+  "right": 1.0,
+  "with_sign": 0.9480507156402181,
+  "median_r": 0.9773855043475086
+ },
+ "light0 light ICELAND desc utm": {
+  "count": 48,
+  "right": 1.0,
+  "with_sign": 0.9301965619028701,
+  "median_r": 0.9784930845483892
+ },
+ "light0 light KAMCHATKA desc utm": {
+  "count": 48,
+  "right": 1.0,
+  "with_sign": 0.9390638671512236,
+  "median_r": 0.9818655210201099
+ },
+ "light0 light YUKON desc equi7": {
+  "count": 48,
+  "right": 1.0,
+  "with_sign": 0.8208891978621454,
+  "median_r": 0.9291017257928152
+ },
+ "light0 light ICELAND desc equi7": {
+  "count": 48,
+  "right": 1.0,
+  "with_sign": 0.7809356200586154,
+  "median_r": 0.9234598744914235
+ },
+ "light0 light KAMCHATKA desc equi7": {
+  "count": 48,
+  "right": 0.8333333333333334,
+  "with_sign": 0.091232464828028,
+  "median_r": 0.3153036100459319
+ },
+ "light0 light_wrong asc O": {
+  "count": 224,
+  "right": 0.0,
+  "with_sign": -0.8890564946260993,
+  "median_r": -0.9666832135910817
+ },
+ "light0 light_wrong desc O": {
+  "count": 224,
+  "right": 0.0,
+  "with_sign": -0.9115918512280512,
+  "median_r": -0.963022041756749
+ },
+ "light0 light_wrong asc E": {
+  "count": 224,
+  "right": 0.0,
+  "with_sign": -0.8996395586852666,
+  "median_r": -0.9604034898370555
+ },
+ "light0 light_wrong desc E": {
+  "count": 224,
+  "right": 0.0,
+  "with_sign": -0.8940473219316935,
+  "median_r": -0.9662918156727669
+ },
+ "light0 light_wrong asc N": {
+  "count": 224,
+  "right": 0.0,
+  "with_sign": -0.9377307572305759,
+  "median_r": -0.9795291898413279
+ },
+ "light0 light_wrong desc N": {
+  "count": 224,
+  "right": 0.0,
+  "with_sign": -0.9422019376797441,
+  "median_r": -0.9811801442183523
+ },
+ "light0 light_wrong asc R": {
+  "count": 224,
+  "right": 0.0,
+  "with_sign": -0.938271377957057,
+  "median_r": -0.9813402541402603
+ },
+ "light0 light_wrong desc R": {
+  "count": 224,
+  "right": 0.0,
+  "with_sign": -0.9432251277218298,
+  "median_r": -0.980841110010064
+ },
+ "light0 light_wrong YUKON asc utm": {
+  "count": 48,
+  "right": 0.0,
+  "with_sign": -0.8498132995464237,
+  "median_r": -0.9512374219717494
+ },
+ "light0 light_wrong ICELAND asc utm": {
+  "count": 48,
+  "right": 0.0,
+  "with_sign": -0.8250297073035394,
+  "median_r": -0.9397803735901388
+ },
+ "light0 light_wrong KAMCHATKA asc utm": {
+  "count": 48,
+  "right": 0.0,
+  "with_sign": -0.882476933047816,
+  "median_r": -0.9666274929696319
+ },
+ "light0 light_wrong YUKON asc equi7": {
+  "count": 48,
+  "right": 0.0,
+  "with_sign": -0.9253232562216507,
+  "median_r": -0.9714671406708761
+ },
+ "light0 light_wrong ICELAND asc equi7": {
+  "count": 48,
+  "right": 0.0,
+  "with_sign": -0.8874146810732845,
+  "median_r": -0.9628686035260994
+ },
+ "light0 light_wrong KAMCHATKA asc equi7": {
+  "count": 48,
+  "right": 1.0,
+  "with_sign": 0.25824426224455566,
+  "median_r": 0.6746110408439963
+ },
+ "light0 light_wrong YUKON desc utm": {
+  "count": 48,
+  "right": 0.0,
+  "with_sign": -0.9234794309372781,
+  "median_r": -0.9545459544352028
+ },
+ "light0 light_wrong ICELAND desc utm": {
+  "count": 48,
+  "right": 0.0,
+  "with_sign": -0.8461240722148254,
+  "median_r": -0.9446251962526522
+ },
+ "light0 light_wrong KAMCHATKA desc utm": {
+  "count": 48,
+  "right": 0.0,
+  "with_sign": -0.9083110754655914,
+  "median_r": -0.9582767013371973
+ },
+ "light0 light_wrong YUKON desc equi7": {
+  "count": 48,
+  "right": 0.0,
+  "with_sign": -0.5427635551457118,
+  "median_r": -0.7785923894612794
+ },
+ "light0 light_wrong ICELAND desc equi7": {
+  "count": 48,
+  "right": 0.0,
+  "with_sign": -0.4183278357834348,
+  "median_r": -0.7114274772227265
+ },
+ "light0 light_wrong KAMCHATKA desc equi7": {
+  "count": 48,
+  "right": 0.0,
+  "with_sign": -0.751122671983843,
+  "median_r": -0.9390856108685244
+ },
+ "light0 training images": {
+  "asc": {
+   "count": 910,
+   "psi": [
+    251.95805839873,
+    262.3290474863812
+   ]
+  },
+  "desc": {
+   "count": 914,
+   "psi": [
+    97.42497033822929,
+    108.08645776544572
+   ]
+  }
+ }
+}

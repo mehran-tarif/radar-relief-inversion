@@ -1,0 +1,313 @@
+{
+ "TerraMind, above": {
+  "n": 72,
+  "right": 0,
+  "median_r": -0.9682259035199399
+ },
+ "TerraMind, opposite": {
+  "n": 64,
+  "right": 64,
+  "median_r": 0.9565012904455933
+ },
+ "TerraMind, utm": {
+  "n": 72,
+  "right": 71,
+  "median_r": 0.976116468289985
+ },
+ "TerraMind, utm opposite": {
+  "n": 72,
+  "right": 70,
+  "median_r": 0.96807639381836
+ },
+ "TerraMind with the mirror, above": {
+  "n": 72,
+  "right": 72,
+  "median_r": 0.9799639921632936
+ },
+ "U-Net as, above": {
+  "n": 72,
+  "right": 0,
+  "median_r": -0.9504639490697752
+ },
+ "U-Net as, opposite": {
+  "n": 64,
+  "right": 64,
+  "median_r": 0.925612535898579
+ },
+ "U-Net as, utm": {
+  "n": 72,
+  "right": 70,
+  "median_r": 0.9605254915381625
+ },
+ "U-Net as, utm opposite": {
+  "n": 72,
+  "right": 72,
+  "median_r": 0.9536566660532907
+ },
+ "U-Net as 4x, above": {
+  "n": 72,
+  "right": 1,
+  "median_r": -0.9644663086353948
+ },
+ "U-Net as 4x, opposite": {
+  "n": 64,
+  "right": 64,
+  "median_r": 0.9233129437197638
+ },
+ "U-Net as 4x, utm": {
+  "n": 72,
+  "right": 70,
+  "median_r": 0.9742531038666078
+ },
+ "U-Net as 4x, utm opposite": {
+  "n": 72,
+  "right": 71,
+  "median_r": 0.9732824442547612
+ },
+ "U-Net ew, above": {
+  "n": 72,
+  "right": 0,
+  "median_r": -0.9522075275103281
+ },
+ "U-Net ew, opposite": {
+  "n": 64,
+  "right": 64,
+  "median_r": 0.9317057758999056
+ },
+ "U-Net ew, utm": {
+  "n": 72,
+  "right": 72,
+  "median_r": 0.9537252226341706
+ },
+ "U-Net ew, utm opposite": {
+  "n": 72,
+  "right": 72,
+  "median_r": 0.9619918546845843
+ },
+ "U-Net half8, above": {
+  "n": 72,
+  "right": 0,
+  "median_r": -0.9570444863551673
+ },
+ "U-Net half8, opposite": {
+  "n": 64,
+  "right": 64,
+  "median_r": 0.9658984947103444
+ },
+ "U-Net half8, utm": {
+  "n": 72,
+  "right": 71,
+  "median_r": 0.9542412452123201
+ },
+ "U-Net half8, utm opposite": {
+  "n": 72,
+  "right": 72,
+  "median_r": 0.9552607635605157
+ },
+ "U-Net ns, above": {
+  "n": 72,
+  "right": 72,
+  "median_r": 0.9656975445125706
+ },
+ "U-Net ns, opposite": {
+  "n": 64,
+  "right": 0,
+  "median_r": -0.9141994862511169
+ },
+ "U-Net ns, utm": {
+  "n": 72,
+  "right": 7,
+  "median_r": -0.9386840285707185
+ },
+ "U-Net ns, utm opposite": {
+  "n": 72,
+  "right": 7,
+  "median_r": -0.9146307370283917
+ },
+ "U-Net all8, above": {
+  "n": 72,
+  "right": 57,
+  "median_r": 0.26681333498145343
+ },
+ "U-Net all8, opposite": {
+  "n": 64,
+  "right": 51,
+  "median_r": 0.27528489576702564
+ },
+ "U-Net all8, utm": {
+  "n": 72,
+  "right": 61,
+  "median_r": 0.36476782170197264
+ },
+ "U-Net all8, utm opposite": {
+  "n": 72,
+  "right": 55,
+  "median_r": 0.3195613139681585
+ },
+ "U-Net all8 4x, above": {
+  "n": 72,
+  "right": 65,
+  "median_r": 0.8333957908216378
+ },
+ "U-Net all8 4x, opposite": {
+  "n": 64,
+  "right": 55,
+  "median_r": 0.7568796621979429
+ },
+ "U-Net all8 4x, utm": {
+  "n": 72,
+  "right": 66,
+  "median_r": 0.8738425430860814
+ },
+ "U-Net all8 4x, utm opposite": {
+  "n": 72,
+  "right": 64,
+  "median_r": 0.8494369316754946
+ },
+ "U-Net as direction, above": {
+  "n": 72,
+  "right": 72,
+  "median_r": 0.9153547359286642
+ },
+ "U-Net as direction, opposite": {
+  "n": 64,
+  "right": 64,
+  "median_r": 0.9174179279272469
+ },
+ "U-Net as direction, utm": {
+  "n": 72,
+  "right": 72,
+  "median_r": 0.9774357203543063
+ },
+ "U-Net as direction, utm opposite": {
+  "n": 72,
+  "right": 72,
+  "median_r": 0.9760512448726413
+ },
+ "U-Net all8 direction, above": {
+  "n": 72,
+  "right": 72,
+  "median_r": 0.975585454876393
+ },
+ "U-Net all8 direction, opposite": {
+  "n": 64,
+  "right": 64,
+  "median_r": 0.9615611911514068
+ },
+ "U-Net all8 direction, utm": {
+  "n": 72,
+  "right": 72,
+  "median_r": 0.9779047098044504
+ },
+ "U-Net all8 direction, utm opposite": {
+  "n": 72,
+  "right": 72,
+  "median_r": 0.978989016135607
+ },
+ "Copernicus-FM as, above": {
+  "n": 72,
+  "right": 0,
+  "median_r": -0.9206630128614404
+ },
+ "Copernicus-FM as, opposite": {
+  "n": 64,
+  "right": 64,
+  "median_r": 0.9037728916795505
+ },
+ "Copernicus-FM as, utm": {
+  "n": 72,
+  "right": 72,
+  "median_r": 0.9538001881155889
+ },
+ "Copernicus-FM as, utm opposite": {
+  "n": 72,
+  "right": 72,
+  "median_r": 0.9506735107879751
+ },
+ "Copernicus-FM all8, above": {
+  "n": 72,
+  "right": 61,
+  "median_r": 0.7347720249230907
+ },
+ "Copernicus-FM all8, opposite": {
+  "n": 64,
+  "right": 62,
+  "median_r": 0.8557611291101128
+ },
+ "Copernicus-FM all8, utm": {
+  "n": 72,
+  "right": 71,
+  "median_r": 0.8830394198139897
+ },
+ "Copernicus-FM all8, utm opposite": {
+  "n": 72,
+  "right": 71,
+  "median_r": 0.8754711557288267
+ },
+ "Copernicus-FM all8 direction, above": {
+  "n": 72,
+  "right": 72,
+  "median_r": 0.9451606832737214
+ },
+ "Copernicus-FM all8 direction, opposite": {
+  "n": 64,
+  "right": 64,
+  "median_r": 0.9432888341523331
+ },
+ "Copernicus-FM all8 direction, utm": {
+  "n": 72,
+  "right": 72,
+  "median_r": 0.9520060207817089
+ },
+ "Copernicus-FM all8 direction, utm opposite": {
+  "n": 72,
+  "right": 72,
+  "median_r": 0.9441605149237304
+ },
+ "SSL4EO-S12 as, above": {
+  "n": 72,
+  "right": 1,
+  "median_r": -0.9439145655859631
+ },
+ "SSL4EO-S12 as, opposite": {
+  "n": 64,
+  "right": 64,
+  "median_r": 0.9133514632405122
+ },
+ "SSL4EO-S12 as, utm": {
+  "n": 72,
+  "right": 72,
+  "median_r": 0.9586822958076895
+ },
+ "SSL4EO-S12 as, utm opposite": {
+  "n": 72,
+  "right": 72,
+  "median_r": 0.9495727793227289
+ },
+ "SSL4EO-S12 all8, above": {
+  "n": 72,
+  "right": 52,
+  "median_r": 0.5201702914372263
+ },
+ "SSL4EO-S12 all8, opposite": {
+  "n": 64,
+  "right": 59,
+  "median_r": 0.7856553758457174
+ },
+ "SSL4EO-S12 all8, utm": {
+  "n": 72,
+  "right": 64,
+  "median_r": 0.8199031642270502
+ },
+ "SSL4EO-S12 all8, utm opposite": {
+  "n": 72,
+  "right": 66,
+  "median_r": 0.8306819162087588
+ },
+ "overpasses in the pass lit from the upper half": 72,
+ "dates": [
+  "20210615",
+  "20210813"
+ ],
+ "smallest distance between two places of a region (km)": 22.238985329093502
+}

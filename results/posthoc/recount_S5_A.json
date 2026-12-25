@@ -1,0 +1,110 @@
+{
+ "all8 asc O": {
+  "tiles": 224,
+  "right": 0.9107142857142857,
+  "with_sign": 0.6246686448313749,
+  "left_error": 0.43807146235163846
+ },
+ "all8 desc O": {
+  "tiles": 224,
+  "right": 0.9553571428571429,
+  "with_sign": 0.6606539140568016,
+  "left_error": 0.3464972138836381
+ },
+ "all8 asc E": {
+  "tiles": 224,
+  "right": 0.9196428571428571,
+  "with_sign": 0.6302835862134905,
+  "left_error": 0.42536573821051515
+ },
+ "all8 desc E": {
+  "tiles": 224,
+  "right": 0.9598214285714286,
+  "with_sign": 0.6587973313237744,
+  "left_error": 0.3526072186635106
+ },
+ "all8 asc N": {
+  "tiles": 224,
+  "right": 0.9241071428571429,
+  "with_sign": 0.6299196396397543,
+  "left_error": 0.40064886749416
+ },
+ "all8 desc N": {
+  "tiles": 224,
+  "right": 0.9508928571428571,
+  "with_sign": 0.6505043241205166,
+  "left_error": 0.35930470414383253
+ },
+ "all8 asc R": {
+  "tiles": 224,
+  "right": 0.9241071428571429,
+  "with_sign": 0.6235936567200587,
+  "left_error": 0.42840466378750924
+ },
+ "all8 desc R": {
+  "tiles": 224,
+  "right": 0.9598214285714286,
+  "with_sign": 0.6710228917453843,
+  "left_error": 0.3354441390857009
+ },
+ "all8 YUKON asc utm": {
+  "places": 48,
+  "right": 0.9791666666666666,
+  "with_sign": 0.6076399543982474
+ },
+ "all8 ICELAND asc utm": {
+  "places": 48,
+  "right": 0.9375,
+  "with_sign": 0.4919452945649641
+ },
+ "all8 KAMCHATKA asc utm": {
+  "places": 48,
+  "right": 0.8541666666666666,
+  "with_sign": 0.48278638868001833
+ },
+ "all8 YUKON asc equi7": {
+  "places": 48,
+  "right": 0.8958333333333334,
+  "with_sign": 0.5384047019749053
+ },
+ "all8 ICELAND asc equi7": {
+  "places": 48,
+  "right": 0.8958333333333334,
+  "with_sign": 0.41484543923657924
+ },
+ "all8 KAMCHATKA asc equi7": {
+  "places": 48,
+  "right": 0.8125,
+  "with_sign": 0.4259001117058898
+ },
+ "all8 YUKON desc utm": {
+  "places": 48,
+  "right": 0.9375,
+  "with_sign": 0.5455401469647457
+ },
+ "all8 ICELAND desc utm": {
+  "places": 48,
+  "right": 0.8125,
+  "with_sign": 0.3710089885208247
+ },
+ "all8 KAMCHATKA desc utm": {
+  "places": 48,
+  "right": 0.8541666666666666,
+  "with_sign": 0.49274421538338437
+ },
+ "all8 YUKON desc equi7": {
+  "places": 48,
+  "right": 0.9166666666666666,
+  "with_sign": 0.4240679960353497
+ },
+ "all8 ICELAND desc equi7": {
+  "places": 48,
+  "right": 0.75,
+  "with_sign": 0.18323546408568184
+ },
+ "all8 KAMCHATKA desc equi7": {
+  "places": 48,
+  "right": 0.8541666666666666,
+  "with_sign": 0.39383341411070766
+ }
+}

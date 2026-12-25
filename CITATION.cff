@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "If you use this code or these results, please cite them as below."
+title: "Radar illumination direction predicts relief inversion in Sentinel-1 height estimates across map grids (code and results)"
+type: software
+license: MIT
+authors:
+  - family-names: Tarif
+    given-names: Mehran
+    orcid: "https://orcid.org/0009-0003-0951-1800"
+    affiliation: "Department of Computer Science, University of Verona, Verona, Italy"
+  - family-names: Moradi
+    given-names: Fatemeh
+    orcid: "https://orcid.org/0009-0001-6077-7503"
+    affiliation: "Department of Computer Science, University of Verona, Verona, Italy"
+  - family-names: Homaei
+    given-names: Mohammadhossein
+    orcid: "https://orcid.org/0000-0002-6108-6632"
+    affiliation: "Department of Computer Systems and Telematics Engineering, University of Extremadura, Cáceres, Spain"
+  - family-names: Quaglia
+    given-names: Davide
+    orcid: "https://orcid.org/0000-0002-0775-939X"
+    affiliation: "Department of Computer Science, University of Verona, Verona, Italy"
+version: "1.0.0"
+repository-code: "https://github.com/mehran-tarif/radar-relief-inversion"
+keywords:
+  - Sentinel-1
+  - synthetic aperture radar
+  - digital elevation model
+  - foundation models
+  - shape from shading
+  - map projection
+# Results: CC BY 4.0 (see README).
+# TODO at publication: Zenodo concept DOI, preferred-citation block (paper).

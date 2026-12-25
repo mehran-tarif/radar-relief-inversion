@@ -1,0 +1,154 @@
+{
+ "note": "post hoc, no rule and no claim; definitions in the first lines of code/s2a_posthoc_controls.py",
+ "control_I1": {
+  "images": 230,
+  "right_twice": 206,
+  "median_r_once": 0.9637232548698216,
+  "median_r_twice": 0.5640085677232558,
+  "failures": 24,
+  "failures_flat": 6,
+  "failures_lowest_r": -0.5321589883367153,
+  "failures_right_once": 23,
+  "largest_angle_between_natural_and_used_direction": 3.789317449309948
+ },
+ "near_vertical_light": {
+  "exact_turns": {
+   "asc CW": {
+    "images": 115,
+    "predicted": "inverted",
+    "as_predicted": 0.8434782608695652,
+    "median_abs_r": 0.5609160277044751,
+    "flat": 1
+   },
+   "asc CCW": {
+    "images": 115,
+    "predicted": "right",
+    "as_predicted": 0.9304347826086956,
+    "median_abs_r": 0.6352220748456585,
+    "flat": 0
+   },
+   "asc TR": {
+    "images": 115,
+    "predicted": "inverted",
+    "as_predicted": 0.9304347826086956,
+    "median_abs_r": 0.5577993379471038,
+    "flat": 0
+   },
+   "asc AT": {
+    "images": 115,
+    "predicted": "right",
+    "as_predicted": 0.9391304347826087,
+    "median_abs_r": 0.764431322328362,
+    "flat": 0
+   },
+   "desc CW": {
+    "images": 115,
+    "predicted": "right",
+    "as_predicted": 0.9652173913043478,
+    "median_abs_r": 0.6853355154179581,
+    "flat": 0
+   },
+   "desc CCW": {
+    "images": 115,
+    "predicted": "inverted",
+    "as_predicted": 0.9043478260869565,
+    "median_abs_r": 0.6372901470263992,
+    "flat": 1
+   },
+   "desc TR": {
+    "images": 115,
+    "predicted": "right",
+    "as_predicted": 0.8869565217391304,
+    "median_abs_r": 0.5529753482410903,
+    "flat": 0
+   },
+   "desc AT": {
+    "images": 115,
+    "predicted": "inverted",
+    "as_predicted": 0.8869565217391304,
+    "median_abs_r": 0.45577162727766274,
+    "flat": 0
+   }
+  },
+  "one_interpolation": {
+   "asc 15": {
+    "images": 115,
+    "predicted": "inverted",
+    "as_predicted": 0.8434782608695652,
+    "median_abs_r": 0.29552755050188684,
+    "flat": 1
+   },
+   "asc 165": {
+    "images": 115,
+    "predicted": "right",
+    "as_predicted": 0.8782608695652174,
+    "median_abs_r": 0.40162026086311003,
+    "flat": 0
+   },
+   "asc 195": {
+    "images": 115,
+    "predicted": "right",
+    "as_predicted": 0.7913043478260869,
+    "median_abs_r": 0.33038399448274597,
+    "flat": 0
+   },
+   "asc 345": {
+    "images": 115,
+    "predicted": "inverted",
+    "as_predicted": 0.8347826086956521,
+    "median_abs_r": 0.2969568166165135,
+    "flat": 0
+   },
+   "desc 15": {
+    "images": 115,
+    "predicted": "inverted",
+    "as_predicted": 0.7739130434782608,
+    "median_abs_r": 0.2796012712193372,
+    "flat": 3
+   },
+   "desc 165": {
+    "images": 115,
+    "predicted": "right",
+    "as_predicted": 0.8434782608695652,
+    "median_abs_r": 0.35184684495434587,
+    "flat": 2
+   },
+   "desc 195": {
+    "images": 115,
+    "predicted": "right",
+    "as_predicted": 0.8260869565217391,
+    "median_abs_r": 0.3365406468167295,
+    "flat": 2
+   },
+   "desc 345": {
+    "images": 115,
+    "predicted": "inverted",
+    "as_predicted": 0.7913043478260869,
+    "median_abs_r": 0.31491738234728106,
+    "flat": 1
+   }
+  },
+  "ranges": {
+   "exact_turns": {
+    "as_predicted": [
+     0.8434782608695652,
+     0.9652173913043478
+    ],
+    "median_abs_r": [
+     0.45577162727766274,
+     0.764431322328362
+    ]
+   },
+   "one_interpolation": {
+    "as_predicted": [
+     0.7739130434782608,
+     0.8782608695652174
+    ],
+    "median_abs_r": [
+     0.2796012712193372,
+     0.40162026086311003
+    ]
+   }
+  }
+ }
+}

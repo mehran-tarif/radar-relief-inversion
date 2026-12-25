@@ -1,0 +1,21 @@
+{
+ "10 m": {
+  "tiles": 40,
+  "share_right": 0.975,
+  "median_r": 0.9771220884410816,
+  "with_sign": 0.8822592343686999
+ },
+ "20 m": {
+  "tiles": 40,
+  "share_right": 0.725,
+  "median_r": 0.3384980012204767,
+  "with_sign": 0.04793907347189749
+ },
+ "20 m mirrored": {
+  "tiles": 40,
+  "share_right": 0.45,
+  "median_r": -0.1164263741155338,
+  "with_sign": -0.007300765208294686
+ },
+ "pass": false
+}

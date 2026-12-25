@@ -1,0 +1,361 @@
+{
+ "scenes": {
+  "U-Net as direction, mean of three networks": {
+   "YUKON asc utm": {
+    "share": 1.0,
+    "scenes": [
+     1.0,
+     1.0
+    ],
+    "right_of_places_per_scene": [
+     [
+      39,
+      39
+     ],
+     [
+      5,
+      5
+     ],
+     [
+      4,
+      4
+     ]
+    ],
+    "label": "right"
+   },
+   "ICELAND asc utm": {
+    "share": 1.0,
+    "scenes": [
+     1.0,
+     1.0
+    ],
+    "right_of_places_per_scene": [
+     [
+      40,
+      40
+     ],
+     [
+      3,
+      3
+     ],
+     [
+      5,
+      5
+     ]
+    ],
+    "label": "right"
+   },
+   "KAMCHATKA asc utm": {
+    "share": 1.0,
+    "scenes": [
+     1.0,
+     1.0
+    ],
+    "right_of_places_per_scene": [
+     [
+      33,
+      33
+     ],
+     [
+      9,
+      9
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      5,
+      5
+     ]
+    ],
+    "label": "right"
+   },
+   "YUKON asc equi7": {
+    "share": 1.0,
+    "scenes": [
+     1.0,
+     1.0
+    ],
+    "right_of_places_per_scene": [
+     [
+      39,
+      39
+     ],
+     [
+      5,
+      5
+     ],
+     [
+      4,
+      4
+     ]
+    ],
+    "label": "right"
+   },
+   "ICELAND asc equi7": {
+    "share": 1.0,
+    "scenes": [
+     1.0,
+     1.0
+    ],
+    "right_of_places_per_scene": [
+     [
+      40,
+      40
+     ],
+     [
+      3,
+      3
+     ],
+     [
+      5,
+      5
+     ]
+    ],
+    "label": "right"
+   },
+   "KAMCHATKA asc equi7": {
+    "share": 1.0,
+    "scenes": [
+     1.0,
+     1.0
+    ],
+    "right_of_places_per_scene": [
+     [
+      33,
+      33
+     ],
+     [
+      9,
+      9
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      5,
+      5
+     ]
+    ],
+    "label": "right"
+   },
+   "YUKON desc utm": {
+    "share": 1.0,
+    "scenes": [
+     1.0,
+     1.0
+    ],
+    "right_of_places_per_scene": [
+     [
+      48,
+      48
+     ]
+    ],
+    "label": "right"
+   },
+   "ICELAND desc utm": {
+    "share": 1.0,
+    "scenes": [
+     1.0,
+     1.0
+    ],
+    "right_of_places_per_scene": [
+     [
+      13,
+      13
+     ],
+     [
+      10,
+      10
+     ],
+     [
+      25,
+      25
+     ]
+    ],
+    "label": "right"
+   },
+   "KAMCHATKA desc utm": {
+    "share": 1.0,
+    "scenes": [
+     1.0,
+     1.0
+    ],
+    "right_of_places_per_scene": [
+     [
+      44,
+      44
+     ],
+     [
+      2,
+      2
+     ],
+     [
+      2,
+      2
+     ]
+    ],
+    "label": "right"
+   },
+   "YUKON desc equi7": {
+    "share": 1.0,
+    "scenes": [
+     1.0,
+     1.0
+    ],
+    "right_of_places_per_scene": [
+     [
+      48,
+      48
+     ]
+    ],
+    "label": "right"
+   },
+   "ICELAND desc equi7": {
+    "share": 1.0,
+    "scenes": [
+     1.0,
+     1.0
+    ],
+    "right_of_places_per_scene": [
+     [
+      13,
+      13
+     ],
+     [
+      10,
+      10
+     ],
+     [
+      25,
+      25
+     ]
+    ],
+    "label": "right"
+   },
+   "KAMCHATKA desc equi7": {
+    "share": 0.8333333333333334,
+    "scenes": [
+     0.5,
+     1.0
+    ],
+    "right_of_places_per_scene": [
+     [
+      37,
+      44
+     ],
+     [
+      2,
+      2
+     ],
+     [
+      1,
+      2
+     ]
+    ],
+    "label": "unclear"
+   }
+  },
+  "each network, Kamchatka, descending, Equi7": {
+   "0": {
+    "share": 1.0,
+    "scenes": [
+     1.0,
+     1.0
+    ],
+    "label": "right"
+   },
+   "1": {
+    "share": 0.125,
+    "scenes": [
+     0.0,
+     0.5
+    ],
+    "label": "unclear"
+   },
+   "2": {
+    "share": 0.9583333333333334,
+    "scenes": [
+     0.9545454545454546,
+     1.0
+    ],
+    "label": "right"
+   },
+   "3": {
+    "share": 1.0,
+    "scenes": [
+     1.0,
+     1.0
+    ],
+    "label": "right"
+   },
+   "4": {
+    "share": 1.0,
+    "scenes": [
+     1.0,
+     1.0
+    ],
+    "label": "right"
+   },
+   "5": {
+    "share": 0.8125,
+    "scenes": [
+     0.0,
+     1.0
+    ],
+    "label": "unclear"
+   },
+   "6": {
+    "share": 0.9375,
+    "scenes": [
+     0.9318181818181818,
+     1.0
+    ],
+    "label": "right"
+   },
+   "7": {
+    "share": 0.9791666666666666,
+    "scenes": [
+     0.9772727272727273,
+     1.0
+    ],
+    "label": "right"
+   },
+   "8": {
+    "share": 1.0,
+    "scenes": [
+     1.0,
+     1.0
+    ],
+    "label": "right"
+   },
+   "9": {
+    "share": 1.0,
+    "scenes": [
+     1.0,
+     1.0
+    ],
+    "label": "right"
+   }
+  }
+ },
+ "angles": {
+  "places": 72,
+  "with_all_turns": {
+   "within_half_a_degree": 9,
+   "within_5_degrees": 26,
+   "next_larger": 1.1135422345542452,
+   "largest_within": 0.341847971796426,
+   "regions": {
+    "ALBORZ": 3,
+    "IRELAND": 6
+   }
+  },
+  "untouched_images_only": {
+   "smallest": 22.690952513618754
+  },
+  "three regions of S2b3, with all turns, smallest": 4.6235422345542645
+ }
+}

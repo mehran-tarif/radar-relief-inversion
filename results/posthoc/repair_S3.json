@@ -1,0 +1,137 @@
+{
+ "YUKON asc utm before": {
+  "places": 48,
+  "right": 1.0,
+  "median_r": 0.9290754623020357,
+  "size": 0.6499026913305662,
+  "relief_with_sign": 0.5978862143956658,
+  "error_m": 43.830582229679656,
+  "light_below_line": 11.909417283846665
+ },
+ "YUKON asc equi7 before": {
+  "places": 48,
+  "right": 0.0,
+  "median_r": -0.9702372967300238,
+  "size": 0.7507040436871193,
+  "relief_with_sign": -0.7279597185393936,
+  "error_m": 141.55230226949723,
+  "light_below_line": -26.730429754145405
+ },
+ "YUKON desc utm before": {
+  "places": 48,
+  "right": 1.0,
+  "median_r": 0.8828035490647602,
+  "size": 0.4977313790042791,
+  "relief_with_sign": 0.4297273915415183,
+  "error_m": 49.82708001929407,
+  "light_below_line": 10.48524006355892
+ },
+ "YUKON desc equi7 before": {
+  "places": 48,
+  "right": 1.0,
+  "median_r": 0.9662186868622469,
+  "size": 0.6436793988661544,
+  "relief_with_sign": 0.6225808075980583,
+  "error_m": 30.50038446233608,
+  "light_below_line": 49.15226671343591
+ },
+ "YUKON asc equi7 repaired": {
+  "places": 48,
+  "right": 1.0,
+  "median_r": 0.9792909929268805,
+  "size": 0.747927769053806,
+  "relief_with_sign": 0.7317910227990987,
+  "error_m": 23.51852646006359,
+  "light_below_line": 26.730429754145405
+ },
+ "ICELAND asc utm before": {
+  "places": 48,
+  "right": 0.9583333333333334,
+  "median_r": 0.8427364761517498,
+  "size": 0.4549807426187119,
+  "relief_with_sign": 0.29191927373496207,
+  "error_m": 56.94663934265184,
+  "light_below_line": 13.03491078087771
+ },
+ "ICELAND asc equi7 before": {
+  "places": 48,
+  "right": 0.0,
+  "median_r": -0.8186270364511725,
+  "size": 0.3985258458269272,
+  "relief_with_sign": -0.3114695645902422,
+  "error_m": 126.65559611586696,
+  "light_below_line": -27.3194261443671
+ },
+ "ICELAND desc utm before": {
+  "places": 48,
+  "right": 0.9791666666666666,
+  "median_r": 0.7271363809311326,
+  "size": 0.31553562572236665,
+  "relief_with_sign": 0.19731618844677473,
+  "error_m": 65.51516188211345,
+  "light_below_line": 14.521872930479134
+ },
+ "ICELAND desc equi7 before": {
+  "places": 48,
+  "right": 0.9791666666666666,
+  "median_r": 0.9195284022247785,
+  "size": 0.5398632697551462,
+  "relief_with_sign": 0.48329796827278737,
+  "error_m": 50.08747084335552,
+  "light_below_line": 49.437125590522285
+ },
+ "ICELAND asc equi7 repaired": {
+  "places": 48,
+  "right": 1.0,
+  "median_r": 0.9716807785787678,
+  "size": 0.8293473646211811,
+  "relief_with_sign": 0.8055593425219647,
+  "error_m": 25.78935493624823,
+  "light_below_line": 27.3194261443671
+ },
+ "KAMCHATKA asc utm before": {
+  "places": 48,
+  "right": 1.0,
+  "median_r": 0.879549742238479,
+  "size": 0.6765300032679894,
+  "relief_with_sign": 0.5405297911359339,
+  "error_m": 38.55638546813288,
+  "light_below_line": 8.705078450283992
+ },
+ "KAMCHATKA asc equi7 before": {
+  "places": 48,
+  "right": 0.9583333333333334,
+  "median_r": 0.9272410543131474,
+  "size": 0.5171509716800375,
+  "relief_with_sign": 0.47777871501417035,
+  "error_m": 41.53348830240152,
+  "light_below_line": 63.724205382116196
+ },
+ "KAMCHATKA desc utm before": {
+  "places": 48,
+  "right": 1.0,
+  "median_r": 0.9151134174230349,
+  "size": 0.7685432710646191,
+  "relief_with_sign": 0.6572417458570603,
+  "error_m": 24.985666597080467,
+  "light_below_line": 11.91136086100672
+ },
+ "KAMCHATKA desc equi7 before": {
+  "places": 48,
+  "right": 0.0,
+  "median_r": -0.9639043366398323,
+  "size": 0.7451614556152373,
+  "relief_with_sign": -0.7120716983454323,
+  "error_m": 118.76932206703236,
+  "light_below_line": -43.14895883387077
+ },
+ "KAMCHATKA desc equi7 repaired": {
+  "places": 48,
+  "right": 1.0,
+  "median_r": 0.9670977569565717,
+  "size": 0.7025640344955939,
+  "relief_with_sign": 0.6712675501216883,
+  "error_m": 25.33406697394858,
+  "light_below_line": 43.14895883387077
+ }
+}

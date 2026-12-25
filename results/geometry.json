@@ -1,0 +1,9 @@
+{
+ "latitudes": [
+  -80,
+  80
+ ],
+ "smallest": 6.333869501481658,
+ "largest": 89.99413182002456,
+ "always_below": true
+}

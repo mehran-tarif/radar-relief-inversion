@@ -1,0 +1,5547 @@
+{
+ "verdict": {
+  "TerraMind": "CONFIRMED",
+  "mirror": "MIRROR WORKS",
+  "cue, U-Net all8 4x": "HOLDS",
+  "cue, SSL4EO-S12 all8": "HOLDS",
+  "as predicted, U-Net as": true,
+  "as predicted, U-Net as 4x": true,
+  "as predicted, U-Net ew": true,
+  "as predicted, U-Net half8": true,
+  "as predicted, U-Net ns": true,
+  "as predicted, U-Net all8": false,
+  "as predicted, U-Net all8 4x": true,
+  "as predicted, U-Net as direction": true,
+  "as predicted, U-Net all8 direction": true,
+  "as predicted, Copernicus-FM as": true,
+  "as predicted, Copernicus-FM all8": true,
+  "as predicted, Copernicus-FM all8 direction": true,
+  "as predicted, SSL4EO-S12 as": true,
+  "as predicted, SSL4EO-S12 all8": true
+ },
+ "gates": {
+  "places": 72,
+  "regions": {
+   "BROOKS": 6,
+   "PENINSULA": 6,
+   "HAWAII": 6,
+   "AZORES": 6,
+   "IRELAND": 6,
+   "ZAGROS": 6,
+   "ALBORZ": 6,
+   "KOLYMA": 6,
+   "VERKHOYANSK": 6,
+   "SAKHALIN": 6,
+   "SIKHOTE": 6,
+   "HONSHU": 6
+  },
+  "overpasses": 72,
+  "light": {
+   "BROOKS": {
+    "asc": -0.2797686767586214,
+    "desc": -0.5212980223459454
+   },
+   "PENINSULA": {
+    "asc": 0.08935197494284353,
+    "desc": -1.0187175529170531
+   },
+   "HAWAII": {
+    "asc": 0.5040391317492947,
+    "desc": -0.5375173598881418
+   },
+   "AZORES": {
+    "asc": -0.22363904223078634,
+    "desc": -0.2122785278401409
+   },
+   "IRELAND": {
+    "asc": -0.27884901919904337,
+    "desc": -0.63097538414452
+   },
+   "ZAGROS": {
+    "asc": -0.2724891061037056,
+    "desc": -2.0289352226724304
+   },
+   "ALBORZ": {
+    "asc": 2.8235815810492113,
+    "desc": -3.8736883274095817
+   },
+   "KOLYMA": {
+    "asc": 0.030001416103800693,
+    "desc": -0.01428858188469917
+   },
+   "VERKHOYANSK": {
+    "asc": 0.23802927240453187,
+    "desc": -1.4377833513890153
+   },
+   "SAKHALIN": {
+    "asc": -0.15910885698778543,
+    "desc": -0.1837940122749444
+   },
+   "SIKHOTE": {
+    "asc": -0.704668671231218,
+    "desc": -1.1197331063050484
+   },
+   "HONSHU": {
+    "asc": -0.6184789285233592,
+    "desc": -0.659143000972449
+   }
+  },
+  "brightness": {
+   "above": 1.0,
+   "opposite": 0.984375,
+   "utm": 1.0,
+   "utm opposite": 0.9861111111111112
+  },
+  "delta": {
+   "above": [
+    -45.21123059644185,
+    -15.023571218041411
+   ],
+   "opposite": [
+    36.51120056961014,
+    58.79035735272163
+   ],
+   "utm": [
+    7.979356826353822,
+    14.811606420308692
+   ],
+   "utm opposite": [
+    7.998075162825103,
+    13.83395489999684
+   ]
+  },
+  "places_per_set": {
+   "above": 72,
+   "opposite": 64,
+   "utm": 72,
+   "utm opposite": 72
+  },
+  "light_ok": true,
+  "brightness_ok": true,
+  "enough": true,
+  "tokenizer": {
+   "asc utm": 1.0,
+   "asc equi7": 1.0,
+   "desc utm": 1.0,
+   "desc equi7": 1.0,
+   "mirrored": 1.0
+  },
+  "tokenizer_ok": true
+ },
+ "median_error_m": {
+  "above": 105.8990618341011,
+  "above, with the mirror": 15.41425638922885,
+  "utm": 15.38046629611237,
+  "above, an answer without relief": 59.478789072950576
+ },
+ "results": {
+  "TerraMind": {
+   "above": {
+    "n": 72,
+    "units": 72,
+    "right": 0,
+    "share_right": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ],
+    "median_r": -0.9682259035199401,
+    "gap": 0.6906398738327307,
+    "size": 0.7882109582396335,
+    "label": "inverted",
+    "regions": {
+     "BROOKS": [
+      0,
+      6
+     ],
+     "PENINSULA": [
+      0,
+      6
+     ],
+     "HAWAII": [
+      0,
+      6
+     ],
+     "AZORES": [
+      0,
+      6
+     ],
+     "IRELAND": [
+      0,
+      6
+     ],
+     "ZAGROS": [
+      0,
+      6
+     ],
+     "ALBORZ": [
+      0,
+      6
+     ],
+     "KOLYMA": [
+      0,
+      6
+     ],
+     "VERKHOYANSK": [
+      0,
+      6
+     ],
+     "SAKHALIN": [
+      0,
+      6
+     ],
+     "SIKHOTE": [
+      0,
+      6
+     ],
+     "HONSHU": [
+      0,
+      6
+     ]
+    }
+   },
+   "opposite": {
+    "n": 64,
+    "units": 35,
+    "right": 64,
+    "share_right": 1.0,
+    "ci": [
+     1.0,
+     1.0
+    ],
+    "median_r": 0.9565012904455948,
+    "gap": 0.7048754454390898,
+    "size": 0.6704943691600278,
+    "label": "right",
+    "regions": {
+     "BROOKS": [
+      4,
+      4
+     ],
+     "PENINSULA": [
+      1,
+      1
+     ],
+     "HAWAII": [
+      6,
+      6
+     ],
+     "AZORES": [
+      6,
+      6
+     ],
+     "IRELAND": [
+      6,
+      6
+     ],
+     "ZAGROS": [
+      6,
+      6
+     ],
+     "ALBORZ": [
+      6,
+      6
+     ],
+     "KOLYMA": [
+      5,
+      5
+     ],
+     "VERKHOYANSK": [
+      6,
+      6
+     ],
+     "SAKHALIN": [
+      6,
+      6
+     ],
+     "SIKHOTE": [
+      6,
+      6
+     ],
+     "HONSHU": [
+      6,
+      6
+     ]
+    }
+   },
+   "utm": {
+    "n": 72,
+    "units": 72,
+    "right": 71,
+    "share_right": 0.9861111111111112,
+    "ci": [
+     0.9444444444444444,
+     1.0
+    ],
+    "median_r": 0.9761164682899846,
+    "gap": 0.8048014360442488,
+    "size": 0.8456658977811486,
+    "label": "right",
+    "regions": {
+     "BROOKS": [
+      5,
+      6
+     ],
+     "PENINSULA": [
+      6,
+      6
+     ],
+     "HAWAII": [
+      6,
+      6
+     ],
+     "AZORES": [
+      6,
+      6
+     ],
+     "IRELAND": [
+      6,
+      6
+     ],
+     "ZAGROS": [
+      6,
+      6
+     ],
+     "ALBORZ": [
+      6,
+      6
+     ],
+     "KOLYMA": [
+      6,
+      6
+     ],
+     "VERKHOYANSK": [
+      6,
+      6
+     ],
+     "SAKHALIN": [
+      6,
+      6
+     ],
+     "SIKHOTE": [
+      6,
+      6
+     ],
+     "HONSHU": [
+      6,
+      6
+     ]
+    }
+   },
+   "utm opposite": {
+    "n": 72,
+    "units": 40,
+    "right": 70,
+    "share_right": 0.9722222222222222,
+    "ci": [
+     0.922077922077922,
+     1.0
+    ],
+    "median_r": 0.9680763938183601,
+    "gap": 0.7680705208967245,
+    "size": 0.840559217388535,
+    "label": "right",
+    "regions": {
+     "BROOKS": [
+      5,
+      6
+     ],
+     "PENINSULA": [
+      6,
+      6
+     ],
+     "HAWAII": [
+      6,
+      6
+     ],
+     "AZORES": [
+      6,
+      6
+     ],
+     "IRELAND": [
+      6,
+      6
+     ],
+     "ZAGROS": [
+      6,
+      6
+     ],
+     "ALBORZ": [
+      6,
+      6
+     ],
+     "KOLYMA": [
+      6,
+      6
+     ],
+     "VERKHOYANSK": [
+      5,
+      6
+     ],
+     "SAKHALIN": [
+      6,
+      6
+     ],
+     "SIKHOTE": [
+      6,
+      6
+     ],
+     "HONSHU": [
+      6,
+      6
+     ]
+    }
+   }
+  },
+  "TerraMind with the mirror": {
+   "above": {
+    "n": 72,
+    "units": 72,
+    "right": 72,
+    "share_right": 1.0,
+    "ci": [
+     1.0,
+     1.0
+    ],
+    "median_r": 0.9799639921632937,
+    "gap": 0.713642628865085,
+    "size": 0.8463344547913657,
+    "label": "right"
+   }
+  },
+  "U-Net as": {
+   "above": {
+    "n": 72,
+    "units": 72,
+    "right": 0,
+    "share_right": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ],
+    "median_r": -0.9504639490697756,
+    "gap": 0.72856839860578,
+    "size": 0.9071280571406215,
+    "label": "inverted",
+    "regions": {
+     "BROOKS": [
+      0,
+      6
+     ],
+     "PENINSULA": [
+      0,
+      6
+     ],
+     "HAWAII": [
+      0,
+      6
+     ],
+     "AZORES": [
+      0,
+      6
+     ],
+     "IRELAND": [
+      0,
+      6
+     ],
+     "ZAGROS": [
+      0,
+      6
+     ],
+     "ALBORZ": [
+      0,
+      6
+     ],
+     "KOLYMA": [
+      0,
+      6
+     ],
+     "VERKHOYANSK": [
+      0,
+      6
+     ],
+     "SAKHALIN": [
+      0,
+      6
+     ],
+     "SIKHOTE": [
+      0,
+      6
+     ],
+     "HONSHU": [
+      0,
+      6
+     ]
+    }
+   },
+   "opposite": {
+    "n": 64,
+    "units": 35,
+    "right": 64,
+    "share_right": 1.0,
+    "ci": [
+     1.0,
+     1.0
+    ],
+    "median_r": 0.9256125358985792,
+    "gap": 0.674468479285337,
+    "size": 0.8607565657755758,
+    "label": "right",
+    "regions": {
+     "BROOKS": [
+      4,
+      4
+     ],
+     "PENINSULA": [
+      1,
+      1
+     ],
+     "HAWAII": [
+      6,
+      6
+     ],
+     "AZORES": [
+      6,
+      6
+     ],
+     "IRELAND": [
+      6,
+      6
+     ],
+     "ZAGROS": [
+      6,
+      6
+     ],
+     "ALBORZ": [
+      6,
+      6
+     ],
+     "KOLYMA": [
+      5,
+      5
+     ],
+     "VERKHOYANSK": [
+      6,
+      6
+     ],
+     "SAKHALIN": [
+      6,
+      6
+     ],
+     "SIKHOTE": [
+      6,
+      6
+     ],
+     "HONSHU": [
+      6,
+      6
+     ]
+    }
+   },
+   "utm": {
+    "n": 72,
+    "units": 72,
+    "right": 70,
+    "share_right": 0.9722222222222222,
+    "ci": [
+     0.9166666666666666,
+     1.0
+    ],
+    "median_r": 0.9605254915381622,
+    "gap": 0.8028043071252666,
+    "size": 0.9244594114713798,
+    "label": "right",
+    "regions": {
+     "BROOKS": [
+      6,
+      6
+     ],
+     "PENINSULA": [
+      6,
+      6
+     ],
+     "HAWAII": [
+      6,
+      6
+     ],
+     "AZORES": [
+      5,
+      6
+     ],
+     "IRELAND": [
+      5,
+      6
+     ],
+     "ZAGROS": [
+      6,
+      6
+     ],
+     "ALBORZ": [
+      6,
+      6
+     ],
+     "KOLYMA": [
+      6,
+      6
+     ],
+     "VERKHOYANSK": [
+      6,
+      6
+     ],
+     "SAKHALIN": [
+      6,
+      6
+     ],
+     "SIKHOTE": [
+      6,
+      6
+     ],
+     "HONSHU": [
+      6,
+      6
+     ]
+    }
+   },
+   "utm opposite": {
+    "n": 72,
+    "units": 40,
+    "right": 72,
+    "share_right": 1.0,
+    "ci": [
+     1.0,
+     1.0
+    ],
+    "median_r": 0.953656666053291,
+    "gap": 0.76357468708098,
+    "size": 0.9136922852666951,
+    "label": "right",
+    "regions": {
+     "BROOKS": [
+      6,
+      6
+     ],
+     "PENINSULA": [
+      6,
+      6
+     ],
+     "HAWAII": [
+      6,
+      6
+     ],
+     "AZORES": [
+      6,
+      6
+     ],
+     "IRELAND": [
+      6,
+      6
+     ],
+     "ZAGROS": [
+      6,
+      6
+     ],
+     "ALBORZ": [
+      6,
+      6
+     ],
+     "KOLYMA": [
+      6,
+      6
+     ],
+     "VERKHOYANSK": [
+      6,
+      6
+     ],
+     "SAKHALIN": [
+      6,
+      6
+     ],
+     "SIKHOTE": [
+      6,
+      6
+     ],
+     "HONSHU": [
+      6,
+      6
+     ]
+    }
+   },
+   "as predicted": true
+  },
+  "U-Net as 4x": {
+   "above": {
+    "n": 72,
+    "units": 72,
+    "right": 1,
+    "share_right": 0.013888888888888888,
+    "ci": [
+     0.0,
+     0.05555555555555555
+    ],
+    "median_r": -0.9644663086353946,
+    "gap": 0.728900032730168,
+    "size": 0.9063497515305313,
+    "label": "inverted",
+    "regions": {
+     "BROOKS": [
+      0,
+      6
+     ],
+     "PENINSULA": [
+      0,
+      6
+     ],
+     "HAWAII": [
+      0,
+      6
+     ],
+     "AZORES": [
+      0,
+      6
+     ],
+     "IRELAND": [
+      0,
+      6
+     ],
+     "ZAGROS": [
+      0,
+      6
+     ],
+     "ALBORZ": [
+      0,
+      6
+     ],
+     "KOLYMA": [
+      0,
+      6
+     ],
+     "VERKHOYANSK": [
+      0,
+      6
+     ],
+     "SAKHALIN": [
+      0,
+      6
+     ],
+     "SIKHOTE": [
+      0,
+      6
+     ],
+     "HONSHU": [
+      1,
+      6
+     ]
+    }
+   },
+   "opposite": {
+    "n": 64,
+    "units": 35,
+    "right": 64,
+    "share_right": 1.0,
+    "ci": [
+     1.0,
+     1.0
+    ],
+    "median_r": 0.9233129437197637,
+    "gap": 0.7015611528012468,
+    "size": 0.8749427557355778,
+    "label": "right",
+    "regions": {
+     "BROOKS": [
+      4,
+      4
+     ],
+     "PENINSULA": [
+      1,
+      1
+     ],
+     "HAWAII": [
+      6,
+      6
+     ],
+     "AZORES": [
+      6,
+      6
+     ],
+     "IRELAND": [
+      6,
+      6
+     ],
+     "ZAGROS": [
+      6,
+      6
+     ],
+     "ALBORZ": [
+      6,
+      6
+     ],
+     "KOLYMA": [
+      5,
+      5
+     ],
+     "VERKHOYANSK": [
+      6,
+      6
+     ],
+     "SAKHALIN": [
+      6,
+      6
+     ],
+     "SIKHOTE": [
+      6,
+      6
+     ],
+     "HONSHU": [
+      6,
+      6
+     ]
+    }
+   },
+   "utm": {
+    "n": 72,
+    "units": 72,
+    "right": 70,
+    "share_right": 0.9722222222222222,
+    "ci": [
+     0.9166666666666666,
+     1.0
+    ],
+    "median_r": 0.9742531038666087,
+    "gap": 0.7882627735569763,
+    "size": 0.9024334955073944,
+    "label": "right",
+    "regions": {
+     "BROOKS": [
+      5,
+      6
+     ],
+     "PENINSULA": [
+      6,
+      6
+     ],
+     "HAWAII": [
+      6,
+      6
+     ],
+     "AZORES": [
+      6,
+      6
+     ],
+     "IRELAND": [
+      5,
+      6
+     ],
+     "ZAGROS": [
+      6,
+      6
+     ],
+     "ALBORZ": [
+      6,
+      6
+     ],
+     "KOLYMA": [
+      6,
+      6
+     ],
+     "VERKHOYANSK": [
+      6,
+      6
+     ],
+     "SAKHALIN": [
+      6,
+      6
+     ],
+     "SIKHOTE": [
+      6,
+      6
+     ],
+     "HONSHU": [
+      6,
+      6
+     ]
+    }
+   },
+   "utm opposite": {
+    "n": 72,
+    "units": 40,
+    "right": 71,
+    "share_right": 0.9861111111111112,
+    "ci": [
+     0.9459459459459459,
+     1.0
+    ],
+    "median_r": 0.9732824442547603,
+    "gap": 0.7806666267362474,
+    "size": 0.908867717229522,
+    "label": "right",
+    "regions": {
+     "BROOKS": [
+      6,
+      6
+     ],
+     "PENINSULA": [
+      6,
+      6
+     ],
+     "HAWAII": [
+      6,
+      6
+     ],
+     "AZORES": [
+      6,
+      6
+     ],
+     "IRELAND": [
+      6,
+      6
+     ],
+     "ZAGROS": [
+      6,
+      6
+     ],
+     "ALBORZ": [
+      6,
+      6
+     ],
+     "KOLYMA": [
+      6,
+      6
+     ],
+     "VERKHOYANSK": [
+      5,
+      6
+     ],
+     "SAKHALIN": [
+      6,
+      6
+     ],
+     "SIKHOTE": [
+      6,
+      6
+     ],
+     "HONSHU": [
+      6,
+      6
+     ]
+    }
+   },
+   "as predicted": true
+  },
+  "U-Net ew": {
+   "above": {
+    "n": 72,
+    "units": 72,
+    "right": 0,
+    "share_right": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ],
+    "median_r": -0.9522075275103279,
+    "gap": 0.692927633288241,
+    "size": 0.902895084134497,
+    "label": "inverted",
+    "regions": {
+     "BROOKS": [
+      0,
+      6
+     ],
+     "PENINSULA": [
+      0,
+      6
+     ],
+     "HAWAII": [
+      0,
+      6
+     ],
+     "AZORES": [
+      0,
+      6
+     ],
+     "IRELAND": [
+      0,
+      6
+     ],
+     "ZAGROS": [
+      0,
+      6
+     ],
+     "ALBORZ": [
+      0,
+      6
+     ],
+     "KOLYMA": [
+      0,
+      6
+     ],
+     "VERKHOYANSK": [
+      0,
+      6
+     ],
+     "SAKHALIN": [
+      0,
+      6
+     ],
+     "SIKHOTE": [
+      0,
+      6
+     ],
+     "HONSHU": [
+      0,
+      6
+     ]
+    }
+   },
+   "opposite": {
+    "n": 64,
+    "units": 35,
+    "right": 64,
+    "share_right": 1.0,
+    "ci": [
+     1.0,
+     1.0
+    ],
+    "median_r": 0.9317057758999052,
+    "gap": 0.6644739654854139,
+    "size": 0.8825790284047763,
+    "label": "right",
+    "regions": {
+     "BROOKS": [
+      4,
+      4
+     ],
+     "PENINSULA": [
+      1,
+      1
+     ],
+     "HAWAII": [
+      6,
+      6
+     ],
+     "AZORES": [
+      6,
+      6
+     ],
+     "IRELAND": [
+      6,
+      6
+     ],
+     "ZAGROS": [
+      6,
+      6
+     ],
+     "ALBORZ": [
+      6,
+      6
+     ],
+     "KOLYMA": [
+      5,
+      5
+     ],
+     "VERKHOYANSK": [
+      6,
+      6
+     ],
+     "SAKHALIN": [
+      6,
+      6
+     ],
+     "SIKHOTE": [
+      6,
+      6
+     ],
+     "HONSHU": [
+      6,
+      6
+     ]
+    }
+   },
+   "utm": {
+    "n": 72,
+    "units": 72,
+    "right": 72,
+    "share_right": 1.0,
+    "ci": [
+     1.0,
+     1.0
+    ],
+    "median_r": 0.9537252226341704,
+    "gap": 0.7934953584698443,
+    "size": 0.9420551472821974,
+    "label": "right",
+    "regions": {
+     "BROOKS": [
+      6,
+      6
+     ],
+     "PENINSULA": [
+      6,
+      6
+     ],
+     "HAWAII": [
+      6,
+      6
+     ],
+     "AZORES": [
+      6,
+      6
+     ],
+     "IRELAND": [
+      6,
+      6
+     ],
+     "ZAGROS": [
+      6,
+      6
+     ],
+     "ALBORZ": [
+      6,
+      6
+     ],
+     "KOLYMA": [
+      6,
+      6
+     ],
+     "VERKHOYANSK": [
+      6,
+      6
+     ],
+     "SAKHALIN": [
+      6,
+      6
+     ],
+     "SIKHOTE": [
+      6,
+      6
+     ],
+     "HONSHU": [
+      6,
+      6
+     ]
+    }
+   },
+   "utm opposite": {
+    "n": 72,
+    "units": 40,
+    "right": 72,
+    "share_right": 1.0,
+    "ci": [
+     1.0,
+     1.0
+    ],
+    "median_r": 0.9619918546845838,
+    "gap": 0.7866482474035437,
+    "size": 0.926899313159689,
+    "label": "right",
+    "regions": {
+     "BROOKS": [
+      6,
+      6
+     ],
+     "PENINSULA": [
+      6,
+      6
+     ],
+     "HAWAII": [
+      6,
+      6
+     ],
+     "AZORES": [
+      6,
+      6
+     ],
+     "IRELAND": [
+      6,
+      6
+     ],
+     "ZAGROS": [
+      6,
+      6
+     ],
+     "ALBORZ": [
+      6,
+      6
+     ],
+     "KOLYMA": [
+      6,
+      6
+     ],
+     "VERKHOYANSK": [
+      6,
+      6
+     ],
+     "SAKHALIN": [
+      6,
+      6
+     ],
+     "SIKHOTE": [
+      6,
+      6
+     ],
+     "HONSHU": [
+      6,
+      6
+     ]
+    }
+   },
+   "as predicted": true
+  },
+  "U-Net half8": {
+   "above": {
+    "n": 72,
+    "units": 72,
+    "right": 0,
+    "share_right": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ],
+    "median_r": -0.9570444863551666,
+    "gap": 0.7103720646023031,
+    "size": 0.9426263877010762,
+    "label": "inverted",
+    "regions": {
+     "BROOKS": [
+      0,
+      6
+     ],
+     "PENINSULA": [
+      0,
+      6
+     ],
+     "HAWAII": [
+      0,
+      6
+     ],
+     "AZORES": [
+      0,
+      6
+     ],
+     "IRELAND": [
+      0,
+      6
+     ],
+     "ZAGROS": [
+      0,
+      6
+     ],
+     "ALBORZ": [
+      0,
+      6
+     ],
+     "KOLYMA": [
+      0,
+      6
+     ],
+     "VERKHOYANSK": [
+      0,
+      6
+     ],
+     "SAKHALIN": [
+      0,
+      6
+     ],
+     "SIKHOTE": [
+      0,
+      6
+     ],
+     "HONSHU": [
+      0,
+      6
+     ]
+    }
+   },
+   "opposite": {
+    "n": 64,
+    "units": 35,
+    "right": 64,
+    "share_right": 1.0,
+    "ci": [
+     1.0,
+     1.0
+    ],
+    "median_r": 0.9658984947103448,
+    "gap": 0.7019313519818627,
+    "size": 0.9601524466846337,
+    "label": "right",
+    "regions": {
+     "BROOKS": [
+      4,
+      4
+     ],
+     "PENINSULA": [
+      1,
+      1
+     ],
+     "HAWAII": [
+      6,
+      6
+     ],
+     "AZORES": [
+      6,
+      6
+     ],
+     "IRELAND": [
+      6,
+      6
+     ],
+     "ZAGROS": [
+      6,
+      6
+     ],
+     "ALBORZ": [
+      6,
+      6
+     ],
+     "KOLYMA": [
+      5,
+      5
+     ],
+     "VERKHOYANSK": [
+      6,
+      6
+     ],
+     "SAKHALIN": [
+      6,
+      6
+     ],
+     "SIKHOTE": [
+      6,
+      6
+     ],
+     "HONSHU": [
+      6,
+      6
+     ]
+    }
+   },
+   "utm": {
+    "n": 72,
+    "units": 72,
+    "right": 71,
+    "share_right": 0.9861111111111112,
+    "ci": [
+     0.9444444444444444,
+     1.0
+    ],
+    "median_r": 0.9542412452123208,
+    "gap": 0.776887565118751,
+    "size": 0.9454472262339425,
+    "label": "right",
+    "regions": {
+     "BROOKS": [
+      6,
+      6
+     ],
+     "PENINSULA": [
+      6,
+      6
+     ],
+     "HAWAII": [
+      6,
+      6
+     ],
+     "AZORES": [
+      6,
+      6
+     ],
+     "IRELAND": [
+      5,
+      6
+     ],
+     "ZAGROS": [
+      6,
+      6
+     ],
+     "ALBORZ": [
+      6,
+      6
+     ],
+     "KOLYMA": [
+      6,
+      6
+     ],
+     "VERKHOYANSK": [
+      6,
+      6
+     ],
+     "SAKHALIN": [
+      6,
+      6
+     ],
+     "SIKHOTE": [
+      6,
+      6
+     ],
+     "HONSHU": [
+      6,
+      6
+     ]
+    }
+   },
+   "utm opposite": {
+    "n": 72,
+    "units": 40,
+    "right": 72,
+    "share_right": 1.0,
+    "ci": [
+     1.0,
+     1.0
+    ],
+    "median_r": 0.9552607635605168,
+    "gap": 0.7698593943079998,
+    "size": 0.9262119504321771,
+    "label": "right",
+    "regions": {
+     "BROOKS": [
+      6,
+      6
+     ],
+     "PENINSULA": [
+      6,
+      6
+     ],
+     "HAWAII": [
+      6,
+      6
+     ],
+     "AZORES": [
+      6,
+      6
+     ],
+     "IRELAND": [
+      6,
+      6
+     ],
+     "ZAGROS": [
+      6,
+      6
+     ],
+     "ALBORZ": [
+      6,
+      6
+     ],
+     "KOLYMA": [
+      6,
+      6
+     ],
+     "VERKHOYANSK": [
+      6,
+      6
+     ],
+     "SAKHALIN": [
+      6,
+      6
+     ],
+     "SIKHOTE": [
+      6,
+      6
+     ],
+     "HONSHU": [
+      6,
+      6
+     ]
+    }
+   },
+   "as predicted": true
+  },
+  "U-Net ns": {
+   "above": {
+    "n": 72,
+    "units": 72,
+    "right": 72,
+    "share_right": 1.0,
+    "ci": [
+     1.0,
+     1.0
+    ],
+    "median_r": 0.9656975445125708,
+    "gap": 0.7235836304274809,
+    "size": 0.9171073297882983,
+    "label": "right",
+    "regions": {
+     "BROOKS": [
+      6,
+      6
+     ],
+     "PENINSULA": [
+      6,
+      6
+     ],
+     "HAWAII": [
+      6,
+      6
+     ],
+     "AZORES": [
+      6,
+      6
+     ],
+     "IRELAND": [
+      6,
+      6
+     ],
+     "ZAGROS": [
+      6,
+      6
+     ],
+     "ALBORZ": [
+      6,
+      6
+     ],
+     "KOLYMA": [
+      6,
+      6
+     ],
+     "VERKHOYANSK": [
+      6,
+      6
+     ],
+     "SAKHALIN": [
+      6,
+      6
+     ],
+     "SIKHOTE": [
+      6,
+      6
+     ],
+     "HONSHU": [
+      6,
+      6
+     ]
+    }
+   },
+   "opposite": {
+    "n": 64,
+    "units": 35,
+    "right": 0,
+    "share_right": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ],
+    "median_r": -0.9141994862511167,
+    "gap": 0.6677280438587099,
+    "size": 0.8535440312941562,
+    "label": "inverted",
+    "regions": {
+     "BROOKS": [
+      0,
+      4
+     ],
+     "PENINSULA": [
+      0,
+      1
+     ],
+     "HAWAII": [
+      0,
+      6
+     ],
+     "AZORES": [
+      0,
+      6
+     ],
+     "IRELAND": [
+      0,
+      6
+     ],
+     "ZAGROS": [
+      0,
+      6
+     ],
+     "ALBORZ": [
+      0,
+      6
+     ],
+     "KOLYMA": [
+      0,
+      5
+     ],
+     "VERKHOYANSK": [
+      0,
+      6
+     ],
+     "SAKHALIN": [
+      0,
+      6
+     ],
+     "SIKHOTE": [
+      0,
+      6
+     ],
+     "HONSHU": [
+      0,
+      6
+     ]
+    }
+   },
+   "utm": {
+    "n": 72,
+    "units": 72,
+    "right": 7,
+    "share_right": 0.09722222222222222,
+    "ci": [
+     0.027777777777777776,
+     0.18055555555555555
+    ],
+    "median_r": -0.9386840285707192,
+    "gap": 0.7681493854322861,
+    "size": 0.8246509258282564,
+    "label": "inverted",
+    "regions": {
+     "BROOKS": [
+      0,
+      6
+     ],
+     "PENINSULA": [
+      1,
+      6
+     ],
+     "HAWAII": [
+      2,
+      6
+     ],
+     "AZORES": [
+      1,
+      6
+     ],
+     "IRELAND": [
+      1,
+      6
+     ],
+     "ZAGROS": [
+      1,
+      6
+     ],
+     "ALBORZ": [
+      0,
+      6
+     ],
+     "KOLYMA": [
+      0,
+      6
+     ],
+     "VERKHOYANSK": [
+      0,
+      6
+     ],
+     "SAKHALIN": [
+      0,
+      6
+     ],
+     "SIKHOTE": [
+      0,
+      6
+     ],
+     "HONSHU": [
+      1,
+      6
+     ]
+    }
+   },
+   "utm opposite": {
+    "n": 72,
+    "units": 40,
+    "right": 7,
+    "share_right": 0.09722222222222222,
+    "ci": [
+     0.028169014084507043,
+     0.17391304347826086
+    ],
+    "median_r": -0.9146307370283921,
+    "gap": 0.7304851193679025,
+    "size": 0.7999031290846355,
+    "label": "inverted",
+    "regions": {
+     "BROOKS": [
+      0,
+      6
+     ],
+     "PENINSULA": [
+      1,
+      6
+     ],
+     "HAWAII": [
+      1,
+      6
+     ],
+     "AZORES": [
+      1,
+      6
+     ],
+     "IRELAND": [
+      1,
+      6
+     ],
+     "ZAGROS": [
+      0,
+      6
+     ],
+     "ALBORZ": [
+      0,
+      6
+     ],
+     "KOLYMA": [
+      0,
+      6
+     ],
+     "VERKHOYANSK": [
+      0,
+      6
+     ],
+     "SAKHALIN": [
+      1,
+      6
+     ],
+     "SIKHOTE": [
+      0,
+      6
+     ],
+     "HONSHU": [
+      2,
+      6
+     ]
+    }
+   },
+   "as predicted": true
+  },
+  "U-Net all8": {
+   "above": {
+    "n": 72,
+    "units": 72,
+    "right": 57,
+    "share_right": 0.7916666666666666,
+    "ci": [
+     0.6805555555555556,
+     0.8888888888888888
+    ],
+    "median_r": 0.2668133349814533,
+    "gap": 0.09425323681621411,
+    "size": 0.30946131082449035,
+    "label": "no relief found",
+    "regions": {
+     "BROOKS": [
+      3,
+      6
+     ],
+     "PENINSULA": [
+      5,
+      6
+     ],
+     "HAWAII": [
+      3,
+      6
+     ],
+     "AZORES": [
+      6,
+      6
+     ],
+     "IRELAND": [
+      6,
+      6
+     ],
+     "ZAGROS": [
+      4,
+      6
+     ],
+     "ALBORZ": [
+      4,
+      6
+     ],
+     "KOLYMA": [
+      5,
+      6
+     ],
+     "VERKHOYANSK": [
+      5,
+      6
+     ],
+     "SAKHALIN": [
+      5,
+      6
+     ],
+     "SIKHOTE": [
+      5,
+      6
+     ],
+     "HONSHU": [
+      6,
+      6
+     ]
+    }
+   },
+   "opposite": {
+    "n": 64,
+    "units": 35,
+    "right": 51,
+    "share_right": 0.796875,
+    "ci": [
+     0.6718720848880597,
+     0.90625
+    ],
+    "median_r": 0.27528489576702586,
+    "gap": 0.09497208320642414,
+    "size": 0.32273156472606085,
+    "label": "no relief found",
+    "regions": {
+     "BROOKS": [
+      1,
+      4
+     ],
+     "PENINSULA": [
+      0,
+      1
+     ],
+     "HAWAII": [
+      3,
+      6
+     ],
+     "AZORES": [
+      5,
+      6
+     ],
+     "IRELAND": [
+      6,
+      6
+     ],
+     "ZAGROS": [
+      5,
+      6
+     ],
+     "ALBORZ": [
+      5,
+      6
+     ],
+     "KOLYMA": [
+      5,
+      5
+     ],
+     "VERKHOYANSK": [
+      5,
+      6
+     ],
+     "SAKHALIN": [
+      5,
+      6
+     ],
+     "SIKHOTE": [
+      5,
+      6
+     ],
+     "HONSHU": [
+      6,
+      6
+     ]
+    }
+   },
+   "utm": {
+    "n": 72,
+    "units": 72,
+    "right": 61,
+    "share_right": 0.8472222222222222,
+    "ci": [
+     0.75,
+     0.9305555555555556
+    ],
+    "median_r": 0.36476782170197264,
+    "gap": 0.1991297460520005,
+    "size": 0.3182706182674384,
+    "label": "right",
+    "regions": {
+     "BROOKS": [
+      5,
+      6
+     ],
+     "PENINSULA": [
+      5,
+      6
+     ],
+     "HAWAII": [
+      4,
+      6
+     ],
+     "AZORES": [
+      6,
+      6
+     ],
+     "IRELAND": [
+      6,
+      6
+     ],
+     "ZAGROS": [
+      4,
+      6
+     ],
+     "ALBORZ": [
+      4,
+      6
+     ],
+     "KOLYMA": [
+      5,
+      6
+     ],
+     "VERKHOYANSK": [
+      6,
+      6
+     ],
+     "SAKHALIN": [
+      5,
+      6
+     ],
+     "SIKHOTE": [
+      5,
+      6
+     ],
+     "HONSHU": [
+      6,
+      6
+     ]
+    }
+   },
+   "utm opposite": {
+    "n": 72,
+    "units": 40,
+    "right": 55,
+    "share_right": 0.7638888888888888,
+    "ci": [
+     0.6567164179104478,
+     0.863013698630137
+    ],
+    "median_r": 0.31956131396815846,
+    "gap": 0.09135673541574463,
+    "size": 0.3236037234763519,
+    "label": "no relief found",
+    "regions": {
+     "BROOKS": [
+      3,
+      6
+     ],
+     "PENINSULA": [
+      3,
+      6
+     ],
+     "HAWAII": [
+      4,
+      6
+     ],
+     "AZORES": [
+      4,
+      6
+     ],
+     "IRELAND": [
+      5,
+      6
+     ],
+     "ZAGROS": [
+      5,
+      6
+     ],
+     "ALBORZ": [
+      5,
+      6
+     ],
+     "KOLYMA": [
+      5,
+      6
+     ],
+     "VERKHOYANSK": [
+      6,
+      6
+     ],
+     "SAKHALIN": [
+      5,
+      6
+     ],
+     "SIKHOTE": [
+      4,
+      6
+     ],
+     "HONSHU": [
+      6,
+      6
+     ]
+    }
+   },
+   "as predicted": false
+  },
+  "U-Net all8 4x": {
+   "above": {
+    "n": 72,
+    "units": 72,
+    "right": 65,
+    "share_right": 0.9027777777777778,
+    "ci": [
+     0.8194444444444444,
+     0.9722222222222222
+    ],
+    "median_r": 0.8333957908216376,
+    "gap": 0.5981295814462604,
+    "size": 0.7328434248847067,
+    "label": "right",
+    "regions": {
+     "BROOKS": [
+      4,
+      6
+     ],
+     "PENINSULA": [
+      6,
+      6
+     ],
+     "HAWAII": [
+      6,
+      6
+     ],
+     "AZORES": [
+      5,
+      6
+     ],
+     "IRELAND": [
+      6,
+      6
+     ],
+     "ZAGROS": [
+      4,
+      6
+     ],
+     "ALBORZ": [
+      6,
+      6
+     ],
+     "KOLYMA": [
+      5,
+      6
+     ],
+     "VERKHOYANSK": [
+      5,
+      6
+     ],
+     "SAKHALIN": [
+      6,
+      6
+     ],
+     "SIKHOTE": [
+      6,
+      6
+     ],
+     "HONSHU": [
+      6,
+      6
+     ]
+    }
+   },
+   "opposite": {
+    "n": 64,
+    "units": 35,
+    "right": 55,
+    "share_right": 0.859375,
+    "ci": [
+     0.746031746031746,
+     0.953125
+    ],
+    "median_r": 0.7568796621979428,
+    "gap": 0.542010688705836,
+    "size": 0.7029583409592204,
+    "label": "right",
+    "regions": {
+     "BROOKS": [
+      3,
+      4
+     ],
+     "PENINSULA": [
+      0,
+      1
+     ],
+     "HAWAII": [
+      5,
+      6
+     ],
+     "AZORES": [
+      4,
+      6
+     ],
+     "IRELAND": [
+      6,
+      6
+     ],
+     "ZAGROS": [
+      5,
+      6
+     ],
+     "ALBORZ": [
+      6,
+      6
+     ],
+     "KOLYMA": [
+      4,
+      5
+     ],
+     "VERKHOYANSK": [
+      5,
+      6
+     ],
+     "SAKHALIN": [
+      6,
+      6
+     ],
+     "SIKHOTE": [
+      5,
+      6
+     ],
+     "HONSHU": [
+      6,
+      6
+     ]
+    }
+   },
+   "utm": {
+    "n": 72,
+    "units": 72,
+    "right": 66,
+    "share_right": 0.9166666666666666,
+    "ci": [
+     0.8333333333333334,
+     0.9861111111111112
+    ],
+    "median_r": 0.8738425430860819,
+    "gap": 0.7069072227284157,
+    "size": 0.7986658839998788,
+    "label": "right",
+    "regions": {
+     "BROOKS": [
+      5,
+      6
+     ],
+     "PENINSULA": [
+      6,
+      6
+     ],
+     "HAWAII": [
+      6,
+      6
+     ],
+     "AZORES": [
+      5,
+      6
+     ],
+     "IRELAND": [
+      6,
+      6
+     ],
+     "ZAGROS": [
+      4,
+      6
+     ],
+     "ALBORZ": [
+      6,
+      6
+     ],
+     "KOLYMA": [
+      5,
+      6
+     ],
+     "VERKHOYANSK": [
+      5,
+      6
+     ],
+     "SAKHALIN": [
+      6,
+      6
+     ],
+     "SIKHOTE": [
+      6,
+      6
+     ],
+     "HONSHU": [
+      6,
+      6
+     ]
+    }
+   },
+   "utm opposite": {
+    "n": 72,
+    "units": 40,
+    "right": 64,
+    "share_right": 0.8888888888888888,
+    "ci": [
+     0.80552398989899,
+     0.96
+    ],
+    "median_r": 0.8494369316754949,
+    "gap": 0.6478189102538412,
+    "size": 0.8134527321811064,
+    "label": "right",
+    "regions": {
+     "BROOKS": [
+      5,
+      6
+     ],
+     "PENINSULA": [
+      5,
+      6
+     ],
+     "HAWAII": [
+      5,
+      6
+     ],
+     "AZORES": [
+      4,
+      6
+     ],
+     "IRELAND": [
+      6,
+      6
+     ],
+     "ZAGROS": [
+      6,
+      6
+     ],
+     "ALBORZ": [
+      6,
+      6
+     ],
+     "KOLYMA": [
+      5,
+      6
+     ],
+     "VERKHOYANSK": [
+      5,
+      6
+     ],
+     "SAKHALIN": [
+      6,
+      6
+     ],
+     "SIKHOTE": [
+      5,
+      6
+     ],
+     "HONSHU": [
+      6,
+      6
+     ]
+    }
+   },
+   "as predicted": true
+  },
+  "U-Net as direction": {
+   "above": {
+    "n": 72,
+    "units": 72,
+    "right": 72,
+    "share_right": 1.0,
+    "ci": [
+     1.0,
+     1.0
+    ],
+    "median_r": 0.9153547359286638,
+    "gap": 0.660879435555107,
+    "size": 0.7954535124648222,
+    "label": "right",
+    "regions": {
+     "BROOKS": [
+      6,
+      6
+     ],
+     "PENINSULA": [
+      6,
+      6
+     ],
+     "HAWAII": [
+      6,
+      6
+     ],
+     "AZORES": [
+      6,
+      6
+     ],
+     "IRELAND": [
+      6,
+      6
+     ],
+     "ZAGROS": [
+      6,
+      6
+     ],
+     "ALBORZ": [
+      6,
+      6
+     ],
+     "KOLYMA": [
+      6,
+      6
+     ],
+     "VERKHOYANSK": [
+      6,
+      6
+     ],
+     "SAKHALIN": [
+      6,
+      6
+     ],
+     "SIKHOTE": [
+      6,
+      6
+     ],
+     "HONSHU": [
+      6,
+      6
+     ]
+    }
+   },
+   "opposite": {
+    "n": 64,
+    "units": 35,
+    "right": 64,
+    "share_right": 1.0,
+    "ci": [
+     1.0,
+     1.0
+    ],
+    "median_r": 0.9174179279272471,
+    "gap": 0.6889943332077008,
+    "size": 0.8023821307440251,
+    "label": "right",
+    "regions": {
+     "BROOKS": [
+      4,
+      4
+     ],
+     "PENINSULA": [
+      1,
+      1
+     ],
+     "HAWAII": [
+      6,
+      6
+     ],
+     "AZORES": [
+      6,
+      6
+     ],
+     "IRELAND": [
+      6,
+      6
+     ],
+     "ZAGROS": [
+      6,
+      6
+     ],
+     "ALBORZ": [
+      6,
+      6
+     ],
+     "KOLYMA": [
+      5,
+      5
+     ],
+     "VERKHOYANSK": [
+      6,
+      6
+     ],
+     "SAKHALIN": [
+      6,
+      6
+     ],
+     "SIKHOTE": [
+      6,
+      6
+     ],
+     "HONSHU": [
+      6,
+      6
+     ]
+    }
+   },
+   "utm": {
+    "n": 72,
+    "units": 72,
+    "right": 72,
+    "share_right": 1.0,
+    "ci": [
+     1.0,
+     1.0
+    ],
+    "median_r": 0.9774357203543057,
+    "gap": 0.790129059045733,
+    "size": 0.9662800631631481,
+    "label": "right",
+    "regions": {
+     "BROOKS": [
+      6,
+      6
+     ],
+     "PENINSULA": [
+      6,
+      6
+     ],
+     "HAWAII": [
+      6,
+      6
+     ],
+     "AZORES": [
+      6,
+      6
+     ],
+     "IRELAND": [
+      6,
+      6
+     ],
+     "ZAGROS": [
+      6,
+      6
+     ],
+     "ALBORZ": [
+      6,
+      6
+     ],
+     "KOLYMA": [
+      6,
+      6
+     ],
+     "VERKHOYANSK": [
+      6,
+      6
+     ],
+     "SAKHALIN": [
+      6,
+      6
+     ],
+     "SIKHOTE": [
+      6,
+      6
+     ],
+     "HONSHU": [
+      6,
+      6
+     ]
+    }
+   },
+   "utm opposite": {
+    "n": 72,
+    "units": 40,
+    "right": 72,
+    "share_right": 1.0,
+    "ci": [
+     1.0,
+     1.0
+    ],
+    "median_r": 0.9760512448726406,
+    "gap": 0.7652570726094611,
+    "size": 0.9632297881508151,
+    "label": "right",
+    "regions": {
+     "BROOKS": [
+      6,
+      6
+     ],
+     "PENINSULA": [
+      6,
+      6
+     ],
+     "HAWAII": [
+      6,
+      6
+     ],
+     "AZORES": [
+      6,
+      6
+     ],
+     "IRELAND": [
+      6,
+      6
+     ],
+     "ZAGROS": [
+      6,
+      6
+     ],
+     "ALBORZ": [
+      6,
+      6
+     ],
+     "KOLYMA": [
+      6,
+      6
+     ],
+     "VERKHOYANSK": [
+      6,
+      6
+     ],
+     "SAKHALIN": [
+      6,
+      6
+     ],
+     "SIKHOTE": [
+      6,
+      6
+     ],
+     "HONSHU": [
+      6,
+      6
+     ]
+    }
+   },
+   "as predicted": true
+  },
+  "U-Net all8 direction": {
+   "above": {
+    "n": 72,
+    "units": 72,
+    "right": 72,
+    "share_right": 1.0,
+    "ci": [
+     1.0,
+     1.0
+    ],
+    "median_r": 0.9755854548763936,
+    "gap": 0.7299985072459373,
+    "size": 0.9432908263409268,
+    "label": "right",
+    "regions": {
+     "BROOKS": [
+      6,
+      6
+     ],
+     "PENINSULA": [
+      6,
+      6
+     ],
+     "HAWAII": [
+      6,
+      6
+     ],
+     "AZORES": [
+      6,
+      6
+     ],
+     "IRELAND": [
+      6,
+      6
+     ],
+     "ZAGROS": [
+      6,
+      6
+     ],
+     "ALBORZ": [
+      6,
+      6
+     ],
+     "KOLYMA": [
+      6,
+      6
+     ],
+     "VERKHOYANSK": [
+      6,
+      6
+     ],
+     "SAKHALIN": [
+      6,
+      6
+     ],
+     "SIKHOTE": [
+      6,
+      6
+     ],
+     "HONSHU": [
+      6,
+      6
+     ]
+    }
+   },
+   "opposite": {
+    "n": 64,
+    "units": 35,
+    "right": 64,
+    "share_right": 1.0,
+    "ci": [
+     1.0,
+     1.0
+    ],
+    "median_r": 0.9615611911514064,
+    "gap": 0.7308970144967311,
+    "size": 0.9090708855369714,
+    "label": "right",
+    "regions": {
+     "BROOKS": [
+      4,
+      4
+     ],
+     "PENINSULA": [
+      1,
+      1
+     ],
+     "HAWAII": [
+      6,
+      6
+     ],
+     "AZORES": [
+      6,
+      6
+     ],
+     "IRELAND": [
+      6,
+      6
+     ],
+     "ZAGROS": [
+      6,
+      6
+     ],
+     "ALBORZ": [
+      6,
+      6
+     ],
+     "KOLYMA": [
+      5,
+      5
+     ],
+     "VERKHOYANSK": [
+      6,
+      6
+     ],
+     "SAKHALIN": [
+      6,
+      6
+     ],
+     "SIKHOTE": [
+      6,
+      6
+     ],
+     "HONSHU": [
+      6,
+      6
+     ]
+    }
+   },
+   "utm": {
+    "n": 72,
+    "units": 72,
+    "right": 72,
+    "share_right": 1.0,
+    "ci": [
+     1.0,
+     1.0
+    ],
+    "median_r": 0.9779047098044504,
+    "gap": 0.8010665646503254,
+    "size": 0.9619020657728884,
+    "label": "right",
+    "regions": {
+     "BROOKS": [
+      6,
+      6
+     ],
+     "PENINSULA": [
+      6,
+      6
+     ],
+     "HAWAII": [
+      6,
+      6
+     ],
+     "AZORES": [
+      6,
+      6
+     ],
+     "IRELAND": [
+      6,
+      6
+     ],
+     "ZAGROS": [
+      6,
+      6
+     ],
+     "ALBORZ": [
+      6,
+      6
+     ],
+     "KOLYMA": [
+      6,
+      6
+     ],
+     "VERKHOYANSK": [
+      6,
+      6
+     ],
+     "SAKHALIN": [
+      6,
+      6
+     ],
+     "SIKHOTE": [
+      6,
+      6
+     ],
+     "HONSHU": [
+      6,
+      6
+     ]
+    }
+   },
+   "utm opposite": {
+    "n": 72,
+    "units": 40,
+    "right": 72,
+    "share_right": 1.0,
+    "ci": [
+     1.0,
+     1.0
+    ],
+    "median_r": 0.9789890161356067,
+    "gap": 0.7889879594722031,
+    "size": 0.9534484426084173,
+    "label": "right",
+    "regions": {
+     "BROOKS": [
+      6,
+      6
+     ],
+     "PENINSULA": [
+      6,
+      6
+     ],
+     "HAWAII": [
+      6,
+      6
+     ],
+     "AZORES": [
+      6,
+      6
+     ],
+     "IRELAND": [
+      6,
+      6
+     ],
+     "ZAGROS": [
+      6,
+      6
+     ],
+     "ALBORZ": [
+      6,
+      6
+     ],
+     "KOLYMA": [
+      6,
+      6
+     ],
+     "VERKHOYANSK": [
+      6,
+      6
+     ],
+     "SAKHALIN": [
+      6,
+      6
+     ],
+     "SIKHOTE": [
+      6,
+      6
+     ],
+     "HONSHU": [
+      6,
+      6
+     ]
+    }
+   },
+   "as predicted": true
+  },
+  "Copernicus-FM as": {
+   "above": {
+    "n": 72,
+    "units": 72,
+    "right": 0,
+    "share_right": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ],
+    "median_r": -0.9206630128614406,
+    "gap": 0.6967812878483202,
+    "size": 0.881241180150797,
+    "label": "inverted",
+    "regions": {
+     "BROOKS": [
+      0,
+      6
+     ],
+     "PENINSULA": [
+      0,
+      6
+     ],
+     "HAWAII": [
+      0,
+      6
+     ],
+     "AZORES": [
+      0,
+      6
+     ],
+     "IRELAND": [
+      0,
+      6
+     ],
+     "ZAGROS": [
+      0,
+      6
+     ],
+     "ALBORZ": [
+      0,
+      6
+     ],
+     "KOLYMA": [
+      0,
+      6
+     ],
+     "VERKHOYANSK": [
+      0,
+      6
+     ],
+     "SAKHALIN": [
+      0,
+      6
+     ],
+     "SIKHOTE": [
+      0,
+      6
+     ],
+     "HONSHU": [
+      0,
+      6
+     ]
+    }
+   },
+   "opposite": {
+    "n": 64,
+    "units": 35,
+    "right": 64,
+    "share_right": 1.0,
+    "ci": [
+     1.0,
+     1.0
+    ],
+    "median_r": 0.9037728916795503,
+    "gap": 0.6609582140313921,
+    "size": 0.8386899661388061,
+    "label": "right",
+    "regions": {
+     "BROOKS": [
+      4,
+      4
+     ],
+     "PENINSULA": [
+      1,
+      1
+     ],
+     "HAWAII": [
+      6,
+      6
+     ],
+     "AZORES": [
+      6,
+      6
+     ],
+     "IRELAND": [
+      6,
+      6
+     ],
+     "ZAGROS": [
+      6,
+      6
+     ],
+     "ALBORZ": [
+      6,
+      6
+     ],
+     "KOLYMA": [
+      5,
+      5
+     ],
+     "VERKHOYANSK": [
+      6,
+      6
+     ],
+     "SAKHALIN": [
+      6,
+      6
+     ],
+     "SIKHOTE": [
+      6,
+      6
+     ],
+     "HONSHU": [
+      6,
+      6
+     ]
+    }
+   },
+   "utm": {
+    "n": 72,
+    "units": 72,
+    "right": 72,
+    "share_right": 1.0,
+    "ci": [
+     1.0,
+     1.0
+    ],
+    "median_r": 0.9538001881155885,
+    "gap": 0.7851271316739032,
+    "size": 0.9216272022456523,
+    "label": "right",
+    "regions": {
+     "BROOKS": [
+      6,
+      6
+     ],
+     "PENINSULA": [
+      6,
+      6
+     ],
+     "HAWAII": [
+      6,
+      6
+     ],
+     "AZORES": [
+      6,
+      6
+     ],
+     "IRELAND": [
+      6,
+      6
+     ],
+     "ZAGROS": [
+      6,
+      6
+     ],
+     "ALBORZ": [
+      6,
+      6
+     ],
+     "KOLYMA": [
+      6,
+      6
+     ],
+     "VERKHOYANSK": [
+      6,
+      6
+     ],
+     "SAKHALIN": [
+      6,
+      6
+     ],
+     "SIKHOTE": [
+      6,
+      6
+     ],
+     "HONSHU": [
+      6,
+      6
+     ]
+    }
+   },
+   "utm opposite": {
+    "n": 72,
+    "units": 40,
+    "right": 72,
+    "share_right": 1.0,
+    "ci": [
+     1.0,
+     1.0
+    ],
+    "median_r": 0.9506735107879756,
+    "gap": 0.787388338230981,
+    "size": 0.909757943651679,
+    "label": "right",
+    "regions": {
+     "BROOKS": [
+      6,
+      6
+     ],
+     "PENINSULA": [
+      6,
+      6
+     ],
+     "HAWAII": [
+      6,
+      6
+     ],
+     "AZORES": [
+      6,
+      6
+     ],
+     "IRELAND": [
+      6,
+      6
+     ],
+     "ZAGROS": [
+      6,
+      6
+     ],
+     "ALBORZ": [
+      6,
+      6
+     ],
+     "KOLYMA": [
+      6,
+      6
+     ],
+     "VERKHOYANSK": [
+      6,
+      6
+     ],
+     "SAKHALIN": [
+      6,
+      6
+     ],
+     "SIKHOTE": [
+      6,
+      6
+     ],
+     "HONSHU": [
+      6,
+      6
+     ]
+    }
+   },
+   "as predicted": true
+  },
+  "Copernicus-FM all8": {
+   "above": {
+    "n": 72,
+    "units": 72,
+    "right": 61,
+    "share_right": 0.8472222222222222,
+    "ci": [
+     0.75,
+     0.9305555555555556
+    ],
+    "median_r": 0.7347720249230903,
+    "gap": 0.5570766645175381,
+    "size": 0.6772183742378883,
+    "label": "right",
+    "regions": {
+     "BROOKS": [
+      6,
+      6
+     ],
+     "PENINSULA": [
+      6,
+      6
+     ],
+     "HAWAII": [
+      4,
+      6
+     ],
+     "AZORES": [
+      4,
+      6
+     ],
+     "IRELAND": [
+      6,
+      6
+     ],
+     "ZAGROS": [
+      4,
+      6
+     ],
+     "ALBORZ": [
+      5,
+      6
+     ],
+     "KOLYMA": [
+      5,
+      6
+     ],
+     "VERKHOYANSK": [
+      5,
+      6
+     ],
+     "SAKHALIN": [
+      6,
+      6
+     ],
+     "SIKHOTE": [
+      4,
+      6
+     ],
+     "HONSHU": [
+      6,
+      6
+     ]
+    }
+   },
+   "opposite": {
+    "n": 64,
+    "units": 35,
+    "right": 62,
+    "share_right": 0.96875,
+    "ci": [
+     0.9117647058823529,
+     1.0
+    ],
+    "median_r": 0.8557611291101128,
+    "gap": 0.6770063083110254,
+    "size": 0.759207663925618,
+    "label": "right",
+    "regions": {
+     "BROOKS": [
+      4,
+      4
+     ],
+     "PENINSULA": [
+      1,
+      1
+     ],
+     "HAWAII": [
+      5,
+      6
+     ],
+     "AZORES": [
+      5,
+      6
+     ],
+     "IRELAND": [
+      6,
+      6
+     ],
+     "ZAGROS": [
+      6,
+      6
+     ],
+     "ALBORZ": [
+      6,
+      6
+     ],
+     "KOLYMA": [
+      5,
+      5
+     ],
+     "VERKHOYANSK": [
+      6,
+      6
+     ],
+     "SAKHALIN": [
+      6,
+      6
+     ],
+     "SIKHOTE": [
+      6,
+      6
+     ],
+     "HONSHU": [
+      6,
+      6
+     ]
+    }
+   },
+   "utm": {
+    "n": 72,
+    "units": 72,
+    "right": 71,
+    "share_right": 0.9861111111111112,
+    "ci": [
+     0.9444444444444444,
+     1.0
+    ],
+    "median_r": 0.8830394198139901,
+    "gap": 0.7488141301580111,
+    "size": 0.7984460267948748,
+    "label": "right",
+    "regions": {
+     "BROOKS": [
+      6,
+      6
+     ],
+     "PENINSULA": [
+      6,
+      6
+     ],
+     "HAWAII": [
+      6,
+      6
+     ],
+     "AZORES": [
+      5,
+      6
+     ],
+     "IRELAND": [
+      6,
+      6
+     ],
+     "ZAGROS": [
+      6,
+      6
+     ],
+     "ALBORZ": [
+      6,
+      6
+     ],
+     "KOLYMA": [
+      6,
+      6
+     ],
+     "VERKHOYANSK": [
+      6,
+      6
+     ],
+     "SAKHALIN": [
+      6,
+      6
+     ],
+     "SIKHOTE": [
+      6,
+      6
+     ],
+     "HONSHU": [
+      6,
+      6
+     ]
+    }
+   },
+   "utm opposite": {
+    "n": 72,
+    "units": 40,
+    "right": 71,
+    "share_right": 0.9861111111111112,
+    "ci": [
+     0.9436619718309859,
+     1.0
+    ],
+    "median_r": 0.8754711557288274,
+    "gap": 0.7455646191344325,
+    "size": 0.7578924458560329,
+    "label": "right",
+    "regions": {
+     "BROOKS": [
+      6,
+      6
+     ],
+     "PENINSULA": [
+      5,
+      6
+     ],
+     "HAWAII": [
+      6,
+      6
+     ],
+     "AZORES": [
+      6,
+      6
+     ],
+     "IRELAND": [
+      6,
+      6
+     ],
+     "ZAGROS": [
+      6,
+      6
+     ],
+     "ALBORZ": [
+      6,
+      6
+     ],
+     "KOLYMA": [
+      6,
+      6
+     ],
+     "VERKHOYANSK": [
+      6,
+      6
+     ],
+     "SAKHALIN": [
+      6,
+      6
+     ],
+     "SIKHOTE": [
+      6,
+      6
+     ],
+     "HONSHU": [
+      6,
+      6
+     ]
+    }
+   },
+   "as predicted": true
+  },
+  "Copernicus-FM all8 direction": {
+   "above": {
+    "n": 72,
+    "units": 72,
+    "right": 72,
+    "share_right": 1.0,
+    "ci": [
+     1.0,
+     1.0
+    ],
+    "median_r": 0.945160683273721,
+    "gap": 0.7449523015020182,
+    "size": 0.9277744116635143,
+    "label": "right",
+    "regions": {
+     "BROOKS": [
+      6,
+      6
+     ],
+     "PENINSULA": [
+      6,
+      6
+     ],
+     "HAWAII": [
+      6,
+      6
+     ],
+     "AZORES": [
+      6,
+      6
+     ],
+     "IRELAND": [
+      6,
+      6
+     ],
+     "ZAGROS": [
+      6,
+      6
+     ],
+     "ALBORZ": [
+      6,
+      6
+     ],
+     "KOLYMA": [
+      6,
+      6
+     ],
+     "VERKHOYANSK": [
+      6,
+      6
+     ],
+     "SAKHALIN": [
+      6,
+      6
+     ],
+     "SIKHOTE": [
+      6,
+      6
+     ],
+     "HONSHU": [
+      6,
+      6
+     ]
+    }
+   },
+   "opposite": {
+    "n": 64,
+    "units": 35,
+    "right": 64,
+    "share_right": 1.0,
+    "ci": [
+     1.0,
+     1.0
+    ],
+    "median_r": 0.9432888341523329,
+    "gap": 0.7236324385799665,
+    "size": 0.9181145082568178,
+    "label": "right",
+    "regions": {
+     "BROOKS": [
+      4,
+      4
+     ],
+     "PENINSULA": [
+      1,
+      1
+     ],
+     "HAWAII": [
+      6,
+      6
+     ],
+     "AZORES": [
+      6,
+      6
+     ],
+     "IRELAND": [
+      6,
+      6
+     ],
+     "ZAGROS": [
+      6,
+      6
+     ],
+     "ALBORZ": [
+      6,
+      6
+     ],
+     "KOLYMA": [
+      5,
+      5
+     ],
+     "VERKHOYANSK": [
+      6,
+      6
+     ],
+     "SAKHALIN": [
+      6,
+      6
+     ],
+     "SIKHOTE": [
+      6,
+      6
+     ],
+     "HONSHU": [
+      6,
+      6
+     ]
+    }
+   },
+   "utm": {
+    "n": 72,
+    "units": 72,
+    "right": 72,
+    "share_right": 1.0,
+    "ci": [
+     1.0,
+     1.0
+    ],
+    "median_r": 0.9520060207817093,
+    "gap": 0.7774903274066753,
+    "size": 0.9394391584040325,
+    "label": "right",
+    "regions": {
+     "BROOKS": [
+      6,
+      6
+     ],
+     "PENINSULA": [
+      6,
+      6
+     ],
+     "HAWAII": [
+      6,
+      6
+     ],
+     "AZORES": [
+      6,
+      6
+     ],
+     "IRELAND": [
+      6,
+      6
+     ],
+     "ZAGROS": [
+      6,
+      6
+     ],
+     "ALBORZ": [
+      6,
+      6
+     ],
+     "KOLYMA": [
+      6,
+      6
+     ],
+     "VERKHOYANSK": [
+      6,
+      6
+     ],
+     "SAKHALIN": [
+      6,
+      6
+     ],
+     "SIKHOTE": [
+      6,
+      6
+     ],
+     "HONSHU": [
+      6,
+      6
+     ]
+    }
+   },
+   "utm opposite": {
+    "n": 72,
+    "units": 40,
+    "right": 72,
+    "share_right": 1.0,
+    "ci": [
+     1.0,
+     1.0
+    ],
+    "median_r": 0.9441605149237313,
+    "gap": 0.7825473482068905,
+    "size": 0.9235445461613307,
+    "label": "right",
+    "regions": {
+     "BROOKS": [
+      6,
+      6
+     ],
+     "PENINSULA": [
+      6,
+      6
+     ],
+     "HAWAII": [
+      6,
+      6
+     ],
+     "AZORES": [
+      6,
+      6
+     ],
+     "IRELAND": [
+      6,
+      6
+     ],
+     "ZAGROS": [
+      6,
+      6
+     ],
+     "ALBORZ": [
+      6,
+      6
+     ],
+     "KOLYMA": [
+      6,
+      6
+     ],
+     "VERKHOYANSK": [
+      6,
+      6
+     ],
+     "SAKHALIN": [
+      6,
+      6
+     ],
+     "SIKHOTE": [
+      6,
+      6
+     ],
+     "HONSHU": [
+      6,
+      6
+     ]
+    }
+   },
+   "as predicted": true
+  },
+  "SSL4EO-S12 as": {
+   "above": {
+    "n": 72,
+    "units": 72,
+    "right": 1,
+    "share_right": 0.013888888888888888,
+    "ci": [
+     0.0,
+     0.05555555555555555
+    ],
+    "median_r": -0.9439145655859629,
+    "gap": 0.7279092199906834,
+    "size": 0.9037585105125925,
+    "label": "inverted",
+    "regions": {
+     "BROOKS": [
+      0,
+      6
+     ],
+     "PENINSULA": [
+      0,
+      6
+     ],
+     "HAWAII": [
+      0,
+      6
+     ],
+     "AZORES": [
+      0,
+      6
+     ],
+     "IRELAND": [
+      1,
+      6
+     ],
+     "ZAGROS": [
+      0,
+      6
+     ],
+     "ALBORZ": [
+      0,
+      6
+     ],
+     "KOLYMA": [
+      0,
+      6
+     ],
+     "VERKHOYANSK": [
+      0,
+      6
+     ],
+     "SAKHALIN": [
+      0,
+      6
+     ],
+     "SIKHOTE": [
+      0,
+      6
+     ],
+     "HONSHU": [
+      0,
+      6
+     ]
+    }
+   },
+   "opposite": {
+    "n": 64,
+    "units": 35,
+    "right": 64,
+    "share_right": 1.0,
+    "ci": [
+     1.0,
+     1.0
+    ],
+    "median_r": 0.9133514632405126,
+    "gap": 0.7150822723202357,
+    "size": 0.9072561715187974,
+    "label": "right",
+    "regions": {
+     "BROOKS": [
+      4,
+      4
+     ],
+     "PENINSULA": [
+      1,
+      1
+     ],
+     "HAWAII": [
+      6,
+      6
+     ],
+     "AZORES": [
+      6,
+      6
+     ],
+     "IRELAND": [
+      6,
+      6
+     ],
+     "ZAGROS": [
+      6,
+      6
+     ],
+     "ALBORZ": [
+      6,
+      6
+     ],
+     "KOLYMA": [
+      5,
+      5
+     ],
+     "VERKHOYANSK": [
+      6,
+      6
+     ],
+     "SAKHALIN": [
+      6,
+      6
+     ],
+     "SIKHOTE": [
+      6,
+      6
+     ],
+     "HONSHU": [
+      6,
+      6
+     ]
+    }
+   },
+   "utm": {
+    "n": 72,
+    "units": 72,
+    "right": 72,
+    "share_right": 1.0,
+    "ci": [
+     1.0,
+     1.0
+    ],
+    "median_r": 0.9586822958076897,
+    "gap": 0.7843325497959373,
+    "size": 0.9216234351087034,
+    "label": "right",
+    "regions": {
+     "BROOKS": [
+      6,
+      6
+     ],
+     "PENINSULA": [
+      6,
+      6
+     ],
+     "HAWAII": [
+      6,
+      6
+     ],
+     "AZORES": [
+      6,
+      6
+     ],
+     "IRELAND": [
+      6,
+      6
+     ],
+     "ZAGROS": [
+      6,
+      6
+     ],
+     "ALBORZ": [
+      6,
+      6
+     ],
+     "KOLYMA": [
+      6,
+      6
+     ],
+     "VERKHOYANSK": [
+      6,
+      6
+     ],
+     "SAKHALIN": [
+      6,
+      6
+     ],
+     "SIKHOTE": [
+      6,
+      6
+     ],
+     "HONSHU": [
+      6,
+      6
+     ]
+    }
+   },
+   "utm opposite": {
+    "n": 72,
+    "units": 40,
+    "right": 72,
+    "share_right": 1.0,
+    "ci": [
+     1.0,
+     1.0
+    ],
+    "median_r": 0.9495727793227289,
+    "gap": 0.8044774494100204,
+    "size": 0.9241680539044542,
+    "label": "right",
+    "regions": {
+     "BROOKS": [
+      6,
+      6
+     ],
+     "PENINSULA": [
+      6,
+      6
+     ],
+     "HAWAII": [
+      6,
+      6
+     ],
+     "AZORES": [
+      6,
+      6
+     ],
+     "IRELAND": [
+      6,
+      6
+     ],
+     "ZAGROS": [
+      6,
+      6
+     ],
+     "ALBORZ": [
+      6,
+      6
+     ],
+     "KOLYMA": [
+      6,
+      6
+     ],
+     "VERKHOYANSK": [
+      6,
+      6
+     ],
+     "SAKHALIN": [
+      6,
+      6
+     ],
+     "SIKHOTE": [
+      6,
+      6
+     ],
+     "HONSHU": [
+      6,
+      6
+     ]
+    }
+   },
+   "as predicted": true
+  },
+  "SSL4EO-S12 all8": {
+   "above": {
+    "n": 72,
+    "units": 72,
+    "right": 52,
+    "share_right": 0.7222222222222222,
+    "ci": [
+     0.5972222222222222,
+     0.8333333333333334
+    ],
+    "median_r": 0.520170291437226,
+    "gap": 0.4485810141458699,
+    "size": 0.5327112888943887,
+    "label": "right",
+    "regions": {
+     "BROOKS": [
+      2,
+      6
+     ],
+     "PENINSULA": [
+      5,
+      6
+     ],
+     "HAWAII": [
+      4,
+      6
+     ],
+     "AZORES": [
+      3,
+      6
+     ],
+     "IRELAND": [
+      6,
+      6
+     ],
+     "ZAGROS": [
+      5,
+      6
+     ],
+     "ALBORZ": [
+      4,
+      6
+     ],
+     "KOLYMA": [
+      3,
+      6
+     ],
+     "VERKHOYANSK": [
+      3,
+      6
+     ],
+     "SAKHALIN": [
+      6,
+      6
+     ],
+     "SIKHOTE": [
+      5,
+      6
+     ],
+     "HONSHU": [
+      6,
+      6
+     ]
+    }
+   },
+   "opposite": {
+    "n": 64,
+    "units": 35,
+    "right": 59,
+    "share_right": 0.921875,
+    "ci": [
+     0.8225806451612904,
+     1.0
+    ],
+    "median_r": 0.7856553758457172,
+    "gap": 0.6158339068034686,
+    "size": 0.6287554332411596,
+    "label": "right",
+    "regions": {
+     "BROOKS": [
+      4,
+      4
+     ],
+     "PENINSULA": [
+      1,
+      1
+     ],
+     "HAWAII": [
+      3,
+      6
+     ],
+     "AZORES": [
+      5,
+      6
+     ],
+     "IRELAND": [
+      6,
+      6
+     ],
+     "ZAGROS": [
+      6,
+      6
+     ],
+     "ALBORZ": [
+      6,
+      6
+     ],
+     "KOLYMA": [
+      5,
+      5
+     ],
+     "VERKHOYANSK": [
+      5,
+      6
+     ],
+     "SAKHALIN": [
+      6,
+      6
+     ],
+     "SIKHOTE": [
+      6,
+      6
+     ],
+     "HONSHU": [
+      6,
+      6
+     ]
+    }
+   },
+   "utm": {
+    "n": 72,
+    "units": 72,
+    "right": 64,
+    "share_right": 0.8888888888888888,
+    "ci": [
+     0.8055555555555556,
+     0.9583333333333334
+    ],
+    "median_r": 0.8199031642270499,
+    "gap": 0.6668791573829109,
+    "size": 0.636652124686131,
+    "label": "right",
+    "regions": {
+     "BROOKS": [
+      5,
+      6
+     ],
+     "PENINSULA": [
+      5,
+      6
+     ],
+     "HAWAII": [
+      6,
+      6
+     ],
+     "AZORES": [
+      5,
+      6
+     ],
+     "IRELAND": [
+      6,
+      6
+     ],
+     "ZAGROS": [
+      6,
+      6
+     ],
+     "ALBORZ": [
+      5,
+      6
+     ],
+     "KOLYMA": [
+      5,
+      6
+     ],
+     "VERKHOYANSK": [
+      4,
+      6
+     ],
+     "SAKHALIN": [
+      6,
+      6
+     ],
+     "SIKHOTE": [
+      5,
+      6
+     ],
+     "HONSHU": [
+      6,
+      6
+     ]
+    }
+   },
+   "utm opposite": {
+    "n": 72,
+    "units": 40,
+    "right": 66,
+    "share_right": 0.9166666666666666,
+    "ci": [
+     0.8382352941176471,
+     0.9846153846153847
+    ],
+    "median_r": 0.8306819162087589,
+    "gap": 0.7015461519949291,
+    "size": 0.6252771514946218,
+    "label": "right",
+    "regions": {
+     "BROOKS": [
+      5,
+      6
+     ],
+     "PENINSULA": [
+      5,
+      6
+     ],
+     "HAWAII": [
+      4,
+      6
+     ],
+     "AZORES": [
+      5,
+      6
+     ],
+     "IRELAND": [
+      6,
+      6
+     ],
+     "ZAGROS": [
+      6,
+      6
+     ],
+     "ALBORZ": [
+      5,
+      6
+     ],
+     "KOLYMA": [
+      6,
+      6
+     ],
+     "VERKHOYANSK": [
+      6,
+      6
+     ],
+     "SAKHALIN": [
+      6,
+      6
+     ],
+     "SIKHOTE": [
+      6,
+      6
+     ],
+     "HONSHU": [
+      6,
+      6
+     ]
+    }
+   },
+   "as predicted": true
+  }
+ },
+ "each_network": {
+  "U-Net as": [
+   {
+    "above": [
+     0.0,
+     "inverted"
+    ],
+    "opposite": [
+     1.0,
+     "right"
+    ],
+    "utm": [
+     0.9722222222222222,
+     "right"
+    ],
+    "utm opposite": [
+     0.9861111111111112,
+     "right"
+    ]
+   },
+   {
+    "above": [
+     0.013888888888888888,
+     "inverted"
+    ],
+    "opposite": [
+     1.0,
+     "right"
+    ],
+    "utm": [
+     0.9722222222222222,
+     "right"
+    ],
+    "utm opposite": [
+     0.9861111111111112,
+     "right"
+    ]
+   },
+   {
+    "above": [
+     0.0,
+     "inverted"
+    ],
+    "opposite": [
+     1.0,
+     "right"
+    ],
+    "utm": [
+     0.9722222222222222,
+     "right"
+    ],
+    "utm opposite": [
+     1.0,
+     "right"
+    ]
+   }
+  ],
+  "U-Net as 4x": [
+   {
+    "above": [
+     0.013888888888888888,
+     "inverted"
+    ],
+    "opposite": [
+     1.0,
+     "right"
+    ],
+    "utm": [
+     0.9722222222222222,
+     "right"
+    ],
+    "utm opposite": [
+     0.9722222222222222,
+     "right"
+    ]
+   },
+   {
+    "above": [
+     0.013888888888888888,
+     "inverted"
+    ],
+    "opposite": [
+     1.0,
+     "right"
+    ],
+    "utm": [
+     0.9722222222222222,
+     "right"
+    ],
+    "utm opposite": [
+     0.9861111111111112,
+     "right"
+    ]
+   },
+   {
+    "above": [
+     0.0,
+     "inverted"
+    ],
+    "opposite": [
+     1.0,
+     "right"
+    ],
+    "utm": [
+     0.9722222222222222,
+     "right"
+    ],
+    "utm opposite": [
+     1.0,
+     "right"
+    ]
+   }
+  ],
+  "U-Net ew": [
+   {
+    "above": [
+     0.0,
+     "inverted"
+    ],
+    "opposite": [
+     1.0,
+     "right"
+    ],
+    "utm": [
+     1.0,
+     "right"
+    ],
+    "utm opposite": [
+     1.0,
+     "right"
+    ]
+   },
+   {
+    "above": [
+     0.0,
+     "inverted"
+    ],
+    "opposite": [
+     1.0,
+     "right"
+    ],
+    "utm": [
+     1.0,
+     "right"
+    ],
+    "utm opposite": [
+     1.0,
+     "right"
+    ]
+   },
+   {
+    "above": [
+     0.0,
+     "inverted"
+    ],
+    "opposite": [
+     1.0,
+     "right"
+    ],
+    "utm": [
+     1.0,
+     "right"
+    ],
+    "utm opposite": [
+     1.0,
+     "right"
+    ]
+   }
+  ],
+  "U-Net half8": [
+   {
+    "above": [
+     0.0,
+     "inverted"
+    ],
+    "opposite": [
+     1.0,
+     "right"
+    ],
+    "utm": [
+     0.9861111111111112,
+     "right"
+    ],
+    "utm opposite": [
+     1.0,
+     "right"
+    ]
+   },
+   {
+    "above": [
+     0.0,
+     "inverted"
+    ],
+    "opposite": [
+     1.0,
+     "right"
+    ],
+    "utm": [
+     1.0,
+     "right"
+    ],
+    "utm opposite": [
+     1.0,
+     "right"
+    ]
+   },
+   {
+    "above": [
+     0.0,
+     "inverted"
+    ],
+    "opposite": [
+     1.0,
+     "right"
+    ],
+    "utm": [
+     0.9861111111111112,
+     "right"
+    ],
+    "utm opposite": [
+     1.0,
+     "right"
+    ]
+   }
+  ],
+  "U-Net ns": [
+   {
+    "above": [
+     1.0,
+     "right"
+    ],
+    "opposite": [
+     0.0,
+     "inverted"
+    ],
+    "utm": [
+     0.1527777777777778,
+     "inverted"
+    ],
+    "utm opposite": [
+     0.1388888888888889,
+     "inverted"
+    ]
+   },
+   {
+    "above": [
+     1.0,
+     "right"
+    ],
+    "opposite": [
+     0.0,
+     "inverted"
+    ],
+    "utm": [
+     0.1111111111111111,
+     "inverted"
+    ],
+    "utm opposite": [
+     0.05555555555555555,
+     "inverted"
+    ]
+   },
+   {
+    "above": [
+     1.0,
+     "right"
+    ],
+    "opposite": [
+     0.0,
+     "inverted"
+    ],
+    "utm": [
+     0.09722222222222222,
+     "inverted"
+    ],
+    "utm opposite": [
+     0.09722222222222222,
+     "inverted"
+    ]
+   }
+  ],
+  "U-Net all8": [
+   {
+    "above": [
+     0.7638888888888888,
+     "right"
+    ],
+    "opposite": [
+     0.8125,
+     "no relief found"
+    ],
+    "utm": [
+     0.8194444444444444,
+     "right"
+    ],
+    "utm opposite": [
+     0.8055555555555556,
+     "right"
+    ]
+   },
+   {
+    "above": [
+     0.7361111111111112,
+     "no relief found"
+    ],
+    "opposite": [
+     0.765625,
+     "no relief found"
+    ],
+    "utm": [
+     0.7638888888888888,
+     "right"
+    ],
+    "utm opposite": [
+     0.7222222222222222,
+     "right"
+    ]
+   },
+   {
+    "above": [
+     0.7777777777777778,
+     "no relief found"
+    ],
+    "opposite": [
+     0.78125,
+     "right"
+    ],
+    "utm": [
+     0.8194444444444444,
+     "right"
+    ],
+    "utm opposite": [
+     0.7361111111111112,
+     "right"
+    ]
+   }
+  ],
+  "U-Net all8 4x": [
+   {
+    "above": [
+     0.875,
+     "right"
+    ],
+    "opposite": [
+     0.859375,
+     "right"
+    ],
+    "utm": [
+     0.9166666666666666,
+     "right"
+    ],
+    "utm opposite": [
+     0.9166666666666666,
+     "right"
+    ]
+   },
+   {
+    "above": [
+     0.875,
+     "right"
+    ],
+    "opposite": [
+     0.890625,
+     "right"
+    ],
+    "utm": [
+     0.9305555555555556,
+     "right"
+    ],
+    "utm opposite": [
+     0.9166666666666666,
+     "right"
+    ]
+   },
+   {
+    "above": [
+     0.9166666666666666,
+     "right"
+    ],
+    "opposite": [
+     0.84375,
+     "right"
+    ],
+    "utm": [
+     0.9166666666666666,
+     "right"
+    ],
+    "utm opposite": [
+     0.875,
+     "right"
+    ]
+   }
+  ],
+  "U-Net as direction": [
+   {
+    "above": [
+     1.0,
+     "right"
+    ],
+    "opposite": [
+     1.0,
+     "right"
+    ],
+    "utm": [
+     1.0,
+     "right"
+    ],
+    "utm opposite": [
+     1.0,
+     "right"
+    ]
+   },
+   {
+    "above": [
+     0.9861111111111112,
+     "right"
+    ],
+    "opposite": [
+     1.0,
+     "right"
+    ],
+    "utm": [
+     1.0,
+     "right"
+    ],
+    "utm opposite": [
+     1.0,
+     "right"
+    ]
+   },
+   {
+    "above": [
+     0.9861111111111112,
+     "right"
+    ],
+    "opposite": [
+     1.0,
+     "right"
+    ],
+    "utm": [
+     1.0,
+     "right"
+    ],
+    "utm opposite": [
+     1.0,
+     "right"
+    ]
+   }
+  ],
+  "U-Net all8 direction": [
+   {
+    "above": [
+     1.0,
+     "right"
+    ],
+    "opposite": [
+     1.0,
+     "right"
+    ],
+    "utm": [
+     1.0,
+     "right"
+    ],
+    "utm opposite": [
+     1.0,
+     "right"
+    ]
+   },
+   {
+    "above": [
+     1.0,
+     "right"
+    ],
+    "opposite": [
+     1.0,
+     "right"
+    ],
+    "utm": [
+     1.0,
+     "right"
+    ],
+    "utm opposite": [
+     1.0,
+     "right"
+    ]
+   },
+   {
+    "above": [
+     1.0,
+     "right"
+    ],
+    "opposite": [
+     1.0,
+     "right"
+    ],
+    "utm": [
+     1.0,
+     "right"
+    ],
+    "utm opposite": [
+     1.0,
+     "right"
+    ]
+   }
+  ],
+  "Copernicus-FM as": [
+   {
+    "above": [
+     0.0,
+     "inverted"
+    ],
+    "opposite": [
+     1.0,
+     "right"
+    ],
+    "utm": [
+     1.0,
+     "right"
+    ],
+    "utm opposite": [
+     1.0,
+     "right"
+    ]
+   },
+   {
+    "above": [
+     0.0,
+     "inverted"
+    ],
+    "opposite": [
+     1.0,
+     "right"
+    ],
+    "utm": [
+     1.0,
+     "right"
+    ],
+    "utm opposite": [
+     1.0,
+     "right"
+    ]
+   },
+   {
+    "above": [
+     0.0,
+     "inverted"
+    ],
+    "opposite": [
+     1.0,
+     "right"
+    ],
+    "utm": [
+     1.0,
+     "right"
+    ],
+    "utm opposite": [
+     1.0,
+     "right"
+    ]
+   }
+  ],
+  "Copernicus-FM all8": [
+   {
+    "above": [
+     0.8611111111111112,
+     "right"
+    ],
+    "opposite": [
+     0.96875,
+     "right"
+    ],
+    "utm": [
+     0.9722222222222222,
+     "right"
+    ],
+    "utm opposite": [
+     0.9722222222222222,
+     "right"
+    ]
+   },
+   {
+    "above": [
+     0.8611111111111112,
+     "right"
+    ],
+    "opposite": [
+     0.96875,
+     "right"
+    ],
+    "utm": [
+     0.9722222222222222,
+     "right"
+    ],
+    "utm opposite": [
+     0.9722222222222222,
+     "right"
+    ]
+   },
+   {
+    "above": [
+     0.8333333333333334,
+     "right"
+    ],
+    "opposite": [
+     0.96875,
+     "right"
+    ],
+    "utm": [
+     0.9861111111111112,
+     "right"
+    ],
+    "utm opposite": [
+     0.9722222222222222,
+     "right"
+    ]
+   }
+  ],
+  "Copernicus-FM all8 direction": [
+   {
+    "above": [
+     1.0,
+     "right"
+    ],
+    "opposite": [
+     1.0,
+     "right"
+    ],
+    "utm": [
+     1.0,
+     "right"
+    ],
+    "utm opposite": [
+     1.0,
+     "right"
+    ]
+   },
+   {
+    "above": [
+     1.0,
+     "right"
+    ],
+    "opposite": [
+     1.0,
+     "right"
+    ],
+    "utm": [
+     1.0,
+     "right"
+    ],
+    "utm opposite": [
+     1.0,
+     "right"
+    ]
+   },
+   {
+    "above": [
+     1.0,
+     "right"
+    ],
+    "opposite": [
+     1.0,
+     "right"
+    ],
+    "utm": [
+     1.0,
+     "right"
+    ],
+    "utm opposite": [
+     1.0,
+     "right"
+    ]
+   }
+  ],
+  "SSL4EO-S12 as": [
+   {
+    "above": [
+     0.013888888888888888,
+     "inverted"
+    ],
+    "opposite": [
+     1.0,
+     "right"
+    ],
+    "utm": [
+     1.0,
+     "right"
+    ],
+    "utm opposite": [
+     1.0,
+     "right"
+    ]
+   },
+   {
+    "above": [
+     0.013888888888888888,
+     "inverted"
+    ],
+    "opposite": [
+     1.0,
+     "right"
+    ],
+    "utm": [
+     1.0,
+     "right"
+    ],
+    "utm opposite": [
+     1.0,
+     "right"
+    ]
+   },
+   {
+    "above": [
+     0.013888888888888888,
+     "inverted"
+    ],
+    "opposite": [
+     1.0,
+     "right"
+    ],
+    "utm": [
+     1.0,
+     "right"
+    ],
+    "utm opposite": [
+     1.0,
+     "right"
+    ]
+   }
+  ],
+  "SSL4EO-S12 all8": [
+   {
+    "above": [
+     0.7083333333333334,
+     "right"
+    ],
+    "opposite": [
+     0.921875,
+     "right"
+    ],
+    "utm": [
+     0.9027777777777778,
+     "right"
+    ],
+    "utm opposite": [
+     0.9166666666666666,
+     "right"
+    ]
+   },
+   {
+    "above": [
+     0.7222222222222222,
+     "right"
+    ],
+    "opposite": [
+     0.90625,
+     "right"
+    ],
+    "utm": [
+     0.8888888888888888,
+     "right"
+    ],
+    "utm opposite": [
+     0.9166666666666666,
+     "right"
+    ]
+   },
+   {
+    "above": [
+     0.75,
+     "right"
+    ],
+    "opposite": [
+     0.921875,
+     "right"
+    ],
+    "utm": [
+     0.875,
+     "right"
+    ],
+    "utm opposite": [
+     0.9166666666666666,
+     "right"
+    ]
+   }
+  ]
+ },
+ "places": [
+  {
+   "n": 0,
+   "region": "BROOKS",
+   "lat": 68.075,
+   "lon": -146.35,
+   "scenes": {
+    "asc": "COPERNICUS/S1_GRD/S1B_IW_GRDH_1SDV_20210619T032124_20210619T032149_027420_034657_17EE",
+    "desc": "COPERNICUS/S1_GRD/S1A_IW_GRDH_1SDV_20210615T162731_20210615T162756_038353_0486B4_C492"
+   }
+  },
+  {
+   "n": 1,
+   "region": "BROOKS",
+   "lat": 68.275,
+   "lon": -146.35,
+   "scenes": {
+    "asc": "COPERNICUS/S1_GRD/S1B_IW_GRDH_1SDV_20210621T030506_20210621T030531_027449_03472E_3BD5",
+    "desc": "COPERNICUS/S1_GRD/S1A_IW_GRDH_1SDV_20210615T162731_20210615T162756_038353_0486B4_C492"
+   }
+  },
+  {
+   "n": 2,
+   "region": "BROOKS",
+   "lat": 68.225,
+   "lon": -152.85,
+   "scenes": {
+    "asc": "COPERNICUS/S1_GRD/S1B_IW_GRDH_1SDV_20210617T033748_20210617T033813_027391_03457C_534A",
+    "desc": "COPERNICUS/S1_GRD/S1A_IW_GRDH_1SDV_20210707T164418_20210707T164443_038674_049054_AE02"
+   }
+  },
+  {
+   "n": 3,
+   "region": "BROOKS",
+   "lat": 67.675,
+   "lon": -146.65,
+   "scenes": {
+    "asc": "COPERNICUS/S1_GRD/S1B_IW_GRDH_1SDV_20210701T032125_20210701T032150_027595_034B39_8010",
+    "desc": "COPERNICUS/S1_GRD/S1A_IW_GRDH_1SDV_20210627T162756_20210627T162821_038528_048BF1_863A"
+   }
+  },
+  {
+   "n": 4,
+   "region": "BROOKS",
+   "lat": 67.825,
+   "lon": -150.55,
+   "scenes": {
+    "asc": "COPERNICUS/S1_GRD/S1B_IW_GRDH_1SDV_20210629T033749_20210629T033814_027566_034A68_10A5",
+    "desc": "COPERNICUS/S1_GRD/S1A_IW_GRDH_1SDV_20210707T164418_20210707T164443_038674_049054_AE02"
+   }
+  },
+  {
+   "n": 5,
+   "region": "BROOKS",
+   "lat": 68.275,
+   "lon": -147.35,
+   "scenes": {
+    "asc": "COPERNICUS/S1_GRD/S1B_IW_GRDH_1SDV_20210703T030506_20210703T030531_027624_034C09_F225",
+    "desc": "COPERNICUS/S1_GRD/S1A_IW_GRDH_1SDV_20210627T162731_20210627T162756_038528_048BF1_E5DD"
+   }
+  },
+  {
+   "n": 10,
+   "region": "PENINSULA",
+   "lat": 59.275,
+   "lon": -159.45,
+   "scenes": {
+    "asc": "COPERNICUS/S1_GRD/S1B_IW_GRDH_1SDV_20210623T042434_20210623T042459_027479_0347F7_F2E8",
+    "desc": "COPERNICUS/S1_GRD/S1A_IW_GRDH_1SDV_20210623T170250_20210623T170315_038470_048A1D_6735"
+   }
+  },
+  {
+   "n": 11,
+   "region": "PENINSULA",
+   "lat": 57.075,
+   "lon": -157.45,
+   "scenes": {
+    "asc": "COPERNICUS/S1_GRD/S1B_IW_GRDH_1SDV_20210625T040757_20210625T040822_027508_0348A1_B7D1",
+    "desc": "COPERNICUS/S1_GRD/S1A_IW_GRDH_1SDV_20210719T164714_20210719T164739_038849_049592_E5B1"
+   }
+  },
+  {
+   "n": 12,
+   "region": "PENINSULA",
+   "lat": 57.625,
+   "lon": -156.35,
+   "scenes": {
+    "asc": "COPERNICUS/S1_GRD/S1B_IW_GRDH_1SDV_20210707T040758_20210707T040823_027683_034DC5_72AC",
+    "desc": "COPERNICUS/S1_GRD/S1A_IW_GRDH_1SDV_20210719T164714_20210719T164739_038849_049592_E5B1"
+   }
+  },
+  {
+   "n": 13,
+   "region": "PENINSULA",
+   "lat": 58.725,
+   "lon": -153.95,
+   "scenes": {
+    "asc": "COPERNICUS/S1_GRD/S1B_IW_GRDH_1SDV_20210615T035146_20210615T035211_027362_034495_8A53",
+    "desc": "COPERNICUS/S1_GRD/S1A_IW_GRDH_1SDV_20210709T163027_20210709T163052_038703_049132_68C8"
+   }
+  },
+  {
+   "n": 14,
+   "region": "PENINSULA",
+   "lat": 56.775,
+   "lon": -158.45,
+   "scenes": {
+    "asc": "COPERNICUS/S1_GRD/S1B_IW_GRDH_1SDV_20210705T042410_20210705T042435_027654_034CE7_EBCF",
+    "desc": "COPERNICUS/S1_GRD/S1A_IW_GRDH_1SDV_20210731T164715_20210731T164740_039024_049AC5_63C7"
+   }
+  },
+  {
+   "n": 15,
+   "region": "PENINSULA",
+   "lat": 57.725,
+   "lon": -155.85,
+   "scenes": {
+    "asc": "COPERNICUS/S1_GRD/S1B_IW_GRDH_1SDV_20210719T040758_20210719T040823_027858_0352F9_E8D9",
+    "desc": "COPERNICUS/S1_GRD/S1A_IW_GRDH_1SDV_20210731T164650_20210731T164715_039024_049AC5_724E"
+   }
+  },
+  {
+   "n": 20,
+   "region": "HAWAII",
+   "lat": 21.975,
+   "lon": -159.65,
+   "scenes": {
+    "asc": "COPERNICUS/S1_GRD/S1B_IW_GRDH_1SDV_20210619T044727_20210619T044752_027421_03465E_8AF5",
+    "desc": "COPERNICUS/S1_GRD/S1B_IW_GRDH_1SDV_20210616T163132_20210616T163157_027384_034547_E344"
+   }
+  },
+  {
+   "n": 21,
+   "region": "HAWAII",
+   "lat": 20.175,
+   "lon": -155.75,
+   "scenes": {
+    "asc": "COPERNICUS/S1_GRD/S1A_IW_GRDH_1SDV_20210615T043103_20210615T043128_038346_04867D_7CA8",
+    "desc": "COPERNICUS/S1_GRD/S1B_IW_GRDH_1SDV_20210618T161544_20210618T161609_027413_034632_BBBF"
+   }
+  },
+  {
+   "n": 22,
+   "region": "HAWAII",
+   "lat": 19.825,
+   "lon": -155.85,
+   "scenes": {
+    "asc": "COPERNICUS/S1_GRD/S1B_IW_GRDH_1SDV_20210621T043024_20210621T043049_027450_034733_A4F4",
+    "desc": "COPERNICUS/S1_GRD/S1B_IW_GRDH_1SDV_20210618T161544_20210618T161609_027413_034632_BBBF"
+   }
+  },
+  {
+   "n": 23,
+   "region": "HAWAII",
+   "lat": 22.175,
+   "lon": -159.55,
+   "scenes": {
+    "asc": "COPERNICUS/S1_GRD/S1A_IW_GRDH_1SDV_20210625T044804_20210625T044829_038492_048AD5_2EEE",
+    "desc": "COPERNICUS/S1_GRD/S1B_IW_GRDH_1SDV_20210616T163132_20210616T163157_027384_034547_E344"
+   }
+  },
+  {
+   "n": 24,
+   "region": "HAWAII",
+   "lat": 20.825,
+   "lon": -156.85,
+   "scenes": {
+    "asc": "COPERNICUS/S1_GRD/S1A_IW_GRDH_1SDV_20210620T043935_20210620T044000_038419_048897_00E7",
+    "desc": "COPERNICUS/S1_GRD/S1A_IW_GRDH_1SDV_20210617T162410_20210617T162435_038382_048787_E76F"
+   }
+  },
+  {
+   "n": 25,
+   "region": "HAWAII",
+   "lat": 21.375,
+   "lon": -157.75,
+   "scenes": {
+    "asc": "COPERNICUS/S1_GRD/S1B_IW_GRDH_1SDV_20210626T043856_20210626T043921_027523_03490E_6873",
+    "desc": "COPERNICUS/S1_GRD/S1A_IW_GRDH_1SDV_20210617T162410_20210617T162435_038382_048787_E76F"
+   }
+  },
+  {
+   "n": 30,
+   "region": "AZORES",
+   "lat": 36.975,
+   "lon": -25.05,
+   "scenes": {
+    "asc": "COPERNICUS/S1_GRD/S1B_IW_GRDH_1SDV_20210619T194016_20210619T194041_027430_0346A8_31A4",
+    "desc": "COPERNICUS/S1_GRD/S1B_IW_GRDH_1SDV_20210620T074044_20210620T074109_027437_0346DD_241F"
+   }
+  },
+  {
+   "n": 31,
+   "region": "AZORES",
+   "lat": 37.725,
+   "lon": -25.45,
+   "scenes": {
+    "asc": "COPERNICUS/S1_GRD/S1A_IW_GRDH_1SDV_20210625T194058_20210625T194123_038501_048B1D_56EE",
+    "desc": "COPERNICUS/S1_GRD/S1A_IW_GRDH_1SDV_20210619T074935_20210619T075000_038406_048833_1734"
+   }
+  },
+  {
+   "n": 32,
+   "region": "AZORES",
+   "lat": 37.775,
+   "lon": -25.15,
+   "scenes": {
+    "asc": "COPERNICUS/S1_GRD/S1B_IW_GRDH_1SDV_20210701T194017_20210701T194042_027605_034B82_9A7A",
+    "desc": "COPERNICUS/S1_GRD/S1A_IW_GRDH_1SDV_20210619T074935_20210619T075000_038406_048833_1734"
+   }
+  },
+  {
+   "n": 33,
+   "region": "AZORES",
+   "lat": 38.425,
+   "lon": -28.15,
+   "scenes": {
+    "asc": "COPERNICUS/S1_GRD/S1A_IW_GRDH_1SDV_20210618T194930_20210618T194955_038399_048803_3F31",
+    "desc": "COPERNICUS/S1_GRD/S1B_IW_GRDH_1SDV_20210618T075700_20210618T075725_027408_03460B_BF35"
+   }
+  },
+  {
+   "n": 34,
+   "region": "AZORES",
+   "lat": 38.775,
+   "lon": -27.25,
+   "scenes": {
+    "asc": "COPERNICUS/S1_GRD/S1B_IW_GRDH_1SDV_20210624T194848_20210624T194913_027503_03487B_773F",
+    "desc": "COPERNICUS/S1_GRD/S1B_IW_GRDH_1SDV_20210618T075635_20210618T075700_027408_03460B_F58A"
+   }
+  },
+  {
+   "n": 35,
+   "region": "AZORES",
+   "lat": 38.575,
+   "lon": -27.85,
+   "scenes": {
+    "asc": "COPERNICUS/S1_GRD/S1A_IW_GRDH_1SDV_20210630T194930_20210630T194955_038574_048D40_38F6",
+    "desc": "COPERNICUS/S1_GRD/S1A_IW_GRDH_1SDV_20210624T075739_20210624T075804_038479_048A69_F7E0"
+   }
+  },
+  {
+   "n": 38,
+   "region": "IRELAND",
+   "lat": 52.025,
+   "lon": -9.35,
+   "scenes": {
+    "asc": "COPERNICUS/S1_GRD/S1B_IW_GRDH_1SDV_20210617T182200_20210617T182225_027400_0345CA_4E33",
+    "desc": "COPERNICUS/S1_GRD/S1B_IW_GRDH_1SDV_20210619T065524_20210619T065549_027422_034666_E10A"
+   }
+  },
+  {
+   "n": 39,
+   "region": "IRELAND",
+   "lat": 51.975,
+   "lon": -9.85,
+   "scenes": {
+    "asc": "COPERNICUS/S1_GRD/S1B_IW_GRDH_1SDV_20210622T183027_20210622T183052_027473_0347DB_83E1",
+    "desc": "COPERNICUS/S1_GRD/S1B_IW_GRDH_1SDV_20210619T065524_20210619T065549_027422_034666_E10A"
+   }
+  },
+  {
+   "n": 40,
+   "region": "IRELAND",
+   "lat": 51.775,
+   "lon": -10.15,
+   "scenes": {
+    "asc": "COPERNICUS/S1_GRD/S1A_IW_GRDH_1SDV_20210628T183054_20210628T183119_038544_048C63_1584",
+    "desc": "COPERNICUS/S1_GRD/S1A_IW_GRDH_1SDV_20210620T064814_20210620T064839_038420_0488A3_5D20"
+   }
+  },
+  {
+   "n": 41,
+   "region": "IRELAND",
+   "lat": 53.525,
+   "lon": -9.65,
+   "scenes": {
+    "asc": "COPERNICUS/S1_GRD/S1B_IW_GRDH_1SDV_20210629T182225_20210629T182250_027575_034AB6_F971",
+    "desc": "COPERNICUS/S1_GRD/S1A_IW_GRDH_1SDV_20210620T064724_20210620T064749_038420_0488A3_DBAD"
+   }
+  },
+  {
+   "n": 42,
+   "region": "IRELAND",
+   "lat": 52.975,
+   "lon": -8.55,
+   "scenes": {
+    "asc": "COPERNICUS/S1_GRD/S1A_IW_GRDH_1SDV_20210618T181444_20210618T181509_038398_0487FD_3C77",
+    "desc": "COPERNICUS/S1_GRD/S1A_IW_GRDH_1SDV_20210625T065601_20210625T065626_038493_048AE0_D0B3"
+   }
+  },
+  {
+   "n": 43,
+   "region": "IRELAND",
+   "lat": 52.225,
+   "lon": -9.75,
+   "scenes": {
+    "asc": "COPERNICUS/S1_GRD/S1A_IW_GRDH_1SDV_20210705T182254_20210705T182319_038646_048F6D_4B75",
+    "desc": "COPERNICUS/S1_GRD/S1A_IW_GRDH_1SDV_20210625T065601_20210625T065626_038493_048AE0_D0B3"
+   }
+  },
+  {
+   "n": 48,
+   "region": "ZAGROS",
+   "lat": 34.775,
+   "lon": 49.95,
+   "scenes": {
+    "asc": "COPERNICUS/S1_GRD/S1B_IW_GRDH_1SDV_20210619T144314_20210619T144339_027427_034693_90E5",
+    "desc": "COPERNICUS/S1_GRD/S1B_IW_GRDH_1SDV_20210620T024513_20210620T024538_027434_0346CA_C1DC"
+   }
+  },
+  {
+   "n": 49,
+   "region": "ZAGROS",
+   "lat": 32.875,
+   "lon": 47.75,
+   "scenes": {
+    "asc": "COPERNICUS/S1_GRD/S1A_IW_GRDH_1SDV_20210618T145142_20210618T145207_038396_0487EC_848A",
+    "desc": "COPERNICUS/S1_GRD/S1A_IW_GRDH_1SDV_20210619T025434_20210619T025501_038403_048820_97A8"
+   }
+  },
+  {
+   "n": 50,
+   "region": "ZAGROS",
+   "lat": 36.925,
+   "lon": 45.05,
+   "scenes": {
+    "asc": "COPERNICUS/S1_GRD/S1B_IW_GRDH_1SDV_20210617T150023_20210617T150048_027398_0345B9_2E04",
+    "desc": "COPERNICUS/S1_GRD/S1B_IW_GRDH_1SDV_20210618T030100_20210618T030129_027405_0345F6_A1B6"
+   }
+  },
+  {
+   "n": 51,
+   "region": "ZAGROS",
+   "lat": 32.925,
+   "lon": 49.05,
+   "scenes": {
+    "asc": "COPERNICUS/S1_GRD/S1A_IW_GRDH_1SDV_20210625T144325_20210625T144350_038498_048B08_F981",
+    "desc": "COPERNICUS/S1_GRD/S1B_IW_GRDH_1SDV_20210620T024538_20210620T024603_027434_0346CA_D463"
+   }
+  },
+  {
+   "n": 52,
+   "region": "ZAGROS",
+   "lat": 36.875,
+   "lon": 45.85,
+   "scenes": {
+    "asc": "COPERNICUS/S1_GRD/S1B_IW_GRDH_1SDV_20210624T145213_20210624T145230_027500_034867_71C3",
+    "desc": "COPERNICUS/S1_GRD/S1B_IW_GRDH_1SDV_20210618T030100_20210618T030129_027405_0345F6_A1B6"
+   }
+  },
+  {
+   "n": 53,
+   "region": "ZAGROS",
+   "lat": 34.625,
+   "lon": 47.25,
+   "scenes": {
+    "asc": "COPERNICUS/S1_GRD/S1A_IW_GRDH_1SDV_20210630T145208_20210630T145233_038571_048D29_5797",
+    "desc": "COPERNICUS/S1_GRD/S1A_IW_GRDH_1SDV_20210619T025409_20210619T025434_038403_048820_0370"
+   }
+  },
+  {
+   "n": 58,
+   "region": "ALBORZ",
+   "lat": 36.525,
+   "lon": 51.75,
+   "scenes": {
+    "asc": "COPERNICUS/S1_GRD/S1A_IW_GRDH_1SDV_20210615T142755_20210615T142820_038352_0486AD_5E90",
+    "desc": "COPERNICUS/S1_GRD/S1A_IW_GRDH_1SDV_20210621T023714_20210621T023739_038432_0488F8_3EDE"
+   }
+  },
+  {
+   "n": 59,
+   "region": "ALBORZ",
+   "lat": 37.225,
+   "lon": 49.15,
+   "scenes": {
+    "asc": "COPERNICUS/S1_GRD/S1A_IW_GRDH_1SDV_20210620T143631_20210620T143656_038425_0488C6_4F1A",
+    "desc": "COPERNICUS/S1_GRD/S1A_IW_GRDH_1SDV_20210626T024506_20210626T024531_038505_048B3F_8248"
+   }
+  },
+  {
+   "n": 60,
+   "region": "ALBORZ",
+   "lat": 36.025,
+   "lon": 53.15,
+   "scenes": {
+    "asc": "COPERNICUS/S1_GRD/S1A_IW_GRDH_1SDV_20210627T142756_20210627T142821_038527_048BEA_1A7F",
+    "desc": "COPERNICUS/S1_GRD/S1A_IW_GRDH_1SDV_20210616T022912_20210616T022937_038359_0486DB_E985"
+   }
+  },
+  {
+   "n": 61,
+   "region": "ALBORZ",
+   "lat": 36.975,
+   "lon": 50.25,
+   "scenes": {
+    "asc": "COPERNICUS/S1_GRD/S1A_IW_GRDH_1SDV_20210702T143631_20210702T143656_038600_048E01_52E1",
+    "desc": "COPERNICUS/S1_GRD/S1A_IW_GRDH_1SDV_20210621T023714_20210621T023739_038432_0488F8_3EDE"
+   }
+  },
+  {
+   "n": 62,
+   "region": "ALBORZ",
+   "lat": 37.075,
+   "lon": 48.85,
+   "scenes": {
+    "asc": "COPERNICUS/S1_GRD/S1B_IW_GRDH_1SDV_20210701T144405_20210701T144422_027602_034B6E_5D37",
+    "desc": "COPERNICUS/S1_GRD/S1A_IW_GRDH_1SDV_20210626T024506_20210626T024531_038505_048B3F_8248"
+   }
+  },
+  {
+   "n": 63,
+   "region": "ALBORZ",
+   "lat": 36.275,
+   "lon": 53.65,
+   "scenes": {
+    "asc": "COPERNICUS/S1_GRD/S1A_IW_GRDH_1SDV_20210709T142757_20210709T142822_038702_04912B_F93A",
+    "desc": "COPERNICUS/S1_GRD/S1A_IW_GRDH_1SDV_20210616T022847_20210616T022912_038359_0486DB_EEDD"
+   }
+  },
+  {
+   "n": 68,
+   "region": "KOLYMA",
+   "lat": 64.825,
+   "lon": 145.75,
+   "scenes": {
+    "desc": "COPERNICUS/S1_GRD/S1A_IW_GRDH_1SDV_20210626T204334_20210626T204359_038516_048B96_A68C",
+    "asc": "COPERNICUS/S1_GRD/S1A_IW_GRDH_1SDV_20210617T074442_20210617T074507_038377_048759_5304"
+   }
+  },
+  {
+   "n": 69,
+   "region": "KOLYMA",
+   "lat": 62.825,
+   "lon": 151.35,
+   "scenes": {
+    "desc": "COPERNICUS/S1_GRD/S1A_IW_GRDH_1SDV_20210724T201127_20210724T201152_038924_0497C5_7D52",
+    "asc": "COPERNICUS/S1_GRD/S1A_IW_GRDH_1SDV_20210806T072734_20210806T072759_039106_049D53_B58E"
+   }
+  },
+  {
+   "n": 70,
+   "region": "KOLYMA",
+   "lat": 63.625,
+   "lon": 147.95,
+   "scenes": {
+    "desc": "COPERNICUS/S1_GRD/S1A_IW_GRDH_1SDV_20210708T204400_20210708T204425_038691_0490D7_3459",
+    "asc": "COPERNICUS/S1_GRD/S1A_IW_GRDH_1SDV_20210617T074417_20210617T074442_038377_048759_8E26"
+   }
+  },
+  {
+   "n": 71,
+   "region": "KOLYMA",
+   "lat": 61.375,
+   "lon": 145.95,
+   "scenes": {
+    "desc": "COPERNICUS/S1_GRD/S1A_IW_GRDH_1SDV_20210720T204426_20210720T204451_038866_049617_8F9E",
+    "asc": "COPERNICUS/S1_GRD/S1A_IW_GRDH_1SDV_20210615T080002_20210615T080030_038348_04868F_B819"
+   }
+  },
+  {
+   "n": 72,
+   "region": "KOLYMA",
+   "lat": 62.925,
+   "lon": 145.75,
+   "scenes": {
+    "desc": "COPERNICUS/S1_GRD/S1A_IW_GRDH_1SDV_20210801T204402_20210801T204427_039041_049B48_60F4",
+    "asc": "COPERNICUS/S1_GRD/S1A_IW_GRDH_1SDV_20210629T074352_20210629T074417_038552_048C9D_181B"
+   }
+  },
+  {
+   "n": 73,
+   "region": "KOLYMA",
+   "lat": 62.775,
+   "lon": 147.85,
+   "scenes": {
+    "desc": "COPERNICUS/S1_GRD/S1A_IW_GRDH_1SDV_20210616T202751_20210616T202816_038370_048727_2A99",
+    "asc": "COPERNICUS/S1_GRD/S1A_IW_GRDH_1SDV_20210629T074352_20210629T074417_038552_048C9D_181B"
+   }
+  },
+  {
+   "n": 78,
+   "region": "VERKHOYANSK",
+   "lat": 65.825,
+   "lon": 137.75,
+   "scenes": {
+    "desc": "COPERNICUS/S1_GRD/S1B_IW_GRDH_1SDV_20210616T211542_20210616T211611_027387_034566_1125",
+    "asc": "COPERNICUS/S1_GRD/S1A_IW_GRDH_1SDV_20210807T080927_20210807T080952_039121_049DE6_D12B"
+   }
+  },
+  {
+   "n": 79,
+   "region": "VERKHOYANSK",
+   "lat": 66.375,
+   "lon": 137.85,
+   "scenes": {
+    "desc": "COPERNICUS/S1_GRD/S1A_IW_GRDH_1SDV_20210809T211602_20210809T211627_039158_049F2A_BEFC",
+    "asc": "COPERNICUS/S1_GRD/S1A_IW_GRDH_1SDV_20210807T080952_20210807T081017_039121_049DE6_6203"
+   }
+  },
+  {
+   "n": 80,
+   "region": "VERKHOYANSK",
+   "lat": 66.725,
+   "lon": 137.75,
+   "scenes": {
+    "desc": "COPERNICUS/S1_GRD/S1B_IW_GRDH_1SDV_20210626T213139_20210626T213204_027533_034963_F39C",
+    "asc": "COPERNICUS/S1_GRD/S1A_IW_GRDH_1SDV_20210819T080953_20210819T081018_039296_04A3EF_43CC"
+   }
+  },
+  {
+   "n": 81,
+   "region": "VERKHOYANSK",
+   "lat": 66.475,
+   "lon": 137.35,
+   "scenes": {
+    "desc": "COPERNICUS/S1_GRD/S1B_IW_GRDH_1SDV_20210708T213140_20210708T213205_027708_034E84_3826",
+    "asc": "COPERNICUS/S1_GRD/S1A_IW_GRDH_1SDV_20210819T080953_20210819T081018_039296_04A3EF_43CC"
+   }
+  },
+  {
+   "n": 82,
+   "region": "VERKHOYANSK",
+   "lat": 67.925,
+   "lon": 137.65,
+   "scenes": {
+    "desc": "COPERNICUS/S1_GRD/S1B_IW_GRDH_1SDV_20210720T213116_20210720T213141_027883_0353BA_D95A",
+    "asc": "COPERNICUS/S1_GRD/S1A_IW_GRDH_1SDV_20210831T081018_20210831T081032_039471_04A9E9_4431"
+   }
+  },
+  {
+   "n": 83,
+   "region": "VERKHOYANSK",
+   "lat": 67.625,
+   "lon": 137.35,
+   "scenes": {
+    "desc": "COPERNICUS/S1_GRD/S1B_IW_GRDH_1SDV_20210801T213141_20210801T213206_028058_0358D7_96C9",
+    "asc": "COPERNICUS/S1_GRD/S1A_IW_GRDH_1SDV_20210831T081018_20210831T081032_039471_04A9E9_4431"
+   }
+  },
+  {
+   "n": 88,
+   "region": "SAKHALIN",
+   "lat": 47.025,
+   "lon": 142.35,
+   "scenes": {
+    "desc": "COPERNICUS/S1_GRD/S1B_IW_GRDH_1SDV_20210615T203953_20210615T204020_027372_0344E7_9363",
+    "asc": "COPERNICUS/S1_GRD/S1A_IW_GRDH_1SDV_20210712T082033_20210712T082102_038742_049255_2D69"
+   }
+  },
+  {
+   "n": 89,
+   "region": "SAKHALIN",
+   "lat": 49.525,
+   "lon": 142.35,
+   "scenes": {
+    "desc": "COPERNICUS/S1_GRD/S1B_IW_GRDH_1SDV_20210620T204720_20210620T204745_027445_034717_3B1C",
+    "asc": "COPERNICUS/S1_GRD/S1A_IW_GRDH_1SDV_20210712T082127_20210712T082152_038742_049255_C308"
+   }
+  },
+  {
+   "n": 90,
+   "region": "SAKHALIN",
+   "lat": 50.275,
+   "lon": 142.35,
+   "scenes": {
+    "desc": "COPERNICUS/S1_GRD/S1B_IW_GRDH_1SDV_20210627T203838_20210627T203903_027547_0349D1_1EB5",
+    "asc": "COPERNICUS/S1_GRD/S1A_IW_GRDH_1SDV_20210724T082127_20210724T082152_038917_049790_1956"
+   }
+  },
+  {
+   "n": 91,
+   "region": "SAKHALIN",
+   "lat": 50.175,
+   "lon": 143.55,
+   "scenes": {
+    "desc": "COPERNICUS/S1_GRD/S1B_IW_GRDH_1SDV_20210709T203839_20210709T203904_027722_034EEE_715C",
+    "asc": "COPERNICUS/S1_GRD/S1A_IW_GRDH_1SDV_20210724T082127_20210724T082152_038917_049790_1956"
+   }
+  },
+  {
+   "n": 92,
+   "region": "SAKHALIN",
+   "lat": 50.375,
+   "lon": 143.35,
+   "scenes": {
+    "desc": "COPERNICUS/S1_GRD/S1B_IW_GRDH_1SDV_20210721T203840_20210721T203905_027897_035429_9D3D",
+    "asc": "COPERNICUS/S1_GRD/S1A_IW_GRDH_1SDV_20210805T082128_20210805T082153_039092_049CDD_69F2"
+   }
+  },
+  {
+   "n": 93,
+   "region": "SAKHALIN",
+   "lat": 49.075,
+   "lon": 142.25,
+   "scenes": {
+    "desc": "COPERNICUS/S1_GRD/S1B_IW_GRDH_1SDV_20210702T204721_20210702T204746_027620_034BED_D239",
+    "asc": "COPERNICUS/S1_GRD/S1A_IW_GRDH_1SDV_20210805T082128_20210805T082153_039092_049CDD_69F2"
+   }
+  },
+  {
+   "n": 98,
+   "region": "SIKHOTE",
+   "lat": 45.375,
+   "lon": 136.25,
+   "scenes": {
+    "desc": "COPERNICUS/S1_GRD/S1B_IW_GRDH_1SDV_20210625T205626_20210625T205654_027518_0348ED_BB1D",
+    "asc": "COPERNICUS/S1_GRD/S1B_IW_GRDH_1SDV_20210807T085229_20210807T085254_028138_035B5A_B37D"
+   }
+  },
+  {
+   "n": 99,
+   "region": "SIKHOTE",
+   "lat": 48.425,
+   "lon": 138.35,
+   "scenes": {
+    "desc": "COPERNICUS/S1_GRD/S1B_IW_GRDH_1SDV_20210707T205536_20210707T205601_027693_034E11_1487",
+    "asc": "COPERNICUS/S1_GRD/S1A_IW_GRDH_1SDV_20210908T083730_20210908T083759_039588_04ADF1_6EB1"
+   }
+  },
+  {
+   "n": 100,
+   "region": "SIKHOTE",
+   "lat": 48.675,
+   "lon": 138.25,
+   "scenes": {
+    "desc": "COPERNICUS/S1_GRD/S1B_IW_GRDH_1SDV_20210719T205537_20210719T205602_027868_035345_757A",
+    "asc": "COPERNICUS/S1_GRD/S1A_IW_GRDH_1SDV_20210908T083730_20210908T083759_039588_04ADF1_6EB1"
+   }
+  },
+  {
+   "n": 101,
+   "region": "SIKHOTE",
+   "lat": 45.875,
+   "lon": 137.45,
+   "scenes": {
+    "desc": "COPERNICUS/S1_GRD/S1B_IW_GRDH_1SDV_20210618T210437_20210618T210502_027416_034648_FB85",
+    "asc": "COPERNICUS/S1_GRD/S1A_IW_GRDH_1SDV_20210808T084459_20210808T084524_039136_049E5C_2DE2"
+   }
+  },
+  {
+   "n": 103,
+   "region": "SIKHOTE",
+   "lat": 47.475,
+   "lon": 136.45,
+   "scenes": {
+    "desc": "COPERNICUS/S1_GRD/S1B_IW_GRDH_1SDV_20210630T210413_20210630T210438_027591_034B2D_7A09",
+    "asc": "COPERNICUS/S1_GRD/S1A_IW_GRDH_1SDV_20210808T084524_20210808T084549_039136_049E5C_6110"
+   }
+  },
+  {
+   "n": 106,
+   "region": "SIKHOTE",
+   "lat": 46.075,
+   "lon": 136.45,
+   "scenes": {
+    "desc": "COPERNICUS/S1_GRD/S1B_IW_GRDH_1SDV_20210712T210439_20210712T210504_027766_035050_60DA",
+    "asc": "COPERNICUS/S1_GRD/S1B_IW_GRDH_1SDV_20210807T085229_20210807T085254_028138_035B5A_B37D"
+   }
+  },
+  {
+   "n": 108,
+   "region": "HONSHU",
+   "lat": 35.975,
+   "lon": 137.85,
+   "scenes": {
+    "desc": "COPERNICUS/S1_GRD/S1A_IW_GRDH_1SDV_20210813T205143_20210813T205208_039216_04A133_82F6",
+    "asc": "COPERNICUS/S1_GRD/S1B_IW_GRDH_1SDV_20210620T084936_20210620T085005_027438_0346E2_9648"
+   }
+  },
+  {
+   "n": 109,
+   "region": "HONSHU",
+   "lat": 37.225,
+   "lon": 138.95,
+   "scenes": {
+    "desc": "COPERNICUS/S1_GRD/S1A_IW_GRDH_1SDV_20210621T204307_20210621T204332_038443_04894D_47F4",
+    "asc": "COPERNICUS/S1_GRD/S1B_IW_GRDH_1SDV_20210615T084207_20210615T084232_027365_0344AD_5E86"
+   }
+  },
+  {
+   "n": 110,
+   "region": "HONSHU",
+   "lat": 39.675,
+   "lon": 140.45,
+   "scenes": {
+    "desc": "COPERNICUS/S1_GRD/S1A_IW_GRDH_1SDV_20210703T204217_20210703T204242_038618_048E8B_A41F",
+    "asc": "COPERNICUS/S1_GRD/S1B_IW_GRDH_1SDV_20210622T083417_20210622T083442_027467_0347B4_014A"
+   }
+  },
+  {
+   "n": 111,
+   "region": "HONSHU",
+   "lat": 38.625,
+   "lon": 140.05,
+   "scenes": {
+    "desc": "COPERNICUS/S1_GRD/S1A_IW_GRDH_1SDV_20210715T204243_20210715T204308_038793_0493CE_E6CE",
+    "asc": "COPERNICUS/S1_GRD/S1B_IW_GRDH_1SDV_20210615T084207_20210615T084232_027365_0344AD_5E86"
+   }
+  },
+  {
+   "n": 112,
+   "region": "HONSHU",
+   "lat": 36.675,
+   "lon": 139.05,
+   "scenes": {
+    "desc": "COPERNICUS/S1_GRD/S1A_IW_GRDH_1SDV_20210727T204309_20210727T204334_038968_049912_77D3",
+    "asc": "COPERNICUS/S1_GRD/S1B_IW_GRDH_1SDV_20210627T084143_20210627T084208_027540_034997_BE7C"
+   }
+  },
+  {
+   "n": 113,
+   "region": "HONSHU",
+   "lat": 38.325,
+   "lon": 140.45,
+   "scenes": {
+    "desc": "COPERNICUS/S1_GRD/S1A_IW_GRDH_1SDV_20210808T204244_20210808T204309_039143_049E9D_3F2F",
+    "asc": "COPERNICUS/S1_GRD/S1B_IW_GRDH_1SDV_20210622T083352_20210622T083417_027467_0347B4_1532"
+   }
+  }
+ ]
+}

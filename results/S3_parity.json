@@ -1,0 +1,19 @@
+{
+ "asis_0": {
+  "largest_difference": 0.0015835762023925781,
+  "share_right": {
+   "cuda": 1.0,
+   "mps": 1.0
+  },
+  "largest_r_difference": 3.585098613023696e-05
+ },
+ "light_0": {
+  "largest_difference": 0.0020671486854553223,
+  "share_right": {
+   "cuda": 1.0,
+   "mps": 1.0
+  },
+  "largest_r_difference": 4.5641324883716194e-05
+ },
+ "pass": true
+}

@@ -1,0 +1,16 @@
+{
+ "gates": {
+  "N": 0.5,
+  "N_median_r": 0.008446009313351828,
+  "M": {
+   "1.0": 0.525,
+   "0.7": 0.6125,
+   "1.4": 0.55
+  },
+  "run_N": false,
+  "power": null
+ },
+ "curves": {},
+ "labels": {},
+ "reading": "no reading"
+}

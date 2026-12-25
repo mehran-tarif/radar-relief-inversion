@@ -1,0 +1,13 @@
+# links to the local images, weights and third-party code (no slash at the end: a pattern with a slash does not match a link)
+data
+hf
+ext
+figures
+lib
+.venv
+__pycache__/
+*.pyc
+.DS_Store
+*.pt
+*.pth
+*.safetensors
