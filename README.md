@@ -1,13 +1,11 @@
 # Radar illumination direction predicts relief inversion in Sentinel-1 height estimates across map grids: code and results
 
-Networks can draw a height map from a single Sentinel-1 radar image. TerraMind, and height networks that we trained on north-up images, draw mountains as valleys when the radar illuminates the
-image from its upper half. On north-up images of Sentinel-1 the light never comes from there; on some map grids it does. This repository holds the code, the results and an account of all tests. Satellite images (apart from one picture with examples), model weights and the working papers of the project are not included.
+Networks can draw a height map from a single Sentinel-1 radar image. TerraMind, and height networks that we trained on north-up images, draw mountains as valleys when the radar illuminates the image from its upper half. On north-up images of Sentinel-1 the light never comes from there; on some map grids it does. This repository holds the code, the results and an account of all tests. Satellite images (apart from one picture with examples), model weights and the working papers of the project are not included.
 
 Repository: https://github.com/mehran-tarif/radar-relief-inversion
 
 Start here:
-- `ANALYSIS_PLAN.md`: every test with its question, rules, prediction, outcome and changes, including the tests that failed, gave no verdict or were never run, the analyses made after the results
-  were known, and the errors we made.
+- `ANALYSIS_PLAN.md`: every test with its question, rules, prediction, outcome and changes, including the tests that failed, gave no verdict or were never run, the analyses made after the results were known, and the errors that were corrected.
 - `results/`: the verdict of every test as JSON. `results/posthoc/`: analyses made after the results were known. `results/inputs/`: lists of tiles and places and the values of the gates. `results/per_place/`: scores of TerraMind at every place on the two grids, and of 14 trained networks at every place and test image; `results/per_place_S9.csv`: scores of S9; `results/tiles_S1.csv`: scores of S1. Scores per image of the other tests are not stored here.
 - `DATA.md`: where images, heights and weights come from.
 
@@ -33,7 +31,7 @@ Start here:
 
 S0 was planned and never run. Its other scripts use code of another project of the authors and are not included.
 
-`draft_check_posthoc.py`, `draft_check2_posthoc.py`, `draft_check3_posthoc.py` and `draft_check4_posthoc.py` hold further counts for the paper; the last one needs only the files in `results/`. `*_posthoc_*.py` count the results again with separate code or look closer at them. `make_figures.py` draws the figures of the paper and of its supplement.
+`draft_check_posthoc.py`, `draft_check2_posthoc.py`, `draft_check3_posthoc.py` and `draft_check4_posthoc.py` hold further counts for the paper; the last one needs only the files in `results/`. `*_posthoc_*.py` count the results again with separate code or look closer at them; `s9_posthoc_negation.py` compares the mirror with a plain change of sign. `make_figures.py` draws the figures of the paper and of its supplement.
 
 ## Running it
 
@@ -45,7 +43,7 @@ python make_figures.py .. ../figures    # needs the answers in data/ that the sc
 ```
 
 - The code is kept as it was run. Comments at the head of the scripts were shortened for the release; the programs did not change, except for the wording of two messages in `s1_analyze.py` that belong to outcomes that did not occur. The word "registered" in them means: fixed in advance in our project log, not with an external service. `make_figures.py` got an optional output folder.
-- `s3_asus.sh`, `s5_queue.sh`, `s5_long_asis_queue.sh`, `s7_queue.sh`, `s8_queue.sh`, `s10_queue.sh` and `s1_setup.sh` hold paths of our own machine. The scripts stop when another run of this project is active on the computer; this is a guard for our laptops.
+- `s3_asus.sh`, `s5_queue.sh`, `s5_long_asis_queue.sh`, `s7_queue.sh`, `s8_queue.sh`, `s10_queue.sh` and `s1_setup.sh` hold paths of our own machine. The scripts stop when another run of this project is active on the computer.
 - The scenes for S2b2, S2b3 and S9, and the heights and land cover for S4b, are read from Google Earth Engine with your own account (`--project`).
 - TerraMind and the frozen encoders ran on a laptop with an Apple GPU, the 10 m U-Nets were trained on a laptop with an NVIDIA RTX 3060.
 
@@ -55,4 +53,4 @@ Code: MIT (`LICENSE`). Results and `ANALYSIS_PLAN.md`: CC BY 4.0. Images, height
 
 ## Citation
 
-To be added at publication.
+Please cite this repository as given in `CITATION.cff`. The reference of the article will be added when it is published.
