@@ -21,6 +21,7 @@ authors:
     orcid: "https://orcid.org/0000-0002-0775-939X"
     affiliation: "Department of Computer Science, University of Verona, Verona, Italy"
 version: "1.0.0"
+doi: 10.5281/zenodo.25693470  # all versions
 repository-code: "https://github.com/mehran-tarif/radar-relief-inversion"
 keywords:
   - Sentinel-1

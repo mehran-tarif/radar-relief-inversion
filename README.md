@@ -53,4 +53,4 @@ Code: MIT (`LICENSE`). Results and `ANALYSIS_PLAN.md`: CC BY 4.0. Images, height
 
 ## Citation
 
-Please cite this repository as given in `CITATION.cff`. The reference of the article will be added when it is published.
+Please cite this repository as given in `CITATION.cff`. It is archived at Zenodo: https://doi.org/10.5281/zenodo.25693470 (all versions). The reference of the article will be added when it is published.
